@@ -1,5 +1,7 @@
 {
-  "scope": "Local frozen Singapore bbox source; complete 256-bucket reduction test, not a global run",
+  "scope": "Local frozen Singapore bbox source; complete 512-bucket reduction test, not a global run",
+  "identity_buckets": 512,
+  "reduction_memory": "2GB",
   "input_rows": 284995,
   "global_identity_reduction_passed": true,
   "source_row_accounting_passed": true,

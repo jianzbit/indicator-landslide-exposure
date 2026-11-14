@@ -74,7 +74,7 @@ def process_partition(part, work_dir, signature):
         raise ValueError('Incomplete source scan')
     connection = duckdb.connect()
     try:
-        connection.execute("SET memory_limit='2GB'")
+        connection.execute('SET memory_limit=?', [_CTX['sort_memory']])
         connection.execute('SET threads=1')
         connection.execute('SET temp_directory=?', [str(root / 'scratch' / f'sort-{number:04}')])
         connection.execute("COPY (SELECT * FROM read_parquet(?) ORDER BY bucket,id) TO ? "
@@ -129,10 +129,11 @@ def summary(counts):
             'mapped_share_upper_percent': 100*(exposed+unknown)/n if n else None}
 
 
-def aggregate(paths, countries, root, signature, expected_rows, invalid_ids, publish):
+def aggregate(paths, countries, root, signature, expected_rows, invalid_ids, publish,
+              bucket_count=512, memory_limit='2GB', threads=1):
     connection = duckdb.connect()
-    connection.execute("SET memory_limit='12GB'")
-    connection.execute('SET threads=4')
+    connection.execute('SET memory_limit=?', [memory_limit])
+    connection.execute('SET threads=?', [threads])
     connection.execute('SET temp_directory=?', [str(root / 'scratch' / 'reduction')])
     by_country, centroid_counts = {}, {}
     total = Counter()
@@ -140,7 +141,7 @@ def aggregate(paths, countries, root, signature, expected_rows, invalid_ids, pub
     grid_dir = root / 'grid_partial'
     grid_dir.mkdir(exist_ok=True)
     try:
-        for bucket in range(256):
+        for bucket in range(bucket_count):
             reduced_bucket(connection, paths, bucket)
             for owner, hazard, count in connection.execute(
                     'SELECT country,hazard,count(*) FROM reduced GROUP BY country,hazard').fetchall():
@@ -170,7 +171,7 @@ def aggregate(paths, countries, root, signature, expected_rows, invalid_ids, pub
                 FROM reduced WHERE raster_row>=0 AND raster_col>=0
                 GROUP BY country,display_row,display_col,hazard) TO ? (FORMAT PARQUET, COMPRESSION ZSTD)''', [str(target)])
             publish({'status': 'reducing_global_identities', 'completed_buckets': bucket+1,
-                     'total_buckets': 256, 'run_signature': signature, 'updated_at': utc()})
+                     'total_buckets': bucket_count, 'run_signature': signature, 'updated_at': utc()})
         if audit['source_rows'] + invalid_ids != expected_rows:
             raise ValueError('Global source-row reconciliation failed')
         country_rows = []
@@ -227,7 +228,7 @@ def run(root, config_path, max_files=None, local_sources=None, s3_bucket=None, p
     assert digest(ROOT / 'data/global_inputs/hazard.npy') == meta['npy_sha256']
     assert meta['source_sha256'] == config['hazard_original_sha256']
     _CTX = {'countries': country_index, 'raster': array, 'transform': meta['transform'],
-            'batch_size': config['batch_size']}
+            'batch_size': config['batch_size'], 'sort_memory': config['sort_memory']}
     s3 = None
     if s3_bucket:
         import boto3
@@ -325,7 +326,8 @@ def run(root, config_path, max_files=None, local_sources=None, s3_bucket=None, p
             return
         paths = [str(root / 'partitions' / f"{p['index']:04}.parquet") for p in parts]
         result = aggregate(paths, country_index.countries, root, signature, config['source_rows'],
-                    sum(r['audit']['invalid_id_rows'] for r in receipts), publish)
+                    sum(r['audit']['invalid_id_rows'] for r in receipts), publish,
+                    config['identity_buckets'], config['reduction_memory'], config['reduction_threads'])
         for path in (root / 'results').iterdir():
             upload(path, 'results/' + path.name)
         publish({'status': result['status'], 'run_signature': signature,

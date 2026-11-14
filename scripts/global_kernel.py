@@ -140,7 +140,8 @@ def classify_batch(table, countries, raster, transform, source_index, row_offset
     output = pa.table({
         'id': pa.array([identities[k][0] for k in retained], type=pa.binary(16)),
         'fingerprint': pa.array([identities[k][1] for k in retained], type=pa.binary(32)),
-        'bucket': pa.array([identities[k][0][0] for k in retained], type=pa.uint8()),
+        'bucket': pa.array([int.from_bytes(identities[k][0][:2], 'big') >> 7
+                            for k in retained], type=pa.uint16()),
         'country': country, 'hazard': hazard, 'centroid_country': centroid_country,
         'centroid_hazard': centroid_hazard, 'raster_row': rows, 'raster_col': cols,
         'longitude': longitude, 'latitude': latitude,

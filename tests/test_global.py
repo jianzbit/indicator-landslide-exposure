@@ -42,6 +42,12 @@ def test_invalid_geometry_stays_in_uuid_inventory_and_lineage_is_fingerprinted()
     assert out['fingerprint'][0].as_py() != out['fingerprint'][1].as_py()
 
 
+def test_identity_bucket_uses_nine_bits_not_only_first_byte():
+    from global_kernel import identity
+    ident, _ = identity('8fffffff-ffff-4fff-8fff-ffffffffffff', b'x', [])
+    assert int.from_bytes(ident[:2], 'big') >> 7 == 287
+
+
 def test_global_duplicate_and_conflict_reduction(tmp_path):
     common = {'bucket': 0, 'country': 0, 'centroid_country': 0, 'centroid_hazard': 3,
               'raster_row': 1, 'raster_col': 1, 'footprint_sample': False,

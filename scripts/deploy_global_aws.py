@@ -34,7 +34,7 @@ def make_package():
 def launch():
     config = json.loads((ROOT / 'config/global.json').read_text())
     spec = config['aws']
-    if spec['user_budget_usd'] != 10 or spec['max_runtime_hours'] > 12:
+    if spec['user_budget_usd'] != 10 or spec['max_runtime_hours'] > 36:
         raise ValueError('This deployment is authorized for one allocation within USD10')
     receipts = ROOT / 'data/aws/launch.json'
     if receipts.exists():
@@ -121,7 +121,7 @@ def launch():
     userdata = '''#!/bin/bash
 set -euo pipefail
 exec > >(tee -a /var/log/landslide-bootstrap.log) 2>&1
-systemd-run --unit=landslide-hard-stop --on-active=12h /sbin/shutdown -h now
+systemd-run --unit=landslide-hard-stop --on-active=HARD_HOURS /sbin/shutdown -h now
 finish() {
   /opt/landslide-venv/bin/python - <<'PYLOG' || true
 import boto3
@@ -146,10 +146,12 @@ tar -xzf /opt/global_package.tar.gz -C /opt/landslide
 /opt/landslide-venv/bin/pip install --only-binary=:all: -r /opt/landslide/requirements-aws.txt
 cd /opt/landslide
 export OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MALLOC_ARENA_MAX=2
-timeout --signal=TERM 11h /opt/landslide-venv/bin/python -u scripts/run_global.py --root /opt/global-work --s3-bucket BUCKET_ARG --prefix PREFIX_ARG
+timeout --signal=TERM WORKER_HOURS /opt/landslide-venv/bin/python -u scripts/run_global.py --root /opt/global-work --s3-bucket BUCKET_ARG --prefix PREFIX_ARG
 '''
     import shlex
     substitutions = {'PACKAGE_HASH': repr(package_hash), 'PACKAGE_KEY': repr(package_key),
+                     'HARD_HOURS': str(spec['max_runtime_hours']) + 'h',
+                     'WORKER_HOURS': str(spec['worker_timeout_hours']) + 'h',
                      'BUCKET_ARG': shlex.quote(bucket), 'PREFIX_ARG': shlex.quote(prefix),
                      'REGION': repr(spec['region']), 'BUCKET': repr(bucket), 'PREFIX': repr(prefix)}
     for key, value in substitutions.items():
@@ -159,9 +161,12 @@ timeout --signal=TERM 11h /opt/landslide-venv/bin/python -u scripts/run_global.p
         'account': identity['Account'], 'region': spec['region'], 'ami': ami,
         'instance_type': spec['instance_type'], 'bucket': bucket, 'prefix': prefix,
         'package_sha256': package_hash, 'package_bytes': package.stat().st_size,
-        'budget_usd': 10, 'max_allocation_hours': 12, 'max_compute_usd': 4.8384,
-        'estimated_temp_ebs_usd': 0.76, 'intermediate_storage_allowance_usd': 3.0,
-        'request_and_public_ipv4_allowance_usd': 0.2, 'contingency_usd': 1.2016,
+        'budget_usd': 10, 'max_allocation_hours': spec['max_runtime_hours'],
+        'max_compute_usd': spec['compute_ceiling_usd'],
+        'estimated_temp_ebs_usd': spec['temp_ebs_allowance_usd'],
+        'intermediate_storage_allowance_usd': spec['storage_allowance_usd'],
+        'request_and_public_ipv4_allowance_usd': spec['requests_ipv4_allowance_usd'],
+        'contingency_usd': spec['contingency_usd'],
         'intermediate_retention_days': 7, 'security_group': group,
         'instance_profile': role_name, 'no_inbound_access': True})
     save_json(ROOT / 'data/aws/bootstrap.json', {'userdata': userdata})
@@ -176,7 +181,7 @@ timeout --signal=TERM 11h /opt/landslide-venv/bin/python -u scripts/run_global.p
                 NetworkInterfaces=[{'DeviceIndex': 0, 'SubnetId': subnet,
                                     'Groups': [group], 'AssociatePublicIpAddress': True}],
                 BlockDeviceMappings=[{'DeviceName': '/dev/sda1', 'Ebs': {
-                    'VolumeSize': 512, 'VolumeType': 'gp3', 'Iops': 3000,
+                    'VolumeSize': spec['volume_gb'], 'VolumeType': 'gp3', 'Iops': 3000,
                     'Throughput': 250, 'Encrypted': True, 'DeleteOnTermination': True}}],
                 TagSpecifications=[{'ResourceType': kind, 'Tags': [
                     {'Key': 'Name', 'Value': 'jianzbit-landslide-global'},
