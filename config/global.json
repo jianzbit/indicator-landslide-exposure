@@ -1,0 +1,3622 @@
+{
+  "indicator_id": "p-71648c300c1b3d789a95",
+  "method_version": "global-landslide-point-v1",
+  "overture_release": "2026-10-21.0",
+  "partition_count": 512,
+  "source_rows": 2533842612,
+  "source_bytes": 276943764116,
+  "source_files": [
+    {
+      "index": 0,
+      "id": "00000",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00000-85375c54-5dfb-57c7-b21d-8b5e5245ad06-c000.zstd.parquet",
+      "bytes": 533137080,
+      "rows": 5002132
+    },
+    {
+      "index": 1,
+      "id": "00001",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00001-25a868c6-9ddc-5e1c-8e0e-8286ae2005d9-c000.zstd.parquet",
+      "bytes": 533341551,
+      "rows": 5001978
+    },
+    {
+      "index": 2,
+      "id": "00002",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00002-06f46650-1c0e-59b8-a12a-1645f91912bc-c000.zstd.parquet",
+      "bytes": 521788293,
+      "rows": 4995068
+    },
+    {
+      "index": 3,
+      "id": "00003",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00003-cc865024-4c8e-5276-b51f-e8d81cd96612-c000.zstd.parquet",
+      "bytes": 533150066,
+      "rows": 5013389
+    },
+    {
+      "index": 4,
+      "id": "00004",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00004-33564177-81c1-51d6-b541-ce61b190d4eb-c000.zstd.parquet",
+      "bytes": 510758979,
+      "rows": 5043990
+    },
+    {
+      "index": 5,
+      "id": "00005",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00005-2fdc4ca3-5ac2-5f95-8e68-fae9074c113b-c000.zstd.parquet",
+      "bytes": 517371346,
+      "rows": 5029201
+    },
+    {
+      "index": 6,
+      "id": "00006",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00006-10b0d329-1867-5e2a-ae86-695c72612290-c000.zstd.parquet",
+      "bytes": 533413988,
+      "rows": 5059815
+    },
+    {
+      "index": 7,
+      "id": "00007",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00007-78b1d3d9-d4a8-549a-af5e-6a794d72b5d9-c000.zstd.parquet",
+      "bytes": 549541525,
+      "rows": 5099054
+    },
+    {
+      "index": 8,
+      "id": "00008",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00008-cc87412c-c770-5930-9d82-1bc88a9e88e1-c000.zstd.parquet",
+      "bytes": 515325407,
+      "rows": 4948679
+    },
+    {
+      "index": 9,
+      "id": "00009",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00009-90fda33b-c2b7-5c8b-b579-a26a6e0e91c6-c000.zstd.parquet",
+      "bytes": 512799174,
+      "rows": 4936613
+    },
+    {
+      "index": 10,
+      "id": "00010",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00010-2da1dc1d-1362-5427-91db-50098fc79993-c000.zstd.parquet",
+      "bytes": 504616350,
+      "rows": 4936057
+    },
+    {
+      "index": 11,
+      "id": "00011",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00011-21c405c9-48ec-5c2e-9187-543806d06471-c000.zstd.parquet",
+      "bytes": 506362948,
+      "rows": 4917427
+    },
+    {
+      "index": 12,
+      "id": "00012",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00012-27cd6c71-ddc8-547b-bd3b-66cc5345b77d-c000.zstd.parquet",
+      "bytes": 533150109,
+      "rows": 4931761
+    },
+    {
+      "index": 13,
+      "id": "00013",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00013-7f7360f1-d505-5de9-b5a8-9d2160ad9f7e-c000.zstd.parquet",
+      "bytes": 559462077,
+      "rows": 4990230
+    },
+    {
+      "index": 14,
+      "id": "00014",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00014-ebdebf0a-c400-5e91-816a-745329e0d1e5-c000.zstd.parquet",
+      "bytes": 533383580,
+      "rows": 4949171
+    },
+    {
+      "index": 15,
+      "id": "00015",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00015-f62256b2-493b-518a-8db5-3d5f32601c06-c000.zstd.parquet",
+      "bytes": 509355992,
+      "rows": 4971985
+    },
+    {
+      "index": 16,
+      "id": "00016",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00016-44a566a5-2f04-5e6b-9d44-de3e25b4dc55-c000.zstd.parquet",
+      "bytes": 525582494,
+      "rows": 4938768
+    },
+    {
+      "index": 17,
+      "id": "00017",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00017-2298dfd1-2862-5cd6-a421-d6b150061cf0-c000.zstd.parquet",
+      "bytes": 512012353,
+      "rows": 4968833
+    },
+    {
+      "index": 18,
+      "id": "00018",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00018-2a4b57af-7266-5efb-88c9-1862cfaa79aa-c000.zstd.parquet",
+      "bytes": 506800643,
+      "rows": 4874071
+    },
+    {
+      "index": 19,
+      "id": "00019",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00019-d48cbcbf-658e-5861-a7ed-42fc08fdf650-c000.zstd.parquet",
+      "bytes": 509760906,
+      "rows": 4905306
+    },
+    {
+      "index": 20,
+      "id": "00020",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00020-48c10668-2b6c-512c-9233-72c2b8635c98-c000.zstd.parquet",
+      "bytes": 501779972,
+      "rows": 4963807
+    },
+    {
+      "index": 21,
+      "id": "00021",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00021-c33fe118-845c-5b00-a945-83dc410523cd-c000.zstd.parquet",
+      "bytes": 498629901,
+      "rows": 4957729
+    },
+    {
+      "index": 22,
+      "id": "00022",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00022-e475a51b-f6f5-5394-8a08-04ec4b11fc98-c000.zstd.parquet",
+      "bytes": 507280885,
+      "rows": 4918600
+    },
+    {
+      "index": 23,
+      "id": "00023",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00023-12c74483-e8c2-5cb1-9477-f08aa9553238-c000.zstd.parquet",
+      "bytes": 531064192,
+      "rows": 4970645
+    },
+    {
+      "index": 24,
+      "id": "00024",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00024-08478784-3805-5ce9-b398-86a6c2973ac7-c000.zstd.parquet",
+      "bytes": 505429287,
+      "rows": 4986776
+    },
+    {
+      "index": 25,
+      "id": "00025",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00025-b43a85f6-5fb3-584b-b5ff-b9f334cd9db8-c000.zstd.parquet",
+      "bytes": 503187433,
+      "rows": 4958400
+    },
+    {
+      "index": 26,
+      "id": "00026",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00026-ad4762a1-8982-5afb-ad59-af48142f8f22-c000.zstd.parquet",
+      "bytes": 523385138,
+      "rows": 4959111
+    },
+    {
+      "index": 27,
+      "id": "00027",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00027-63af8f91-ec19-5ce8-82f2-7e470c716ef7-c000.zstd.parquet",
+      "bytes": 638212597,
+      "rows": 4928867
+    },
+    {
+      "index": 28,
+      "id": "00028",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00028-8cd0603f-000b-536b-a1f2-55badc9775c5-c000.zstd.parquet",
+      "bytes": 603632449,
+      "rows": 4951218
+    },
+    {
+      "index": 29,
+      "id": "00029",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00029-fafa5dc2-5d81-54b5-81ef-aeb3e1653882-c000.zstd.parquet",
+      "bytes": 644031263,
+      "rows": 4916913
+    },
+    {
+      "index": 30,
+      "id": "00030",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00030-25ba1734-45ef-5b08-9bc9-faec35eb2c45-c000.zstd.parquet",
+      "bytes": 516767335,
+      "rows": 4944485
+    },
+    {
+      "index": 31,
+      "id": "00031",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00031-6ecb4a1c-5a27-504c-ae00-409561a19d67-c000.zstd.parquet",
+      "bytes": 522551327,
+      "rows": 4919768
+    },
+    {
+      "index": 32,
+      "id": "00032",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00032-aa29f698-9abe-5308-b673-f57c68f5e17a-c000.zstd.parquet",
+      "bytes": 684645012,
+      "rows": 4914947
+    },
+    {
+      "index": 33,
+      "id": "00033",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00033-113561ff-40a3-5f43-94b9-66b5c747af23-c000.zstd.parquet",
+      "bytes": 728105938,
+      "rows": 4913293
+    },
+    {
+      "index": 34,
+      "id": "00034",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00034-e8760f57-2317-507e-906d-96b46c81527f-c000.zstd.parquet",
+      "bytes": 848468173,
+      "rows": 4940853
+    },
+    {
+      "index": 35,
+      "id": "00035",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00035-a5f278fd-5745-5a7e-bb03-3d275db24b85-c000.zstd.parquet",
+      "bytes": 662095308,
+      "rows": 4913841
+    },
+    {
+      "index": 36,
+      "id": "00036",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00036-c2bbe246-7de3-5104-8129-f484943ad5f6-c000.zstd.parquet",
+      "bytes": 619872497,
+      "rows": 4938013
+    },
+    {
+      "index": 37,
+      "id": "00037",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00037-ba53a98b-289f-5e80-ad57-9e75e4a271b4-c000.zstd.parquet",
+      "bytes": 616730122,
+      "rows": 4985574
+    },
+    {
+      "index": 38,
+      "id": "00038",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00038-c30855c6-ef8a-5bf0-8c01-56df85eae359-c000.zstd.parquet",
+      "bytes": 676638799,
+      "rows": 4887942
+    },
+    {
+      "index": 39,
+      "id": "00039",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00039-176e5ce9-056b-599d-a857-547568269d13-c000.zstd.parquet",
+      "bytes": 620036088,
+      "rows": 4988744
+    },
+    {
+      "index": 40,
+      "id": "00040",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00040-49926ba3-3fa3-5ee5-862a-cecc5d38b6dc-c000.zstd.parquet",
+      "bytes": 663371733,
+      "rows": 4932301
+    },
+    {
+      "index": 41,
+      "id": "00041",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00041-6a1d4fc6-35de-5784-bb27-ca845004ccae-c000.zstd.parquet",
+      "bytes": 628131285,
+      "rows": 4925605
+    },
+    {
+      "index": 42,
+      "id": "00042",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00042-da87eeef-ce43-58b9-87e4-fa386d27efeb-c000.zstd.parquet",
+      "bytes": 653900082,
+      "rows": 4867727
+    },
+    {
+      "index": 43,
+      "id": "00043",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00043-921b7e27-db8f-5f54-8a6e-3dcd9dc1fc3c-c000.zstd.parquet",
+      "bytes": 631748001,
+      "rows": 4902025
+    },
+    {
+      "index": 44,
+      "id": "00044",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00044-80ac4566-35a3-50fa-9763-452c0cd4c66e-c000.zstd.parquet",
+      "bytes": 645846745,
+      "rows": 4957519
+    },
+    {
+      "index": 45,
+      "id": "00045",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00045-1214e8d2-a9fa-562f-91a0-e398437a8d0d-c000.zstd.parquet",
+      "bytes": 652581829,
+      "rows": 4920128
+    },
+    {
+      "index": 46,
+      "id": "00046",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00046-3128da43-cc62-5c53-a32a-1238734daa43-c000.zstd.parquet",
+      "bytes": 646362420,
+      "rows": 4912038
+    },
+    {
+      "index": 47,
+      "id": "00047",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00047-fd8a690c-2bcc-5af5-86a3-350b39aab75c-c000.zstd.parquet",
+      "bytes": 590620775,
+      "rows": 4888301
+    },
+    {
+      "index": 48,
+      "id": "00048",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00048-7c2d7415-5886-5c45-a595-758a28a46800-c000.zstd.parquet",
+      "bytes": 632085129,
+      "rows": 4906859
+    },
+    {
+      "index": 49,
+      "id": "00049",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00049-7715e264-5444-5212-a36b-c86466a8be8e-c000.zstd.parquet",
+      "bytes": 630903568,
+      "rows": 4871562
+    },
+    {
+      "index": 50,
+      "id": "00050",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00050-b3b95633-5b19-5c81-8a75-b14eaf11a04a-c000.zstd.parquet",
+      "bytes": 661394666,
+      "rows": 4879062
+    },
+    {
+      "index": 51,
+      "id": "00051",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00051-2ed171a7-c8fd-599e-af09-9385f0e84e45-c000.zstd.parquet",
+      "bytes": 660505934,
+      "rows": 4848946
+    },
+    {
+      "index": 52,
+      "id": "00052",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00052-a944f14c-25b2-515f-ab35-0d3365e99965-c000.zstd.parquet",
+      "bytes": 643651678,
+      "rows": 4856392
+    },
+    {
+      "index": 53,
+      "id": "00053",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00053-c17ce6b4-6c95-567c-9c65-cf7723635122-c000.zstd.parquet",
+      "bytes": 626201986,
+      "rows": 4906664
+    },
+    {
+      "index": 54,
+      "id": "00054",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00054-307627bb-004f-5a9f-a0a6-04fa3665604f-c000.zstd.parquet",
+      "bytes": 688493792,
+      "rows": 4849934
+    },
+    {
+      "index": 55,
+      "id": "00055",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00055-b207f40c-d310-564b-87a7-f1ecaafc5985-c000.zstd.parquet",
+      "bytes": 690163071,
+      "rows": 4828983
+    },
+    {
+      "index": 56,
+      "id": "00056",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00056-a13b710e-ee0d-52ce-ae8f-f14f66470edc-c000.zstd.parquet",
+      "bytes": 613601897,
+      "rows": 4893505
+    },
+    {
+      "index": 57,
+      "id": "00057",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00057-4f74d88a-1347-5855-8b28-74cb27f9c3f3-c000.zstd.parquet",
+      "bytes": 597811633,
+      "rows": 4845362
+    },
+    {
+      "index": 58,
+      "id": "00058",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00058-09b60abb-83e0-59b0-b3fa-e0fb8324ca94-c000.zstd.parquet",
+      "bytes": 630584555,
+      "rows": 4874103
+    },
+    {
+      "index": 59,
+      "id": "00059",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00059-d5086e43-cc22-537f-9aa7-a6542c1c9f3e-c000.zstd.parquet",
+      "bytes": 713636089,
+      "rows": 4834568
+    },
+    {
+      "index": 60,
+      "id": "00060",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00060-3b84d44e-1a2d-52a0-967a-d380bf321e0f-c000.zstd.parquet",
+      "bytes": 675561587,
+      "rows": 4923557
+    },
+    {
+      "index": 61,
+      "id": "00061",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00061-1345e8cd-794d-5a4b-9ee7-8b553dcab556-c000.zstd.parquet",
+      "bytes": 678171084,
+      "rows": 4935685
+    },
+    {
+      "index": 62,
+      "id": "00062",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00062-4d3ddcd0-0364-51fa-bcc0-eb1e0341c8bb-c000.zstd.parquet",
+      "bytes": 651071971,
+      "rows": 4908837
+    },
+    {
+      "index": 63,
+      "id": "00063",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00063-f3fffb56-4bd2-5f50-bcef-a3ce075a1ad8-c000.zstd.parquet",
+      "bytes": 608913225,
+      "rows": 4964031
+    },
+    {
+      "index": 64,
+      "id": "00064",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00064-2e3664df-5b39-5472-92d1-64d46d7112f1-c000.zstd.parquet",
+      "bytes": 522921522,
+      "rows": 5001848
+    },
+    {
+      "index": 65,
+      "id": "00065",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00065-3f8ce1ba-d679-512d-9920-750d9d64843d-c000.zstd.parquet",
+      "bytes": 516044741,
+      "rows": 4970281
+    },
+    {
+      "index": 66,
+      "id": "00066",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00066-caf26737-8d76-5fe1-82fc-e137abbabd8f-c000.zstd.parquet",
+      "bytes": 536042338,
+      "rows": 5008843
+    },
+    {
+      "index": 67,
+      "id": "00067",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00067-1181d434-c3af-5678-9485-b9d3425e9dc0-c000.zstd.parquet",
+      "bytes": 534238748,
+      "rows": 5045960
+    },
+    {
+      "index": 68,
+      "id": "00068",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00068-557037c1-4fc7-50b4-8309-c6e29009f031-c000.zstd.parquet",
+      "bytes": 511562688,
+      "rows": 4945958
+    },
+    {
+      "index": 69,
+      "id": "00069",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00069-9a175023-af60-5291-8b6a-1d3ba64e63fb-c000.zstd.parquet",
+      "bytes": 520834136,
+      "rows": 4972646
+    },
+    {
+      "index": 70,
+      "id": "00070",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00070-4017bdb2-d96d-5eb2-8d50-9b369cdabc5e-c000.zstd.parquet",
+      "bytes": 541869798,
+      "rows": 5061683
+    },
+    {
+      "index": 71,
+      "id": "00071",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00071-c1389a0e-b2d4-588f-ac45-574bc5ab152c-c000.zstd.parquet",
+      "bytes": 539173800,
+      "rows": 5070682
+    },
+    {
+      "index": 72,
+      "id": "00072",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00072-666411e6-3853-55a2-8ed0-f2aea67a798a-c000.zstd.parquet",
+      "bytes": 540738750,
+      "rows": 4931521
+    },
+    {
+      "index": 73,
+      "id": "00073",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00073-0c2bdffe-f264-5464-a613-a730ad7292fa-c000.zstd.parquet",
+      "bytes": 541886273,
+      "rows": 4957506
+    },
+    {
+      "index": 74,
+      "id": "00074",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00074-860a8257-eda9-5375-98f7-eff3d6967294-c000.zstd.parquet",
+      "bytes": 522707259,
+      "rows": 4950426
+    },
+    {
+      "index": 75,
+      "id": "00075",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00075-2a7aa565-b6c7-5e52-afe2-cc050cc9d3e1-c000.zstd.parquet",
+      "bytes": 567935070,
+      "rows": 4952289
+    },
+    {
+      "index": 76,
+      "id": "00076",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00076-c5db904e-d154-59cd-ad85-14ace81c07be-c000.zstd.parquet",
+      "bytes": 523871863,
+      "rows": 4926816
+    },
+    {
+      "index": 77,
+      "id": "00077",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00077-f77f9749-5041-5bf4-9e7c-f624305d362c-c000.zstd.parquet",
+      "bytes": 529485728,
+      "rows": 4925184
+    },
+    {
+      "index": 78,
+      "id": "00078",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00078-89515f84-bc69-50fd-aa4a-7c19308f45f2-c000.zstd.parquet",
+      "bytes": 524271231,
+      "rows": 4959493
+    },
+    {
+      "index": 79,
+      "id": "00079",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00079-43911fa6-de44-5184-9739-f38b57bdcb52-c000.zstd.parquet",
+      "bytes": 510653513,
+      "rows": 4945323
+    },
+    {
+      "index": 80,
+      "id": "00080",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00080-bfad140c-f378-51cb-a6cf-04fdc3619014-c000.zstd.parquet",
+      "bytes": 497518539,
+      "rows": 4910449
+    },
+    {
+      "index": 81,
+      "id": "00081",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00081-46c7307f-36f7-5c17-b27f-c8eab10c24b2-c000.zstd.parquet",
+      "bytes": 525882056,
+      "rows": 5016693
+    },
+    {
+      "index": 82,
+      "id": "00082",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00082-3d8fd50b-f23a-56a5-ad59-1cb4648639fc-c000.zstd.parquet",
+      "bytes": 521647325,
+      "rows": 4977451
+    },
+    {
+      "index": 83,
+      "id": "00083",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00083-1418973a-badb-5deb-a11c-e450e88190c2-c000.zstd.parquet",
+      "bytes": 528177829,
+      "rows": 5020266
+    },
+    {
+      "index": 84,
+      "id": "00084",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00084-abebc134-fb84-5932-9ca4-7f163046ee18-c000.zstd.parquet",
+      "bytes": 526852905,
+      "rows": 5021599
+    },
+    {
+      "index": 85,
+      "id": "00085",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00085-728b92ac-931d-5282-babb-e0f31f8d17d3-c000.zstd.parquet",
+      "bytes": 535642781,
+      "rows": 5048241
+    },
+    {
+      "index": 86,
+      "id": "00086",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00086-5d64527c-d927-58bd-b6b6-9e0833783ae7-c000.zstd.parquet",
+      "bytes": 582011050,
+      "rows": 4984803
+    },
+    {
+      "index": 87,
+      "id": "00087",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00087-538a6f27-a491-54c6-8959-7429f42f8a8e-c000.zstd.parquet",
+      "bytes": 533152748,
+      "rows": 4991191
+    },
+    {
+      "index": 88,
+      "id": "00088",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00088-385f69a3-1627-55c9-8dbd-b7719aa752aa-c000.zstd.parquet",
+      "bytes": 523130694,
+      "rows": 4974013
+    },
+    {
+      "index": 89,
+      "id": "00089",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00089-78c1f786-3de2-5cf7-8fc7-43447dbe29f7-c000.zstd.parquet",
+      "bytes": 526324751,
+      "rows": 5000885
+    },
+    {
+      "index": 90,
+      "id": "00090",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00090-621b5212-5c94-5c25-b222-505934a95132-c000.zstd.parquet",
+      "bytes": 525383748,
+      "rows": 4923949
+    },
+    {
+      "index": 91,
+      "id": "00091",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00091-8ffd846e-9357-526e-86d1-8bf43a55f74d-c000.zstd.parquet",
+      "bytes": 536348596,
+      "rows": 4941488
+    },
+    {
+      "index": 92,
+      "id": "00092",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00092-8e95aad8-3d35-504d-ad35-36808e9facf9-c000.zstd.parquet",
+      "bytes": 521769924,
+      "rows": 4963309
+    },
+    {
+      "index": 93,
+      "id": "00093",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00093-390e9fc0-b6c8-5aec-883f-c165a25087f6-c000.zstd.parquet",
+      "bytes": 570071568,
+      "rows": 4980852
+    },
+    {
+      "index": 94,
+      "id": "00094",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00094-f9cc30c0-109c-5a0a-b419-80e3d5c22870-c000.zstd.parquet",
+      "bytes": 517647632,
+      "rows": 4927154
+    },
+    {
+      "index": 95,
+      "id": "00095",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00095-007d4bf6-0f6c-58d8-a5bf-e558ee82fb02-c000.zstd.parquet",
+      "bytes": 551133504,
+      "rows": 4885829
+    },
+    {
+      "index": 96,
+      "id": "00096",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00096-0eba2006-8c7d-552f-9483-9c2730ddd7a3-c000.zstd.parquet",
+      "bytes": 505573831,
+      "rows": 4899602
+    },
+    {
+      "index": 97,
+      "id": "00097",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00097-2252a4c7-20ce-51ab-a8b3-fd790115277c-c000.zstd.parquet",
+      "bytes": 522573631,
+      "rows": 4922037
+    },
+    {
+      "index": 98,
+      "id": "00098",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00098-51a8440d-0a2b-591b-8b3d-799e3f499566-c000.zstd.parquet",
+      "bytes": 540375120,
+      "rows": 4929264
+    },
+    {
+      "index": 99,
+      "id": "00099",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00099-834a6574-eb5d-5577-9ba7-c516548ac3d6-c000.zstd.parquet",
+      "bytes": 571563635,
+      "rows": 4964395
+    },
+    {
+      "index": 100,
+      "id": "00100",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00100-89f8c13d-f5c4-584d-ada3-44af11b66894-c000.zstd.parquet",
+      "bytes": 571002421,
+      "rows": 4932644
+    },
+    {
+      "index": 101,
+      "id": "00101",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00101-c0f10c5b-be62-590f-865e-3e3693bdf2af-c000.zstd.parquet",
+      "bytes": 555835494,
+      "rows": 4939768
+    },
+    {
+      "index": 102,
+      "id": "00102",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00102-139c74e4-da2e-500a-b8c3-7f8ef4e1894f-c000.zstd.parquet",
+      "bytes": 555163462,
+      "rows": 4915006
+    },
+    {
+      "index": 103,
+      "id": "00103",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00103-e48faa71-c408-5b12-b4f6-44cf08ddb2b8-c000.zstd.parquet",
+      "bytes": 568580917,
+      "rows": 5001523
+    },
+    {
+      "index": 104,
+      "id": "00104",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00104-889bf3d6-d18f-5469-bdcc-ec7d535411f9-c000.zstd.parquet",
+      "bytes": 544652329,
+      "rows": 4911365
+    },
+    {
+      "index": 105,
+      "id": "00105",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00105-2809aaa8-a4d5-502f-928b-9e96c4302722-c000.zstd.parquet",
+      "bytes": 534293505,
+      "rows": 4911649
+    },
+    {
+      "index": 106,
+      "id": "00106",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00106-c4202f0b-5f36-5e6e-ad08-f99475b642ca-c000.zstd.parquet",
+      "bytes": 562199044,
+      "rows": 4955435
+    },
+    {
+      "index": 107,
+      "id": "00107",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00107-bdf1e80d-a5be-5e9f-ac2d-b9c91d816a43-c000.zstd.parquet",
+      "bytes": 583908103,
+      "rows": 4942461
+    },
+    {
+      "index": 108,
+      "id": "00108",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00108-2ce5f329-cd7f-5b13-8893-b3b777ed36a2-c000.zstd.parquet",
+      "bytes": 513589345,
+      "rows": 4915443
+    },
+    {
+      "index": 109,
+      "id": "00109",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00109-7e43f6a2-259f-566e-86a4-53bd352851b7-c000.zstd.parquet",
+      "bytes": 525758079,
+      "rows": 4905194
+    },
+    {
+      "index": 110,
+      "id": "00110",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00110-9bacf384-69fd-540b-9e14-a1ff229ab7ca-c000.zstd.parquet",
+      "bytes": 525827599,
+      "rows": 4943439
+    },
+    {
+      "index": 111,
+      "id": "00111",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00111-bd22de1a-bad3-59a9-b823-9786a9f71d75-c000.zstd.parquet",
+      "bytes": 554085638,
+      "rows": 4924562
+    },
+    {
+      "index": 112,
+      "id": "00112",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00112-ad9edaac-2e67-5e85-a59b-c773b504d50d-c000.zstd.parquet",
+      "bytes": 590578750,
+      "rows": 4889603
+    },
+    {
+      "index": 113,
+      "id": "00113",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00113-250a6248-2b69-5afb-a3bb-8a4b29032847-c000.zstd.parquet",
+      "bytes": 601145458,
+      "rows": 4878636
+    },
+    {
+      "index": 114,
+      "id": "00114",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00114-ca07047f-9c52-592a-83ed-3a18634d7def-c000.zstd.parquet",
+      "bytes": 663374512,
+      "rows": 4913154
+    },
+    {
+      "index": 115,
+      "id": "00115",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00115-f558eb57-5ccb-5b0b-822f-12eef59025ee-c000.zstd.parquet",
+      "bytes": 618024832,
+      "rows": 4896000
+    },
+    {
+      "index": 116,
+      "id": "00116",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00116-fe92d51d-575d-5aa0-a8a4-123140583366-c000.zstd.parquet",
+      "bytes": 771563993,
+      "rows": 4909770
+    },
+    {
+      "index": 117,
+      "id": "00117",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00117-b0ea4673-8072-5be5-bd41-0b9394cc3216-c000.zstd.parquet",
+      "bytes": 692694152,
+      "rows": 4933859
+    },
+    {
+      "index": 118,
+      "id": "00118",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00118-4ade06ff-0c39-548c-a672-4aaff2f05170-c000.zstd.parquet",
+      "bytes": 620463671,
+      "rows": 4948172
+    },
+    {
+      "index": 119,
+      "id": "00119",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00119-cd67afd4-5e22-56ed-a981-6d13c3000201-c000.zstd.parquet",
+      "bytes": 613321251,
+      "rows": 4962654
+    },
+    {
+      "index": 120,
+      "id": "00120",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00120-9a6b5c35-268f-57df-a92a-1738c87b4ffd-c000.zstd.parquet",
+      "bytes": 704792315,
+      "rows": 4933549
+    },
+    {
+      "index": 121,
+      "id": "00121",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00121-c35cd590-011a-50a2-b714-ba8f2a74f51d-c000.zstd.parquet",
+      "bytes": 666112899,
+      "rows": 4968499
+    },
+    {
+      "index": 122,
+      "id": "00122",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00122-ca39d794-4958-5f83-93f6-7cd79e139637-c000.zstd.parquet",
+      "bytes": 619163841,
+      "rows": 4984706
+    },
+    {
+      "index": 123,
+      "id": "00123",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00123-5d3b2053-c425-54f7-b2ab-258b6cafd3c4-c000.zstd.parquet",
+      "bytes": 647525966,
+      "rows": 4974298
+    },
+    {
+      "index": 124,
+      "id": "00124",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00124-a980be8d-28ae-5c61-8680-4de9d8d35128-c000.zstd.parquet",
+      "bytes": 618770312,
+      "rows": 4900556
+    },
+    {
+      "index": 125,
+      "id": "00125",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00125-e193c8ad-f245-5773-846f-2ea0a0aa8abb-c000.zstd.parquet",
+      "bytes": 625858526,
+      "rows": 4957206
+    },
+    {
+      "index": 126,
+      "id": "00126",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00126-0636181d-2194-5ed0-a38a-c9901840a9c0-c000.zstd.parquet",
+      "bytes": 623014408,
+      "rows": 5006979
+    },
+    {
+      "index": 127,
+      "id": "00127",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00127-339d6910-9a45-521d-b28c-40fd55b93cf1-c000.zstd.parquet",
+      "bytes": 594079812,
+      "rows": 4934186
+    },
+    {
+      "index": 128,
+      "id": "00128",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00128-65080a09-9f70-5292-b486-cef18b7e8215-c000.zstd.parquet",
+      "bytes": 583505136,
+      "rows": 5066334
+    },
+    {
+      "index": 129,
+      "id": "00129",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00129-3e7468f2-2e1f-552c-b43d-56e3121ede7c-c000.zstd.parquet",
+      "bytes": 648322305,
+      "rows": 5097873
+    },
+    {
+      "index": 130,
+      "id": "00130",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00130-97b96c14-89f3-5b83-ad10-db3ffc7f0f75-c000.zstd.parquet",
+      "bytes": 596782724,
+      "rows": 5040989
+    },
+    {
+      "index": 131,
+      "id": "00131",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00131-8d56f69f-2cb5-5537-baaf-aa4c28996efb-c000.zstd.parquet",
+      "bytes": 631606355,
+      "rows": 4985172
+    },
+    {
+      "index": 132,
+      "id": "00132",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00132-1573711d-e320-57c4-9c4d-b9690721e52f-c000.zstd.parquet",
+      "bytes": 549290605,
+      "rows": 5051286
+    },
+    {
+      "index": 133,
+      "id": "00133",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00133-168bcbe9-d862-5ded-b90a-58029ce4f751-c000.zstd.parquet",
+      "bytes": 545177391,
+      "rows": 5056934
+    },
+    {
+      "index": 134,
+      "id": "00134",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00134-efc8c067-30d6-5a40-b2e6-5352a47c3efe-c000.zstd.parquet",
+      "bytes": 573544688,
+      "rows": 5092698
+    },
+    {
+      "index": 135,
+      "id": "00135",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00135-49b58c97-f8eb-5553-be32-d0b97cd7c7c1-c000.zstd.parquet",
+      "bytes": 542584981,
+      "rows": 5051313
+    },
+    {
+      "index": 136,
+      "id": "00136",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00136-614b5a2c-6d8e-55f8-b314-2d057731936d-c000.zstd.parquet",
+      "bytes": 556903406,
+      "rows": 5014815
+    },
+    {
+      "index": 137,
+      "id": "00137",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00137-863ed9a0-7784-5a4a-af1a-239853542592-c000.zstd.parquet",
+      "bytes": 613610366,
+      "rows": 5034495
+    },
+    {
+      "index": 138,
+      "id": "00138",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00138-d2e66a83-871f-52b3-bc8a-7a4fe55b128c-c000.zstd.parquet",
+      "bytes": 626395510,
+      "rows": 5047606
+    },
+    {
+      "index": 139,
+      "id": "00139",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00139-b9ad10a5-f2d3-57ff-82fe-571acc3deb4d-c000.zstd.parquet",
+      "bytes": 605181592,
+      "rows": 5030010
+    },
+    {
+      "index": 140,
+      "id": "00140",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00140-c4ea53ed-3a7d-5888-ae1b-b398acc1c184-c000.zstd.parquet",
+      "bytes": 598089394,
+      "rows": 5030653
+    },
+    {
+      "index": 141,
+      "id": "00141",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00141-1c71f1b9-152d-522f-9b2e-d75f66abf1d8-c000.zstd.parquet",
+      "bytes": 539909369,
+      "rows": 5013421
+    },
+    {
+      "index": 142,
+      "id": "00142",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00142-ad14aad5-1cc5-5b1b-9df9-a77899092c0e-c000.zstd.parquet",
+      "bytes": 538173830,
+      "rows": 5078765
+    },
+    {
+      "index": 143,
+      "id": "00143",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00143-511a8f5c-b34c-5373-9bac-5a8c0aa90694-c000.zstd.parquet",
+      "bytes": 531907262,
+      "rows": 5047328
+    },
+    {
+      "index": 144,
+      "id": "00144",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00144-9c9e6b96-a889-54ed-b8cd-e85f15f5aacd-c000.zstd.parquet",
+      "bytes": 525630306,
+      "rows": 4981765
+    },
+    {
+      "index": 145,
+      "id": "00145",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00145-7187bc75-e288-5f27-8e59-68d734f5efd0-c000.zstd.parquet",
+      "bytes": 519352248,
+      "rows": 4927172
+    },
+    {
+      "index": 146,
+      "id": "00146",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00146-a947131a-2df6-564e-9205-88e69109a6ee-c000.zstd.parquet",
+      "bytes": 526409392,
+      "rows": 5025582
+    },
+    {
+      "index": 147,
+      "id": "00147",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00147-4f5d78b4-270f-5855-8c74-a972e421c0aa-c000.zstd.parquet",
+      "bytes": 532577194,
+      "rows": 5038460
+    },
+    {
+      "index": 148,
+      "id": "00148",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00148-f6d11aef-9cde-5189-abd3-77e8d3719fa7-c000.zstd.parquet",
+      "bytes": 537086481,
+      "rows": 5004230
+    },
+    {
+      "index": 149,
+      "id": "00149",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00149-a2cf7fea-5eb6-568b-b98d-0589d3d5b6d4-c000.zstd.parquet",
+      "bytes": 552982790,
+      "rows": 5011452
+    },
+    {
+      "index": 150,
+      "id": "00150",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00150-92526445-d7c6-55b9-ab97-f6001472fd76-c000.zstd.parquet",
+      "bytes": 543966117,
+      "rows": 4986356
+    },
+    {
+      "index": 151,
+      "id": "00151",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00151-a606fc8b-29be-551a-ae17-8e071a9d22a3-c000.zstd.parquet",
+      "bytes": 537983038,
+      "rows": 4985817
+    },
+    {
+      "index": 152,
+      "id": "00152",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00152-43d492fe-c13d-537d-9119-a5de9f0a9883-c000.zstd.parquet",
+      "bytes": 554585197,
+      "rows": 5092892
+    },
+    {
+      "index": 153,
+      "id": "00153",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00153-76d2476b-2a3c-5481-a6c9-3753b1b64bcc-c000.zstd.parquet",
+      "bytes": 535607555,
+      "rows": 5010152
+    },
+    {
+      "index": 154,
+      "id": "00154",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00154-a63f6038-bc03-5c02-b8ec-4e12a707e874-c000.zstd.parquet",
+      "bytes": 539494658,
+      "rows": 4992214
+    },
+    {
+      "index": 155,
+      "id": "00155",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00155-d0784e62-2423-59ef-9949-817a45f48649-c000.zstd.parquet",
+      "bytes": 570958992,
+      "rows": 4994715
+    },
+    {
+      "index": 156,
+      "id": "00156",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00156-f8eea755-7853-59a6-a6c9-89e043d24fb1-c000.zstd.parquet",
+      "bytes": 563758948,
+      "rows": 5076283
+    },
+    {
+      "index": 157,
+      "id": "00157",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00157-dcba7af4-1463-5045-aab3-79fa0c86568b-c000.zstd.parquet",
+      "bytes": 585831083,
+      "rows": 5001101
+    },
+    {
+      "index": 158,
+      "id": "00158",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00158-8b4a8dad-e281-5f2b-9867-9aaebbd8805d-c000.zstd.parquet",
+      "bytes": 598907867,
+      "rows": 5028103
+    },
+    {
+      "index": 159,
+      "id": "00159",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00159-02cdf57e-c80b-52fb-82a5-de49277de867-c000.zstd.parquet",
+      "bytes": 567508667,
+      "rows": 5043730
+    },
+    {
+      "index": 160,
+      "id": "00160",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00160-d7b2e3de-4be7-54e0-8706-a430f4d965a7-c000.zstd.parquet",
+      "bytes": 549185450,
+      "rows": 4916917
+    },
+    {
+      "index": 161,
+      "id": "00161",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00161-99a55f83-3ee3-5e01-8110-ed17382c6ded-c000.zstd.parquet",
+      "bytes": 537920183,
+      "rows": 4935762
+    },
+    {
+      "index": 162,
+      "id": "00162",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00162-7c290055-d090-5faf-8c7a-1d3b7c669045-c000.zstd.parquet",
+      "bytes": 546186000,
+      "rows": 4970229
+    },
+    {
+      "index": 163,
+      "id": "00163",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00163-a3ce060f-c0ca-5093-afd9-853aaba05f83-c000.zstd.parquet",
+      "bytes": 556994338,
+      "rows": 4978514
+    },
+    {
+      "index": 164,
+      "id": "00164",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00164-bbaf4761-9884-5ec2-b01f-a286a1eacc5c-c000.zstd.parquet",
+      "bytes": 560707460,
+      "rows": 4963218
+    },
+    {
+      "index": 165,
+      "id": "00165",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00165-ad76bc00-9dac-59f2-8f31-3b556b8d1e20-c000.zstd.parquet",
+      "bytes": 555537314,
+      "rows": 4983163
+    },
+    {
+      "index": 166,
+      "id": "00166",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00166-49f7f058-0e82-5c09-9f99-87adaa261e60-c000.zstd.parquet",
+      "bytes": 552286500,
+      "rows": 5001151
+    },
+    {
+      "index": 167,
+      "id": "00167",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00167-313ee4cf-3ebc-5f23-8c75-cefa16ae49eb-c000.zstd.parquet",
+      "bytes": 576786227,
+      "rows": 4978304
+    },
+    {
+      "index": 168,
+      "id": "00168",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00168-1132b013-41f3-5e26-9364-aca05cce9983-c000.zstd.parquet",
+      "bytes": 590251981,
+      "rows": 5017290
+    },
+    {
+      "index": 169,
+      "id": "00169",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00169-dd0f9032-3d7b-577e-a29c-4cd73a79bee9-c000.zstd.parquet",
+      "bytes": 546728279,
+      "rows": 5005305
+    },
+    {
+      "index": 170,
+      "id": "00170",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00170-f44f6979-8623-59cb-9a12-efeceb27cecf-c000.zstd.parquet",
+      "bytes": 565256797,
+      "rows": 4991408
+    },
+    {
+      "index": 171,
+      "id": "00171",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00171-5c39fd8d-f133-5be2-a3eb-5c4e6d5c2bc0-c000.zstd.parquet",
+      "bytes": 541734423,
+      "rows": 5029615
+    },
+    {
+      "index": 172,
+      "id": "00172",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00172-ebacd802-31d2-5c1c-8033-46ba20f06387-c000.zstd.parquet",
+      "bytes": 541400337,
+      "rows": 5001421
+    },
+    {
+      "index": 173,
+      "id": "00173",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00173-231edaab-2e1e-5eda-8c97-4912ca2078a3-c000.zstd.parquet",
+      "bytes": 545271647,
+      "rows": 4977495
+    },
+    {
+      "index": 174,
+      "id": "00174",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00174-eb5e6af1-2da6-589e-a4d9-5af711e2724d-c000.zstd.parquet",
+      "bytes": 549627625,
+      "rows": 4964996
+    },
+    {
+      "index": 175,
+      "id": "00175",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00175-a460eb08-14be-500a-983d-05ac2f856c77-c000.zstd.parquet",
+      "bytes": 542028770,
+      "rows": 4966612
+    },
+    {
+      "index": 176,
+      "id": "00176",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00176-fba04557-e74b-5848-a24f-dc84874aae30-c000.zstd.parquet",
+      "bytes": 581942753,
+      "rows": 5059207
+    },
+    {
+      "index": 177,
+      "id": "00177",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00177-ab928942-73d1-5d79-8686-eea374e4eeb8-c000.zstd.parquet",
+      "bytes": 623860033,
+      "rows": 5014617
+    },
+    {
+      "index": 178,
+      "id": "00178",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00178-ccc2f06a-e1ea-59b4-b19a-0c9a036fe4a4-c000.zstd.parquet",
+      "bytes": 548213077,
+      "rows": 5021813
+    },
+    {
+      "index": 179,
+      "id": "00179",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00179-3cbdb223-2581-5ee7-93af-02de745e14b0-c000.zstd.parquet",
+      "bytes": 607000226,
+      "rows": 4994747
+    },
+    {
+      "index": 180,
+      "id": "00180",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00180-87e14a47-d218-5d17-8909-2042801d9d7c-c000.zstd.parquet",
+      "bytes": 556409219,
+      "rows": 4969010
+    },
+    {
+      "index": 181,
+      "id": "00181",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00181-e7de2ae0-6274-5feb-87ca-aa5e5063b64d-c000.zstd.parquet",
+      "bytes": 560169669,
+      "rows": 4993221
+    },
+    {
+      "index": 182,
+      "id": "00182",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00182-8bc981be-193e-525d-a51f-fe18f7695b89-c000.zstd.parquet",
+      "bytes": 677198427,
+      "rows": 4959897
+    },
+    {
+      "index": 183,
+      "id": "00183",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00183-6ba51642-2707-5388-9a38-84f6231231fb-c000.zstd.parquet",
+      "bytes": 533536737,
+      "rows": 4943507
+    },
+    {
+      "index": 184,
+      "id": "00184",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00184-c9358211-ea77-5892-98ec-f864104f03e3-c000.zstd.parquet",
+      "bytes": 597575998,
+      "rows": 5044288
+    },
+    {
+      "index": 185,
+      "id": "00185",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00185-26eb9648-b69d-53bc-b520-9386a4b4c1f1-c000.zstd.parquet",
+      "bytes": 505820240,
+      "rows": 5030127
+    },
+    {
+      "index": 186,
+      "id": "00186",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00186-cd007400-3bf0-510c-b9e4-50d332a96047-c000.zstd.parquet",
+      "bytes": 549173237,
+      "rows": 5010377
+    },
+    {
+      "index": 187,
+      "id": "00187",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00187-d536dc16-6bf8-5b6d-8800-af79113ce0d8-c000.zstd.parquet",
+      "bytes": 539898395,
+      "rows": 4991341
+    },
+    {
+      "index": 188,
+      "id": "00188",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00188-485baf71-3a5b-5d44-b5d7-6674f6b3dbf6-c000.zstd.parquet",
+      "bytes": 498799278,
+      "rows": 4981944
+    },
+    {
+      "index": 189,
+      "id": "00189",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00189-744277dc-a121-5950-b152-cb03525de75b-c000.zstd.parquet",
+      "bytes": 507772861,
+      "rows": 5040443
+    },
+    {
+      "index": 190,
+      "id": "00190",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00190-f18ab446-0a67-5a5f-865b-e7a44203947f-c000.zstd.parquet",
+      "bytes": 506423456,
+      "rows": 4962531
+    },
+    {
+      "index": 191,
+      "id": "00191",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00191-e062d796-9563-57a1-bcce-7e0790013bfb-c000.zstd.parquet",
+      "bytes": 547734782,
+      "rows": 5009874
+    },
+    {
+      "index": 192,
+      "id": "00192",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00192-98ac43ca-cf9c-5abf-a015-45166fe7b2aa-c000.zstd.parquet",
+      "bytes": 567300206,
+      "rows": 4959158
+    },
+    {
+      "index": 193,
+      "id": "00193",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00193-ea9b52d4-54b7-5488-9fbe-537dbc088389-c000.zstd.parquet",
+      "bytes": 615985285,
+      "rows": 4953477
+    },
+    {
+      "index": 194,
+      "id": "00194",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00194-bd0706d3-caf4-5d02-b148-ff57539add33-c000.zstd.parquet",
+      "bytes": 633912283,
+      "rows": 4959236
+    },
+    {
+      "index": 195,
+      "id": "00195",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00195-ab271672-4c58-5d3a-acfe-36199008349f-c000.zstd.parquet",
+      "bytes": 631038141,
+      "rows": 5037121
+    },
+    {
+      "index": 196,
+      "id": "00196",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00196-fb11b61d-70ab-55b1-92fd-9bc5aca3e072-c000.zstd.parquet",
+      "bytes": 574649736,
+      "rows": 4998902
+    },
+    {
+      "index": 197,
+      "id": "00197",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00197-ce26e714-01a2-5c14-ad9f-45ea9c75e7d4-c000.zstd.parquet",
+      "bytes": 585013700,
+      "rows": 4991181
+    },
+    {
+      "index": 198,
+      "id": "00198",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00198-dc4542bf-b8e0-5744-8540-6f0cf1622eab-c000.zstd.parquet",
+      "bytes": 661695344,
+      "rows": 4986578
+    },
+    {
+      "index": 199,
+      "id": "00199",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00199-2f5eb731-abb9-58da-bb23-c3d70cfbeb9c-c000.zstd.parquet",
+      "bytes": 656515051,
+      "rows": 5025944
+    },
+    {
+      "index": 200,
+      "id": "00200",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00200-3d4815a8-eaee-52cd-8f48-5fb9839b2643-c000.zstd.parquet",
+      "bytes": 612636818,
+      "rows": 4919316
+    },
+    {
+      "index": 201,
+      "id": "00201",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00201-f56d220c-e76e-52e5-99ce-daaffe8b4e3d-c000.zstd.parquet",
+      "bytes": 621089864,
+      "rows": 5034644
+    },
+    {
+      "index": 202,
+      "id": "00202",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00202-66955875-a20f-5b94-bdbb-7cd40a614be1-c000.zstd.parquet",
+      "bytes": 650754427,
+      "rows": 4979576
+    },
+    {
+      "index": 203,
+      "id": "00203",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00203-c712e956-1345-5a93-b12c-b50f8b213a79-c000.zstd.parquet",
+      "bytes": 631167099,
+      "rows": 4967461
+    },
+    {
+      "index": 204,
+      "id": "00204",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00204-0aaa5046-f430-549a-a0ac-cd35c2730f78-c000.zstd.parquet",
+      "bytes": 657310776,
+      "rows": 4946616
+    },
+    {
+      "index": 205,
+      "id": "00205",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00205-fde547cf-4d84-51a0-9e8f-318d53ad7a53-c000.zstd.parquet",
+      "bytes": 614753292,
+      "rows": 4974737
+    },
+    {
+      "index": 206,
+      "id": "00206",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00206-d1dd184b-9546-5b95-8268-310b46ab0af9-c000.zstd.parquet",
+      "bytes": 639459829,
+      "rows": 4952680
+    },
+    {
+      "index": 207,
+      "id": "00207",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00207-9fab72fe-00f1-5e9f-a069-3d841d6db3ff-c000.zstd.parquet",
+      "bytes": 593196255,
+      "rows": 4927903
+    },
+    {
+      "index": 208,
+      "id": "00208",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00208-7b3c547e-6cd5-594d-9bd4-c725a816857b-c000.zstd.parquet",
+      "bytes": 552535133,
+      "rows": 4979684
+    },
+    {
+      "index": 209,
+      "id": "00209",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00209-7a498b95-8743-5dff-9d09-6ca043340289-c000.zstd.parquet",
+      "bytes": 583708983,
+      "rows": 4984308
+    },
+    {
+      "index": 210,
+      "id": "00210",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00210-72afb27c-8625-5389-8ece-4ee3db54db39-c000.zstd.parquet",
+      "bytes": 514608552,
+      "rows": 4983280
+    },
+    {
+      "index": 211,
+      "id": "00211",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00211-db655649-718b-5b9f-8a77-15d03b347321-c000.zstd.parquet",
+      "bytes": 527317957,
+      "rows": 5003188
+    },
+    {
+      "index": 212,
+      "id": "00212",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00212-3b128c1b-9573-5d3a-9580-eebf761ff42b-c000.zstd.parquet",
+      "bytes": 538528173,
+      "rows": 5033987
+    },
+    {
+      "index": 213,
+      "id": "00213",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00213-0d238741-e56a-51e2-a6cd-4d25b5076339-c000.zstd.parquet",
+      "bytes": 559795532,
+      "rows": 4959316
+    },
+    {
+      "index": 214,
+      "id": "00214",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00214-886868ff-3910-58b7-92b3-5b7a236eeb67-c000.zstd.parquet",
+      "bytes": 542431632,
+      "rows": 5048944
+    },
+    {
+      "index": 215,
+      "id": "00215",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00215-8f4ef7c0-f4be-5bb4-bf50-626d429b24f6-c000.zstd.parquet",
+      "bytes": 530881266,
+      "rows": 5014364
+    },
+    {
+      "index": 216,
+      "id": "00216",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00216-8e296b59-8b7e-5e3d-bc2d-975b08ff5ac4-c000.zstd.parquet",
+      "bytes": 546083893,
+      "rows": 5090486
+    },
+    {
+      "index": 217,
+      "id": "00217",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00217-1ba18d8a-dd2a-538b-8142-c5bb93c0697d-c000.zstd.parquet",
+      "bytes": 534396451,
+      "rows": 5078724
+    },
+    {
+      "index": 218,
+      "id": "00218",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00218-defdae91-16c0-5ffc-a342-583f3ad8c94d-c000.zstd.parquet",
+      "bytes": 562694290,
+      "rows": 5017443
+    },
+    {
+      "index": 219,
+      "id": "00219",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00219-fb697ec0-443d-5e09-aad1-94cda2ba05a8-c000.zstd.parquet",
+      "bytes": 528864403,
+      "rows": 5042381
+    },
+    {
+      "index": 220,
+      "id": "00220",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00220-ae69366f-6946-5a8e-80a5-3ebc3b777bfe-c000.zstd.parquet",
+      "bytes": 545208760,
+      "rows": 5016240
+    },
+    {
+      "index": 221,
+      "id": "00221",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00221-960230a6-801e-56ea-99cc-8718a21775fc-c000.zstd.parquet",
+      "bytes": 543151784,
+      "rows": 5076064
+    },
+    {
+      "index": 222,
+      "id": "00222",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00222-29b21783-65d4-5d1e-bd9c-e176b116f1ea-c000.zstd.parquet",
+      "bytes": 524866318,
+      "rows": 5067305
+    },
+    {
+      "index": 223,
+      "id": "00223",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00223-13af02fb-94ec-508d-b2c7-df35c2b4e1a6-c000.zstd.parquet",
+      "bytes": 517194109,
+      "rows": 5059602
+    },
+    {
+      "index": 224,
+      "id": "00224",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00224-6d024520-3e32-5a98-a2f0-765437f50342-c000.zstd.parquet",
+      "bytes": 625633957,
+      "rows": 5013562
+    },
+    {
+      "index": 225,
+      "id": "00225",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00225-fe5488e8-b82e-52e2-9ba5-1ba9e3fc28d9-c000.zstd.parquet",
+      "bytes": 633460440,
+      "rows": 5001448
+    },
+    {
+      "index": 226,
+      "id": "00226",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00226-f2e989f6-97e6-5afe-b3d2-cfd2e6228d37-c000.zstd.parquet",
+      "bytes": 609459333,
+      "rows": 5054907
+    },
+    {
+      "index": 227,
+      "id": "00227",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00227-d9e62918-a439-548f-bef1-b16b3d308f9b-c000.zstd.parquet",
+      "bytes": 659120368,
+      "rows": 5049556
+    },
+    {
+      "index": 228,
+      "id": "00228",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00228-ce3afd30-1db9-5769-a428-0d02d7a90572-c000.zstd.parquet",
+      "bytes": 594939194,
+      "rows": 5011911
+    },
+    {
+      "index": 229,
+      "id": "00229",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00229-3acb2135-aa53-5b12-8ef4-ab56e95125f6-c000.zstd.parquet",
+      "bytes": 621381780,
+      "rows": 5051948
+    },
+    {
+      "index": 230,
+      "id": "00230",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00230-9d7181b3-a532-5b15-8a31-7e5682fc8c2c-c000.zstd.parquet",
+      "bytes": 597009345,
+      "rows": 4990838
+    },
+    {
+      "index": 231,
+      "id": "00231",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00231-fe5514e8-7b98-5531-8166-12fcd91e750f-c000.zstd.parquet",
+      "bytes": 599094937,
+      "rows": 5011141
+    },
+    {
+      "index": 232,
+      "id": "00232",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00232-12e83493-af01-5cc3-be61-baaaaa2fb6e7-c000.zstd.parquet",
+      "bytes": 608116108,
+      "rows": 4968745
+    },
+    {
+      "index": 233,
+      "id": "00233",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00233-01750047-3471-5362-b6fa-65f25a01c54c-c000.zstd.parquet",
+      "bytes": 638240073,
+      "rows": 5001905
+    },
+    {
+      "index": 234,
+      "id": "00234",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00234-ef64a172-fcf2-5b26-8996-f675295b900b-c000.zstd.parquet",
+      "bytes": 645321793,
+      "rows": 4996899
+    },
+    {
+      "index": 235,
+      "id": "00235",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00235-ed6c1dfb-609b-57fe-92fc-78cadd972697-c000.zstd.parquet",
+      "bytes": 624378723,
+      "rows": 4962639
+    },
+    {
+      "index": 236,
+      "id": "00236",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00236-5c0d85f0-bc5d-5862-9061-ca5a86e026e8-c000.zstd.parquet",
+      "bytes": 637965955,
+      "rows": 4963511
+    },
+    {
+      "index": 237,
+      "id": "00237",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00237-166c2f55-e257-5e57-a003-1d75a004b779-c000.zstd.parquet",
+      "bytes": 636779694,
+      "rows": 4994709
+    },
+    {
+      "index": 238,
+      "id": "00238",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00238-33de5545-1cb8-5829-8ed7-f17c532eecd9-c000.zstd.parquet",
+      "bytes": 707428635,
+      "rows": 5027971
+    },
+    {
+      "index": 239,
+      "id": "00239",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00239-7dc030ac-e3e5-5ad3-ae06-d2e3c859ec29-c000.zstd.parquet",
+      "bytes": 685856071,
+      "rows": 5041816
+    },
+    {
+      "index": 240,
+      "id": "00240",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00240-49bfee8c-d080-5444-b342-620a44615cf3-c000.zstd.parquet",
+      "bytes": 634225655,
+      "rows": 4985759
+    },
+    {
+      "index": 241,
+      "id": "00241",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00241-329f3f95-0363-51ad-b8ef-b1f9cf7450e3-c000.zstd.parquet",
+      "bytes": 610845707,
+      "rows": 4994573
+    },
+    {
+      "index": 242,
+      "id": "00242",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00242-d47127b1-5c3e-511a-a69e-ae4197afc51f-c000.zstd.parquet",
+      "bytes": 596335511,
+      "rows": 4958286
+    },
+    {
+      "index": 243,
+      "id": "00243",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00243-5d630c2e-caa0-5a68-9ae8-fdddde337913-c000.zstd.parquet",
+      "bytes": 610229814,
+      "rows": 4974431
+    },
+    {
+      "index": 244,
+      "id": "00244",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00244-b1842509-f8b8-5ef9-9868-7e79ab95734a-c000.zstd.parquet",
+      "bytes": 581364487,
+      "rows": 5008784
+    },
+    {
+      "index": 245,
+      "id": "00245",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00245-5ec6830d-77dc-5018-bcee-1a204c4098fb-c000.zstd.parquet",
+      "bytes": 525887508,
+      "rows": 5042148
+    },
+    {
+      "index": 246,
+      "id": "00246",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00246-fade39ed-d60d-5468-99c1-150f56d6c833-c000.zstd.parquet",
+      "bytes": 525846572,
+      "rows": 5058724
+    },
+    {
+      "index": 247,
+      "id": "00247",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00247-359835d3-8ace-5c14-8213-86fc03a83e08-c000.zstd.parquet",
+      "bytes": 513684775,
+      "rows": 5023885
+    },
+    {
+      "index": 248,
+      "id": "00248",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00248-906be0e6-92a3-57e7-9d45-f69f2fb0b7fd-c000.zstd.parquet",
+      "bytes": 618351718,
+      "rows": 4995609
+    },
+    {
+      "index": 249,
+      "id": "00249",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00249-1e816d6e-194b-58fc-a6d1-afdae9c09cc7-c000.zstd.parquet",
+      "bytes": 592161492,
+      "rows": 5046249
+    },
+    {
+      "index": 250,
+      "id": "00250",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00250-c9e114da-692b-5f39-a614-6cbcaa60e6c1-c000.zstd.parquet",
+      "bytes": 537317442,
+      "rows": 4977403
+    },
+    {
+      "index": 251,
+      "id": "00251",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00251-6ec36dd2-6693-5919-aa28-8931836cb83e-c000.zstd.parquet",
+      "bytes": 512797826,
+      "rows": 4969997
+    },
+    {
+      "index": 252,
+      "id": "00252",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00252-3865ff10-e8f0-506d-926f-fbd0ed371478-c000.zstd.parquet",
+      "bytes": 591669978,
+      "rows": 4970892
+    },
+    {
+      "index": 253,
+      "id": "00253",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00253-5b3fa146-b5f9-5d54-bf1d-ef50238edd7b-c000.zstd.parquet",
+      "bytes": 533709629,
+      "rows": 4975515
+    },
+    {
+      "index": 254,
+      "id": "00254",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00254-a703f601-bc01-5fa6-ac12-7a7845903b29-c000.zstd.parquet",
+      "bytes": 603986277,
+      "rows": 4982015
+    },
+    {
+      "index": 255,
+      "id": "00255",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00255-ec3a067c-a31b-5614-bdbe-1208a1ab0c24-c000.zstd.parquet",
+      "bytes": 582207223,
+      "rows": 4974754
+    },
+    {
+      "index": 256,
+      "id": "00256",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00256-b8c95420-279e-52a4-be2c-c3fffca4551b-c000.zstd.parquet",
+      "bytes": 506649192,
+      "rows": 4924822
+    },
+    {
+      "index": 257,
+      "id": "00257",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00257-26f24bc9-492a-5612-b65d-4f2d9cfc71f4-c000.zstd.parquet",
+      "bytes": 512953114,
+      "rows": 4972186
+    },
+    {
+      "index": 258,
+      "id": "00258",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00258-c89fa4ff-8556-5068-b030-3b66ee42d304-c000.zstd.parquet",
+      "bytes": 508451894,
+      "rows": 4945049
+    },
+    {
+      "index": 259,
+      "id": "00259",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00259-2e8f786d-51ee-5eb0-8acb-45f854da80d8-c000.zstd.parquet",
+      "bytes": 507032056,
+      "rows": 4972306
+    },
+    {
+      "index": 260,
+      "id": "00260",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00260-6469eff2-6bee-56c0-8ad2-0d8fd4ebcfc1-c000.zstd.parquet",
+      "bytes": 540897778,
+      "rows": 4939509
+    },
+    {
+      "index": 261,
+      "id": "00261",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00261-7482f20f-c34d-516b-8459-98337fef88a2-c000.zstd.parquet",
+      "bytes": 537042012,
+      "rows": 4935425
+    },
+    {
+      "index": 262,
+      "id": "00262",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00262-b08112a9-47c7-5574-a2d0-528c68a229d0-c000.zstd.parquet",
+      "bytes": 546631432,
+      "rows": 4881162
+    },
+    {
+      "index": 263,
+      "id": "00263",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00263-5dcd4d0c-e443-5967-b2e5-55dd15b8ba2e-c000.zstd.parquet",
+      "bytes": 547771122,
+      "rows": 4883291
+    },
+    {
+      "index": 264,
+      "id": "00264",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00264-7ac38710-2ab4-53a1-94bd-3ee96d02f412-c000.zstd.parquet",
+      "bytes": 532582194,
+      "rows": 4904141
+    },
+    {
+      "index": 265,
+      "id": "00265",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00265-0995d819-fd50-5f1a-914a-75231294f917-c000.zstd.parquet",
+      "bytes": 527596524,
+      "rows": 4893977
+    },
+    {
+      "index": 266,
+      "id": "00266",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00266-3b4af31a-c4f6-5706-b5e6-07461da820b4-c000.zstd.parquet",
+      "bytes": 503521368,
+      "rows": 4881791
+    },
+    {
+      "index": 267,
+      "id": "00267",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00267-ca564f56-c61c-59c8-a0a5-8f206976c0f6-c000.zstd.parquet",
+      "bytes": 502793232,
+      "rows": 4850674
+    },
+    {
+      "index": 268,
+      "id": "00268",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00268-2015d842-e356-5d9f-a303-22728329524f-c000.zstd.parquet",
+      "bytes": 532053125,
+      "rows": 4959180
+    },
+    {
+      "index": 269,
+      "id": "00269",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00269-ce6d23e3-dd55-5018-9c9a-753882b52eb4-c000.zstd.parquet",
+      "bytes": 504341227,
+      "rows": 4971479
+    },
+    {
+      "index": 270,
+      "id": "00270",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00270-1ea699ed-6a39-56bc-9f5a-bfc48af95d61-c000.zstd.parquet",
+      "bytes": 514699970,
+      "rows": 4930020
+    },
+    {
+      "index": 271,
+      "id": "00271",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00271-2c358373-5c3e-55f8-a691-7d8f19ca15f8-c000.zstd.parquet",
+      "bytes": 524666482,
+      "rows": 4949762
+    },
+    {
+      "index": 272,
+      "id": "00272",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00272-313e6560-ad4f-5ccc-a9b7-33d5629a7058-c000.zstd.parquet",
+      "bytes": 509580159,
+      "rows": 4888701
+    },
+    {
+      "index": 273,
+      "id": "00273",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00273-c9f1d7d7-1203-58a6-a576-efff6af2c34d-c000.zstd.parquet",
+      "bytes": 515304353,
+      "rows": 4921916
+    },
+    {
+      "index": 274,
+      "id": "00274",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00274-f7cfbb8b-17fa-5063-a6c2-eedda5471deb-c000.zstd.parquet",
+      "bytes": 498739360,
+      "rows": 4935833
+    },
+    {
+      "index": 275,
+      "id": "00275",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00275-8d9e5829-3719-500c-a04d-e1575763964e-c000.zstd.parquet",
+      "bytes": 503463763,
+      "rows": 4909271
+    },
+    {
+      "index": 276,
+      "id": "00276",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00276-2e0be370-a7c1-5c5f-a042-8fd167353041-c000.zstd.parquet",
+      "bytes": 511869479,
+      "rows": 4874613
+    },
+    {
+      "index": 277,
+      "id": "00277",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00277-7065b0a1-7587-5531-9b58-ef5dea9b199b-c000.zstd.parquet",
+      "bytes": 506174680,
+      "rows": 4879041
+    },
+    {
+      "index": 278,
+      "id": "00278",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00278-4bb0c534-b299-5ec2-906e-ae095b548cf1-c000.zstd.parquet",
+      "bytes": 499047502,
+      "rows": 4858161
+    },
+    {
+      "index": 279,
+      "id": "00279",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00279-29065682-2b33-56ab-a480-002debd3acaf-c000.zstd.parquet",
+      "bytes": 491698681,
+      "rows": 4911588
+    },
+    {
+      "index": 280,
+      "id": "00280",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00280-60eee0f8-126a-50fc-839a-60d47043b4c6-c000.zstd.parquet",
+      "bytes": 485776781,
+      "rows": 4833391
+    },
+    {
+      "index": 281,
+      "id": "00281",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00281-83d7db42-9ac2-5b03-9391-c6f2a13a45b3-c000.zstd.parquet",
+      "bytes": 485812582,
+      "rows": 4874604
+    },
+    {
+      "index": 282,
+      "id": "00282",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00282-4e6739b9-9a1a-5ea7-98af-279a15e3dc84-c000.zstd.parquet",
+      "bytes": 487369124,
+      "rows": 4828202
+    },
+    {
+      "index": 283,
+      "id": "00283",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00283-987edab8-ccdd-5412-a8d3-1ba4d42d2c29-c000.zstd.parquet",
+      "bytes": 481094330,
+      "rows": 4839554
+    },
+    {
+      "index": 284,
+      "id": "00284",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00284-8c119f3b-91f0-5a56-858e-63093b4482de-c000.zstd.parquet",
+      "bytes": 481905272,
+      "rows": 4848937
+    },
+    {
+      "index": 285,
+      "id": "00285",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00285-8bffcf48-700c-5a0f-badd-471367cae19f-c000.zstd.parquet",
+      "bytes": 478927244,
+      "rows": 4868132
+    },
+    {
+      "index": 286,
+      "id": "00286",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00286-acf38e8b-ca80-58d5-9b72-4bd8a30afd7a-c000.zstd.parquet",
+      "bytes": 480837811,
+      "rows": 4931895
+    },
+    {
+      "index": 287,
+      "id": "00287",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00287-a66d8e68-fd4e-5017-907f-872e97184bd4-c000.zstd.parquet",
+      "bytes": 486952797,
+      "rows": 4910561
+    },
+    {
+      "index": 288,
+      "id": "00288",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00288-28a3d046-de24-53bb-bd50-0444cb513967-c000.zstd.parquet",
+      "bytes": 528953830,
+      "rows": 4853827
+    },
+    {
+      "index": 289,
+      "id": "00289",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00289-ade7a9e7-8589-5374-8a7d-2f86c0f7af59-c000.zstd.parquet",
+      "bytes": 491781839,
+      "rows": 4863705
+    },
+    {
+      "index": 290,
+      "id": "00290",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00290-d8303478-2dbd-5c00-b81d-8c1b08c94c03-c000.zstd.parquet",
+      "bytes": 499512031,
+      "rows": 4856494
+    },
+    {
+      "index": 291,
+      "id": "00291",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00291-f0deb8f3-dd4a-5c80-a9c5-8e190f74ce31-c000.zstd.parquet",
+      "bytes": 497917864,
+      "rows": 4885842
+    },
+    {
+      "index": 292,
+      "id": "00292",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00292-710d8b49-57b2-5b32-b789-02fcea81cc15-c000.zstd.parquet",
+      "bytes": 502180641,
+      "rows": 4927731
+    },
+    {
+      "index": 293,
+      "id": "00293",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00293-c0fcee25-4285-5cc3-800e-7387a8439760-c000.zstd.parquet",
+      "bytes": 500831433,
+      "rows": 4913483
+    },
+    {
+      "index": 294,
+      "id": "00294",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00294-b878ad8e-1e84-57ae-9ff9-df85a4710727-c000.zstd.parquet",
+      "bytes": 500083985,
+      "rows": 4950558
+    },
+    {
+      "index": 295,
+      "id": "00295",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00295-4da36b39-6bb6-5497-a978-f47df64e2751-c000.zstd.parquet",
+      "bytes": 503256469,
+      "rows": 4954607
+    },
+    {
+      "index": 296,
+      "id": "00296",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00296-6a1e4065-958e-558e-867b-5d501b9fce98-c000.zstd.parquet",
+      "bytes": 495814156,
+      "rows": 4901540
+    },
+    {
+      "index": 297,
+      "id": "00297",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00297-3e0ef2e0-3018-598f-8bd3-a7c544d9d476-c000.zstd.parquet",
+      "bytes": 493814100,
+      "rows": 4903815
+    },
+    {
+      "index": 298,
+      "id": "00298",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00298-d3be67af-57af-509a-9652-cd85ec5eaad6-c000.zstd.parquet",
+      "bytes": 483588595,
+      "rows": 4848268
+    },
+    {
+      "index": 299,
+      "id": "00299",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00299-be160b25-9174-595c-9f11-c549cf4f9d2e-c000.zstd.parquet",
+      "bytes": 488216114,
+      "rows": 4889018
+    },
+    {
+      "index": 300,
+      "id": "00300",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00300-60c500bc-3af0-5f65-9014-82b811a41ea5-c000.zstd.parquet",
+      "bytes": 493738916,
+      "rows": 4910186
+    },
+    {
+      "index": 301,
+      "id": "00301",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00301-af1df5a9-8f55-51b5-8afb-e0d15c25cad6-c000.zstd.parquet",
+      "bytes": 498975529,
+      "rows": 4881086
+    },
+    {
+      "index": 302,
+      "id": "00302",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00302-097aab88-da5f-56ef-a5ef-4816beabcf24-c000.zstd.parquet",
+      "bytes": 495353644,
+      "rows": 4881892
+    },
+    {
+      "index": 303,
+      "id": "00303",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00303-2ba33ae5-4573-54e7-9634-329b0bddad55-c000.zstd.parquet",
+      "bytes": 500982657,
+      "rows": 4865741
+    },
+    {
+      "index": 304,
+      "id": "00304",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00304-7e4ba7a4-5f09-5e02-bef9-2b4a2bc7af49-c000.zstd.parquet",
+      "bytes": 493250150,
+      "rows": 4934863
+    },
+    {
+      "index": 305,
+      "id": "00305",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00305-b7a170c2-861d-522d-bd3f-4d48f56a7a07-c000.zstd.parquet",
+      "bytes": 507452744,
+      "rows": 4919772
+    },
+    {
+      "index": 306,
+      "id": "00306",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00306-bb9741a8-6d73-5cdf-8e25-0395d6305b6e-c000.zstd.parquet",
+      "bytes": 499831992,
+      "rows": 4994866
+    },
+    {
+      "index": 307,
+      "id": "00307",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00307-a851a2ec-e9fe-5d78-85b9-7283944851d9-c000.zstd.parquet",
+      "bytes": 498405623,
+      "rows": 4932806
+    },
+    {
+      "index": 308,
+      "id": "00308",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00308-835c5400-7a9f-5202-84b1-242105ae1293-c000.zstd.parquet",
+      "bytes": 517002346,
+      "rows": 4898778
+    },
+    {
+      "index": 309,
+      "id": "00309",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00309-fca74ed8-25bf-59ff-9f0a-afc5b8dc5c1b-c000.zstd.parquet",
+      "bytes": 512693482,
+      "rows": 4867336
+    },
+    {
+      "index": 310,
+      "id": "00310",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00310-8456c74a-da20-57ab-b7bb-83ffa9f4ef57-c000.zstd.parquet",
+      "bytes": 493215161,
+      "rows": 4872327
+    },
+    {
+      "index": 311,
+      "id": "00311",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00311-4ddeec1d-47c3-5690-a599-0310366ee463-c000.zstd.parquet",
+      "bytes": 503080020,
+      "rows": 4956207
+    },
+    {
+      "index": 312,
+      "id": "00312",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00312-5ce5523d-b990-5cfb-9877-a936a9142634-c000.zstd.parquet",
+      "bytes": 487456971,
+      "rows": 4903111
+    },
+    {
+      "index": 313,
+      "id": "00313",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00313-4e72de4f-5f97-5a2b-b50f-e6b1ebd39ab4-c000.zstd.parquet",
+      "bytes": 482910789,
+      "rows": 4878178
+    },
+    {
+      "index": 314,
+      "id": "00314",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00314-ad0e59af-c517-5042-b1ff-4dd998be1693-c000.zstd.parquet",
+      "bytes": 483867142,
+      "rows": 4893077
+    },
+    {
+      "index": 315,
+      "id": "00315",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00315-7952b103-7054-580d-bdf5-3cc99f30d1d3-c000.zstd.parquet",
+      "bytes": 478696534,
+      "rows": 4907917
+    },
+    {
+      "index": 316,
+      "id": "00316",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00316-b2dc6083-078e-5309-9fc5-460722d9c86d-c000.zstd.parquet",
+      "bytes": 485400178,
+      "rows": 4904302
+    },
+    {
+      "index": 317,
+      "id": "00317",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00317-3ddf9a9c-8c2e-5cd8-83f9-7a94de37ef56-c000.zstd.parquet",
+      "bytes": 487925798,
+      "rows": 4920476
+    },
+    {
+      "index": 318,
+      "id": "00318",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00318-671798bb-5f3d-5f2d-ac77-a420618eb034-c000.zstd.parquet",
+      "bytes": 480919800,
+      "rows": 4919177
+    },
+    {
+      "index": 319,
+      "id": "00319",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00319-9db1a105-f827-5d3e-867b-f41468b28588-c000.zstd.parquet",
+      "bytes": 483731623,
+      "rows": 4950003
+    },
+    {
+      "index": 320,
+      "id": "00320",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00320-6cde2e6b-1b49-5626-a35a-5f1df694e6ff-c000.zstd.parquet",
+      "bytes": 508983769,
+      "rows": 4951852
+    },
+    {
+      "index": 321,
+      "id": "00321",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00321-ba13a3c3-954f-5462-9a99-17db40e698c6-c000.zstd.parquet",
+      "bytes": 507015226,
+      "rows": 4924230
+    },
+    {
+      "index": 322,
+      "id": "00322",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00322-6803b5b1-3efe-5bea-b574-c3bb9e696a18-c000.zstd.parquet",
+      "bytes": 513726117,
+      "rows": 4935763
+    },
+    {
+      "index": 323,
+      "id": "00323",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00323-a1847f93-5b0a-59ef-8628-727525f9ad48-c000.zstd.parquet",
+      "bytes": 508251349,
+      "rows": 4956712
+    },
+    {
+      "index": 324,
+      "id": "00324",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00324-c43a132a-e0b8-5783-a6bf-fcded68142d6-c000.zstd.parquet",
+      "bytes": 506152106,
+      "rows": 4949888
+    },
+    {
+      "index": 325,
+      "id": "00325",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00325-f6ef070c-ff2b-5ea5-8697-356221ed1674-c000.zstd.parquet",
+      "bytes": 502898605,
+      "rows": 4942458
+    },
+    {
+      "index": 326,
+      "id": "00326",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00326-02d8e9dd-f627-5608-875d-06e55e75ff70-c000.zstd.parquet",
+      "bytes": 512290870,
+      "rows": 4983342
+    },
+    {
+      "index": 327,
+      "id": "00327",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00327-6cbf363c-a1c4-591d-9e95-fbef9d2c838e-c000.zstd.parquet",
+      "bytes": 506577929,
+      "rows": 4989379
+    },
+    {
+      "index": 328,
+      "id": "00328",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00328-cac4f658-b791-5795-bf45-d758ee6e7162-c000.zstd.parquet",
+      "bytes": 609598432,
+      "rows": 4942052
+    },
+    {
+      "index": 329,
+      "id": "00329",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00329-8659726f-d5d0-5319-928c-4fd1e70e0b76-c000.zstd.parquet",
+      "bytes": 688038374,
+      "rows": 4904709
+    },
+    {
+      "index": 330,
+      "id": "00330",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00330-d83f5528-e957-50e3-8de1-deb1d2664d1c-c000.zstd.parquet",
+      "bytes": 567357602,
+      "rows": 4958259
+    },
+    {
+      "index": 331,
+      "id": "00331",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00331-699da883-c66a-5bba-ac10-5a6b193f7ffc-c000.zstd.parquet",
+      "bytes": 610569870,
+      "rows": 4958209
+    },
+    {
+      "index": 332,
+      "id": "00332",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00332-7f378090-038a-5029-936f-e66dfb7e3bae-c000.zstd.parquet",
+      "bytes": 503047926,
+      "rows": 4907213
+    },
+    {
+      "index": 333,
+      "id": "00333",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00333-9da16fa0-3d1c-5285-a121-be19266f6f5a-c000.zstd.parquet",
+      "bytes": 498787766,
+      "rows": 4972930
+    },
+    {
+      "index": 334,
+      "id": "00334",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00334-bc6b40ea-c7c3-5db3-b269-cf1c8111852a-c000.zstd.parquet",
+      "bytes": 495604432,
+      "rows": 4934784
+    },
+    {
+      "index": 335,
+      "id": "00335",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00335-14d282c4-b544-532a-98c2-fb1be30da586-c000.zstd.parquet",
+      "bytes": 503195795,
+      "rows": 4948864
+    },
+    {
+      "index": 336,
+      "id": "00336",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00336-e52eae5f-97c8-506f-8827-35e2f127faba-c000.zstd.parquet",
+      "bytes": 527787703,
+      "rows": 4912264
+    },
+    {
+      "index": 337,
+      "id": "00337",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00337-bf30f118-9975-5fb5-bc0c-e29008c2f527-c000.zstd.parquet",
+      "bytes": 528495526,
+      "rows": 4925332
+    },
+    {
+      "index": 338,
+      "id": "00338",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00338-0785ffa4-5362-5a00-8aba-cbcbd5a4af60-c000.zstd.parquet",
+      "bytes": 511208739,
+      "rows": 4875184
+    },
+    {
+      "index": 339,
+      "id": "00339",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00339-56c04507-09f7-5449-b82e-86d667d78315-c000.zstd.parquet",
+      "bytes": 525861354,
+      "rows": 4896092
+    },
+    {
+      "index": 340,
+      "id": "00340",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00340-f17bd001-b63d-5254-865e-d3be216b3e4e-c000.zstd.parquet",
+      "bytes": 508699135,
+      "rows": 4925581
+    },
+    {
+      "index": 341,
+      "id": "00341",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00341-12db16d4-e838-5dd7-89d7-549107b84f7f-c000.zstd.parquet",
+      "bytes": 518968918,
+      "rows": 4919512
+    },
+    {
+      "index": 342,
+      "id": "00342",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00342-ff3c8444-c426-59e6-b085-de269070f1da-c000.zstd.parquet",
+      "bytes": 507792660,
+      "rows": 4866008
+    },
+    {
+      "index": 343,
+      "id": "00343",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00343-6cf059cc-23ee-5fe4-9909-ec3352d1bee7-c000.zstd.parquet",
+      "bytes": 497515229,
+      "rows": 4892358
+    },
+    {
+      "index": 344,
+      "id": "00344",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00344-251f976e-d1e8-53b1-9929-076dd86d1b28-c000.zstd.parquet",
+      "bytes": 493058100,
+      "rows": 4939049
+    },
+    {
+      "index": 345,
+      "id": "00345",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00345-2419f9b0-d361-5dfe-8302-27a2fdc8c240-c000.zstd.parquet",
+      "bytes": 519311132,
+      "rows": 4948859
+    },
+    {
+      "index": 346,
+      "id": "00346",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00346-e99958d0-c991-5c3d-927b-48671b1761ea-c000.zstd.parquet",
+      "bytes": 518134012,
+      "rows": 5008586
+    },
+    {
+      "index": 347,
+      "id": "00347",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00347-bb303386-01c8-527b-87a7-2c5360b4bdfc-c000.zstd.parquet",
+      "bytes": 523031504,
+      "rows": 4918333
+    },
+    {
+      "index": 348,
+      "id": "00348",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00348-4679b5c1-4acb-5f57-be2e-82974915c129-c000.zstd.parquet",
+      "bytes": 519402981,
+      "rows": 4881610
+    },
+    {
+      "index": 349,
+      "id": "00349",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00349-30f608eb-6572-50ea-9207-2c4713a21a09-c000.zstd.parquet",
+      "bytes": 500363624,
+      "rows": 4899793
+    },
+    {
+      "index": 350,
+      "id": "00350",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00350-906ec2c0-0685-5c60-992c-c3f9f0b68911-c000.zstd.parquet",
+      "bytes": 506863695,
+      "rows": 4918503
+    },
+    {
+      "index": 351,
+      "id": "00351",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00351-a9e1cc1e-940e-5ab7-a3b8-be8bb0ffe2a3-c000.zstd.parquet",
+      "bytes": 517589948,
+      "rows": 4915017
+    },
+    {
+      "index": 352,
+      "id": "00352",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00352-40f36412-63a7-501f-820b-35fcc66605e9-c000.zstd.parquet",
+      "bytes": 484162944,
+      "rows": 4931798
+    },
+    {
+      "index": 353,
+      "id": "00353",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00353-bafd39cf-d0b0-5197-8302-114211c743c5-c000.zstd.parquet",
+      "bytes": 513001406,
+      "rows": 4932170
+    },
+    {
+      "index": 354,
+      "id": "00354",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00354-4d2055da-019f-5d02-b1fc-d1abc04379d8-c000.zstd.parquet",
+      "bytes": 505678872,
+      "rows": 4887759
+    },
+    {
+      "index": 355,
+      "id": "00355",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00355-d97f64d0-4ca7-597f-b62c-bfdfd9d41e16-c000.zstd.parquet",
+      "bytes": 514112023,
+      "rows": 4942303
+    },
+    {
+      "index": 356,
+      "id": "00356",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00356-498afab9-f100-5b30-ae06-d9f5d41f6a3d-c000.zstd.parquet",
+      "bytes": 473145394,
+      "rows": 4927392
+    },
+    {
+      "index": 357,
+      "id": "00357",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00357-e177fa8e-b9e0-5e76-8ba9-3804d298dcd2-c000.zstd.parquet",
+      "bytes": 488370524,
+      "rows": 4907470
+    },
+    {
+      "index": 358,
+      "id": "00358",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00358-b88a8004-c8b1-57df-a2e5-e6a5b28cee4a-c000.zstd.parquet",
+      "bytes": 496421013,
+      "rows": 4897276
+    },
+    {
+      "index": 359,
+      "id": "00359",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00359-452ef2a0-7d02-5f46-80a7-455493dd3bd9-c000.zstd.parquet",
+      "bytes": 480476984,
+      "rows": 4912638
+    },
+    {
+      "index": 360,
+      "id": "00360",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00360-08e68f02-aaa5-5540-ab16-b55b93a90e12-c000.zstd.parquet",
+      "bytes": 515412284,
+      "rows": 4950622
+    },
+    {
+      "index": 361,
+      "id": "00361",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00361-8e045084-ea12-5908-b675-895c717e648b-c000.zstd.parquet",
+      "bytes": 490458117,
+      "rows": 4893761
+    },
+    {
+      "index": 362,
+      "id": "00362",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00362-c3b54b20-7a8b-5a96-94b5-d14d44e696f9-c000.zstd.parquet",
+      "bytes": 505434268,
+      "rows": 4898855
+    },
+    {
+      "index": 363,
+      "id": "00363",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00363-951b79ba-a008-5776-a6c1-a08a3fbd3a90-c000.zstd.parquet",
+      "bytes": 499989361,
+      "rows": 4871995
+    },
+    {
+      "index": 364,
+      "id": "00364",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00364-38c33513-2671-535e-bbae-4a3b09565424-c000.zstd.parquet",
+      "bytes": 508382049,
+      "rows": 4954429
+    },
+    {
+      "index": 365,
+      "id": "00365",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00365-0ad46bc5-67ba-5840-8b8a-b713ab52d3ce-c000.zstd.parquet",
+      "bytes": 501331010,
+      "rows": 4942852
+    },
+    {
+      "index": 366,
+      "id": "00366",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00366-0fe7702a-2653-539a-be04-dad3cbdda14c-c000.zstd.parquet",
+      "bytes": 492161564,
+      "rows": 4899805
+    },
+    {
+      "index": 367,
+      "id": "00367",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00367-c09aabbd-c37e-5483-8eac-44f60be57dcc-c000.zstd.parquet",
+      "bytes": 495359638,
+      "rows": 4889538
+    },
+    {
+      "index": 368,
+      "id": "00368",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00368-d98d0d1a-44df-5b9f-a68c-e21cf8cb9ba6-c000.zstd.parquet",
+      "bytes": 501427682,
+      "rows": 4951259
+    },
+    {
+      "index": 369,
+      "id": "00369",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00369-ec367c01-a47e-556c-b45a-df7ec00fe69b-c000.zstd.parquet",
+      "bytes": 501560395,
+      "rows": 4922442
+    },
+    {
+      "index": 370,
+      "id": "00370",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00370-261d3083-df11-55c4-9438-226df33851ec-c000.zstd.parquet",
+      "bytes": 499304060,
+      "rows": 4908107
+    },
+    {
+      "index": 371,
+      "id": "00371",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00371-6e9b8c6a-f985-555d-a977-d7b5a27980a2-c000.zstd.parquet",
+      "bytes": 484714760,
+      "rows": 4879901
+    },
+    {
+      "index": 372,
+      "id": "00372",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00372-fb67881b-4bbc-563a-bcfd-98e27ce5ffcc-c000.zstd.parquet",
+      "bytes": 482359785,
+      "rows": 4899818
+    },
+    {
+      "index": 373,
+      "id": "00373",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00373-0e83ac22-79bc-5977-8792-22b8efee5701-c000.zstd.parquet",
+      "bytes": 480797618,
+      "rows": 4920321
+    },
+    {
+      "index": 374,
+      "id": "00374",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00374-1dc4491e-5211-5c25-8eb3-700884839a75-c000.zstd.parquet",
+      "bytes": 487880116,
+      "rows": 4901279
+    },
+    {
+      "index": 375,
+      "id": "00375",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00375-cb4a9fe2-65c9-501b-b104-799427d94fcb-c000.zstd.parquet",
+      "bytes": 481825609,
+      "rows": 4939090
+    },
+    {
+      "index": 376,
+      "id": "00376",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00376-98211d6a-cce0-5a9f-b9bc-9571fe9c8fa3-c000.zstd.parquet",
+      "bytes": 478395228,
+      "rows": 4904764
+    },
+    {
+      "index": 377,
+      "id": "00377",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00377-7a68e55e-d7b0-5b63-b213-4f79883b2211-c000.zstd.parquet",
+      "bytes": 502038868,
+      "rows": 4942557
+    },
+    {
+      "index": 378,
+      "id": "00378",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00378-3e9bfbc5-7575-567d-8381-d42a1a056533-c000.zstd.parquet",
+      "bytes": 479685652,
+      "rows": 4892016
+    },
+    {
+      "index": 379,
+      "id": "00379",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00379-e212b4f7-c097-5073-9694-c739d777758d-c000.zstd.parquet",
+      "bytes": 480071657,
+      "rows": 4918635
+    },
+    {
+      "index": 380,
+      "id": "00380",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00380-33b91b0b-3373-5d30-b825-9b9d5b61dd57-c000.zstd.parquet",
+      "bytes": 477642432,
+      "rows": 4866578
+    },
+    {
+      "index": 381,
+      "id": "00381",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00381-eace7d47-145f-50a1-ad93-7e34f56a92e8-c000.zstd.parquet",
+      "bytes": 494433948,
+      "rows": 4894271
+    },
+    {
+      "index": 382,
+      "id": "00382",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00382-a894e653-891e-54cf-91d4-8e008a72799c-c000.zstd.parquet",
+      "bytes": 498473033,
+      "rows": 4895142
+    },
+    {
+      "index": 383,
+      "id": "00383",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00383-200f02de-e7c5-5365-bd72-c3b9f1c67ec3-c000.zstd.parquet",
+      "bytes": 500053124,
+      "rows": 4893137
+    },
+    {
+      "index": 384,
+      "id": "00384",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00384-3eb496b1-cc75-5748-a633-0449cf44f528-c000.zstd.parquet",
+      "bytes": 551505467,
+      "rows": 4905384
+    },
+    {
+      "index": 385,
+      "id": "00385",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00385-82be6408-14fb-51c1-89b0-93ae23c9516a-c000.zstd.parquet",
+      "bytes": 523449656,
+      "rows": 4883090
+    },
+    {
+      "index": 386,
+      "id": "00386",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00386-497044b6-82b3-58ac-9609-63c3ce740b5b-c000.zstd.parquet",
+      "bytes": 495100893,
+      "rows": 4934180
+    },
+    {
+      "index": 387,
+      "id": "00387",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00387-2145b714-d4f1-5cfd-a478-ec6358d57c58-c000.zstd.parquet",
+      "bytes": 510111157,
+      "rows": 4985470
+    },
+    {
+      "index": 388,
+      "id": "00388",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00388-ce295372-828e-57dd-b275-e124aff61501-c000.zstd.parquet",
+      "bytes": 499502361,
+      "rows": 4921092
+    },
+    {
+      "index": 389,
+      "id": "00389",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00389-7ca01bd0-56a9-5298-8607-410ff9879e0c-c000.zstd.parquet",
+      "bytes": 508569838,
+      "rows": 4947699
+    },
+    {
+      "index": 390,
+      "id": "00390",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00390-26f7d948-0a65-5d60-9ea2-f3ad2a2c71ef-c000.zstd.parquet",
+      "bytes": 497428853,
+      "rows": 4924531
+    },
+    {
+      "index": 391,
+      "id": "00391",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00391-b0d7a999-6c69-5794-b0b4-01c217bcf904-c000.zstd.parquet",
+      "bytes": 507872107,
+      "rows": 4950073
+    },
+    {
+      "index": 392,
+      "id": "00392",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00392-621d42ac-8bc6-554c-9ce5-7235f9a392b3-c000.zstd.parquet",
+      "bytes": 501436101,
+      "rows": 4906528
+    },
+    {
+      "index": 393,
+      "id": "00393",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00393-6dfdf758-eef1-57a3-94ad-a71abead3677-c000.zstd.parquet",
+      "bytes": 503937803,
+      "rows": 4913444
+    },
+    {
+      "index": 394,
+      "id": "00394",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00394-08a873ee-6a4d-570f-ac22-3022a8e5dcb6-c000.zstd.parquet",
+      "bytes": 500344098,
+      "rows": 4907564
+    },
+    {
+      "index": 395,
+      "id": "00395",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00395-3ef6d4a4-022f-5ebf-9465-a4668a7d002b-c000.zstd.parquet",
+      "bytes": 508782423,
+      "rows": 4938345
+    },
+    {
+      "index": 396,
+      "id": "00396",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00396-8f19a253-0a07-5095-8b95-c7e23ecc6767-c000.zstd.parquet",
+      "bytes": 511123996,
+      "rows": 4896877
+    },
+    {
+      "index": 397,
+      "id": "00397",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00397-58823ac4-d749-5501-85d8-82e092eb9114-c000.zstd.parquet",
+      "bytes": 515421005,
+      "rows": 4926620
+    },
+    {
+      "index": 398,
+      "id": "00398",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00398-4f4a69d0-377c-5c0a-92f9-446f289d7add-c000.zstd.parquet",
+      "bytes": 520852609,
+      "rows": 4973114
+    },
+    {
+      "index": 399,
+      "id": "00399",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00399-0a00a1a0-68c9-5931-be9a-f40962887260-c000.zstd.parquet",
+      "bytes": 524906423,
+      "rows": 4981487
+    },
+    {
+      "index": 400,
+      "id": "00400",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00400-a737d7bb-0aec-5f29-b0db-32bda250bdcd-c000.zstd.parquet",
+      "bytes": 508148363,
+      "rows": 4952510
+    },
+    {
+      "index": 401,
+      "id": "00401",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00401-537f1372-030f-52c4-b63e-3ac9655c7289-c000.zstd.parquet",
+      "bytes": 500381769,
+      "rows": 4884862
+    },
+    {
+      "index": 402,
+      "id": "00402",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00402-d321bb23-2054-5286-84df-d56582cf51cb-c000.zstd.parquet",
+      "bytes": 510381253,
+      "rows": 4956514
+    },
+    {
+      "index": 403,
+      "id": "00403",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00403-c3f7c410-76cc-5628-9947-a1a23a9d9a15-c000.zstd.parquet",
+      "bytes": 498912497,
+      "rows": 4940705
+    },
+    {
+      "index": 404,
+      "id": "00404",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00404-3fd048e7-d780-5ce5-8973-4d3496102050-c000.zstd.parquet",
+      "bytes": 509884970,
+      "rows": 4967321
+    },
+    {
+      "index": 405,
+      "id": "00405",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00405-77600283-9049-51c9-ad42-cfd77481d3b2-c000.zstd.parquet",
+      "bytes": 515276123,
+      "rows": 4961842
+    },
+    {
+      "index": 406,
+      "id": "00406",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00406-87f10e40-8e18-518c-a49c-900f375f3eb6-c000.zstd.parquet",
+      "bytes": 493341179,
+      "rows": 4920879
+    },
+    {
+      "index": 407,
+      "id": "00407",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00407-9530cc5b-d98d-554f-a088-3f818fb33614-c000.zstd.parquet",
+      "bytes": 505175199,
+      "rows": 4963333
+    },
+    {
+      "index": 408,
+      "id": "00408",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00408-56e84da2-03f4-53a5-bf2b-65846deb5691-c000.zstd.parquet",
+      "bytes": 493844753,
+      "rows": 4851708
+    },
+    {
+      "index": 409,
+      "id": "00409",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00409-195f0083-5da0-5976-95e7-1e3bf48299bb-c000.zstd.parquet",
+      "bytes": 485876242,
+      "rows": 4830312
+    },
+    {
+      "index": 410,
+      "id": "00410",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00410-97290589-ebec-5d5b-80c0-7a0ec426a079-c000.zstd.parquet",
+      "bytes": 492091282,
+      "rows": 4870272
+    },
+    {
+      "index": 411,
+      "id": "00411",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00411-02aa0976-a396-5410-b4eb-7b1d8f7ac76b-c000.zstd.parquet",
+      "bytes": 490137246,
+      "rows": 4856655
+    },
+    {
+      "index": 412,
+      "id": "00412",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00412-cb4cf08b-9762-57c3-893c-596f961c19d6-c000.zstd.parquet",
+      "bytes": 496701322,
+      "rows": 4926856
+    },
+    {
+      "index": 413,
+      "id": "00413",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00413-2a9a6c40-9b31-533a-885b-ecd8d7942188-c000.zstd.parquet",
+      "bytes": 499478338,
+      "rows": 4974273
+    },
+    {
+      "index": 414,
+      "id": "00414",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00414-288e1f99-f279-5b41-9b1e-14d755682a54-c000.zstd.parquet",
+      "bytes": 498221918,
+      "rows": 4957612
+    },
+    {
+      "index": 415,
+      "id": "00415",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00415-348eebbc-406c-5ffe-98dd-55bf6092f6dd-c000.zstd.parquet",
+      "bytes": 498900896,
+      "rows": 4953486
+    },
+    {
+      "index": 416,
+      "id": "00416",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00416-51a50117-e316-51a6-997f-9682270a7671-c000.zstd.parquet",
+      "bytes": 526801630,
+      "rows": 4991122
+    },
+    {
+      "index": 417,
+      "id": "00417",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00417-86126f63-7570-54d3-8cf9-057f8ab2fedd-c000.zstd.parquet",
+      "bytes": 525087645,
+      "rows": 4983123
+    },
+    {
+      "index": 418,
+      "id": "00418",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00418-625a6f69-c968-5626-81df-98d8eae47880-c000.zstd.parquet",
+      "bytes": 540332389,
+      "rows": 4957422
+    },
+    {
+      "index": 419,
+      "id": "00419",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00419-25abefc4-2e21-5b43-999c-53f992588394-c000.zstd.parquet",
+      "bytes": 542740562,
+      "rows": 5025406
+    },
+    {
+      "index": 420,
+      "id": "00420",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00420-e847fd51-4b6e-5104-a13d-aeaa0195c028-c000.zstd.parquet",
+      "bytes": 526416229,
+      "rows": 4950944
+    },
+    {
+      "index": 421,
+      "id": "00421",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00421-5bd0f316-b2d8-5ffb-a6bb-8ae67da6cbb3-c000.zstd.parquet",
+      "bytes": 514779370,
+      "rows": 4950009
+    },
+    {
+      "index": 422,
+      "id": "00422",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00422-8dbfff2d-067f-5790-a8b0-b8492820bb7f-c000.zstd.parquet",
+      "bytes": 519790670,
+      "rows": 4894824
+    },
+    {
+      "index": 423,
+      "id": "00423",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00423-2e31459b-e56b-5b15-a60a-5847c6a36012-c000.zstd.parquet",
+      "bytes": 513930311,
+      "rows": 4927660
+    },
+    {
+      "index": 424,
+      "id": "00424",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00424-8ffac1c8-e61f-5521-9b7f-cae229f1b3b9-c000.zstd.parquet",
+      "bytes": 508709501,
+      "rows": 4963810
+    },
+    {
+      "index": 425,
+      "id": "00425",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00425-3e5b45cc-d5da-5cd7-833c-4c92e3d0e11d-c000.zstd.parquet",
+      "bytes": 518817344,
+      "rows": 4965653
+    },
+    {
+      "index": 426,
+      "id": "00426",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00426-8d6ef7fc-2704-592e-b314-20ce4c242367-c000.zstd.parquet",
+      "bytes": 505197384,
+      "rows": 4885323
+    },
+    {
+      "index": 427,
+      "id": "00427",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00427-63c8e065-d5aa-5244-9a16-2a2a61b68ce8-c000.zstd.parquet",
+      "bytes": 513698686,
+      "rows": 4904731
+    },
+    {
+      "index": 428,
+      "id": "00428",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00428-a3b57821-4663-5d77-b76e-aacf810270dc-c000.zstd.parquet",
+      "bytes": 516137714,
+      "rows": 4922203
+    },
+    {
+      "index": 429,
+      "id": "00429",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00429-9f655a8f-1e7e-59ae-99be-4a051674442a-c000.zstd.parquet",
+      "bytes": 506515673,
+      "rows": 4968130
+    },
+    {
+      "index": 430,
+      "id": "00430",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00430-24921ad2-cc43-5210-8610-138bbbe3ea9b-c000.zstd.parquet",
+      "bytes": 511913874,
+      "rows": 4965761
+    },
+    {
+      "index": 431,
+      "id": "00431",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00431-a95248b3-5f6c-5965-b0b7-b64d129635ac-c000.zstd.parquet",
+      "bytes": 513422972,
+      "rows": 4969655
+    },
+    {
+      "index": 432,
+      "id": "00432",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00432-da6fd045-2b97-53a0-ae07-0fff1e800b62-c000.zstd.parquet",
+      "bytes": 494950647,
+      "rows": 4877484
+    },
+    {
+      "index": 433,
+      "id": "00433",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00433-2460c9b8-3145-5952-a04f-0a94fe1248bb-c000.zstd.parquet",
+      "bytes": 511919304,
+      "rows": 4905675
+    },
+    {
+      "index": 434,
+      "id": "00434",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00434-a927dabf-7fa9-58a7-a278-1819aab7d8e4-c000.zstd.parquet",
+      "bytes": 500791480,
+      "rows": 4914687
+    },
+    {
+      "index": 435,
+      "id": "00435",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00435-67c055df-62d5-51e8-912c-8e0e3ac8a183-c000.zstd.parquet",
+      "bytes": 498090143,
+      "rows": 4910205
+    },
+    {
+      "index": 436,
+      "id": "00436",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00436-763cd222-230c-5124-a7ea-3de99e4dd9c9-c000.zstd.parquet",
+      "bytes": 509556040,
+      "rows": 4912150
+    },
+    {
+      "index": 437,
+      "id": "00437",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00437-a770c1f4-8919-5e02-bd02-739b6db6f8cf-c000.zstd.parquet",
+      "bytes": 504175285,
+      "rows": 4851705
+    },
+    {
+      "index": 438,
+      "id": "00438",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00438-6e4c0c6c-f351-5b76-aaee-070c93852886-c000.zstd.parquet",
+      "bytes": 516427253,
+      "rows": 4904506
+    },
+    {
+      "index": 439,
+      "id": "00439",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00439-b897247e-6d7a-56b3-93ab-f7e00ebe7f25-c000.zstd.parquet",
+      "bytes": 508363070,
+      "rows": 4905118
+    },
+    {
+      "index": 440,
+      "id": "00440",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00440-b5748b0b-d277-59fb-8cbb-38011ad6bf30-c000.zstd.parquet",
+      "bytes": 502825786,
+      "rows": 4916907
+    },
+    {
+      "index": 441,
+      "id": "00441",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00441-07214d1d-ebc3-5dad-b5f7-56dead768356-c000.zstd.parquet",
+      "bytes": 517299785,
+      "rows": 4926200
+    },
+    {
+      "index": 442,
+      "id": "00442",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00442-8f05d427-06f9-5390-9e91-7400b6c95a40-c000.zstd.parquet",
+      "bytes": 519932638,
+      "rows": 4899605
+    },
+    {
+      "index": 443,
+      "id": "00443",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00443-a6a4c371-e89d-531e-b7bb-27d666f10183-c000.zstd.parquet",
+      "bytes": 504194525,
+      "rows": 4875881
+    },
+    {
+      "index": 444,
+      "id": "00444",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00444-d60e34a9-e1c3-582c-97f5-435bdb85a0da-c000.zstd.parquet",
+      "bytes": 504178875,
+      "rows": 4868441
+    },
+    {
+      "index": 445,
+      "id": "00445",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00445-c4f05b42-a078-57e3-a093-dd8af3ee7ec9-c000.zstd.parquet",
+      "bytes": 500794532,
+      "rows": 4853052
+    },
+    {
+      "index": 446,
+      "id": "00446",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00446-9b8a94bf-1ed6-5123-8ae7-3e2844ffea14-c000.zstd.parquet",
+      "bytes": 505618967,
+      "rows": 4890036
+    },
+    {
+      "index": 447,
+      "id": "00447",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00447-4b6dfb19-2205-5e6a-b6d5-a564fe96e3a0-c000.zstd.parquet",
+      "bytes": 526021485,
+      "rows": 4938436
+    },
+    {
+      "index": 448,
+      "id": "00448",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00448-b7f9a7d3-a46c-5bd3-937a-ebd170a142e3-c000.zstd.parquet",
+      "bytes": 486053200,
+      "rows": 4876650
+    },
+    {
+      "index": 449,
+      "id": "00449",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00449-56c9ff92-67d8-55d3-b772-ab4cd0a28661-c000.zstd.parquet",
+      "bytes": 487354401,
+      "rows": 4917789
+    },
+    {
+      "index": 450,
+      "id": "00450",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00450-b550f7d9-2551-5717-a895-1037f501f91b-c000.zstd.parquet",
+      "bytes": 489823068,
+      "rows": 4928181
+    },
+    {
+      "index": 451,
+      "id": "00451",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00451-03adf9cb-8c09-54b0-acc5-79d05d32ec3c-c000.zstd.parquet",
+      "bytes": 483927083,
+      "rows": 4896982
+    },
+    {
+      "index": 452,
+      "id": "00452",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00452-076701b1-de21-58f0-900f-d42f5b04e80b-c000.zstd.parquet",
+      "bytes": 493294381,
+      "rows": 4961876
+    },
+    {
+      "index": 453,
+      "id": "00453",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00453-5f15c807-82fd-5bb9-84fa-b6be5ad6c192-c000.zstd.parquet",
+      "bytes": 505862956,
+      "rows": 4954024
+    },
+    {
+      "index": 454,
+      "id": "00454",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00454-b882d5ef-78b0-58c8-bc17-7894427e3470-c000.zstd.parquet",
+      "bytes": 497942623,
+      "rows": 4971201
+    },
+    {
+      "index": 455,
+      "id": "00455",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00455-7197d7eb-72d2-561f-9379-566f58a3ef23-c000.zstd.parquet",
+      "bytes": 494796347,
+      "rows": 4942045
+    },
+    {
+      "index": 456,
+      "id": "00456",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00456-73d98d30-fe73-55bd-82ef-21efc40afcb3-c000.zstd.parquet",
+      "bytes": 489881020,
+      "rows": 4935240
+    },
+    {
+      "index": 457,
+      "id": "00457",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00457-86211cee-a4fb-5ece-a2a7-a349813d31f2-c000.zstd.parquet",
+      "bytes": 496098608,
+      "rows": 4940239
+    },
+    {
+      "index": 458,
+      "id": "00458",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00458-10734f48-de3b-5a49-8cc4-d59d5b3d7230-c000.zstd.parquet",
+      "bytes": 496605762,
+      "rows": 4931044
+    },
+    {
+      "index": 459,
+      "id": "00459",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00459-3482ebbd-0836-5e91-9837-9fbca046662d-c000.zstd.parquet",
+      "bytes": 500485106,
+      "rows": 4954089
+    },
+    {
+      "index": 460,
+      "id": "00460",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00460-c967ab0c-7e00-5294-913f-1326f68c8b43-c000.zstd.parquet",
+      "bytes": 503201441,
+      "rows": 4976126
+    },
+    {
+      "index": 461,
+      "id": "00461",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00461-0248b15c-77a2-5395-9c78-9c04c266d3a7-c000.zstd.parquet",
+      "bytes": 492427054,
+      "rows": 4937667
+    },
+    {
+      "index": 462,
+      "id": "00462",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00462-9b03c41e-1eb5-530e-a620-1fe6f6f6bff5-c000.zstd.parquet",
+      "bytes": 483877318,
+      "rows": 4888580
+    },
+    {
+      "index": 463,
+      "id": "00463",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00463-2126ec36-f640-5c9d-af57-57cd0fd0df2a-c000.zstd.parquet",
+      "bytes": 479920679,
+      "rows": 4902916
+    },
+    {
+      "index": 464,
+      "id": "00464",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00464-021ac285-102b-5686-a809-66e16756dfd3-c000.zstd.parquet",
+      "bytes": 505475414,
+      "rows": 4906176
+    },
+    {
+      "index": 465,
+      "id": "00465",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00465-74614bf4-a385-5e6d-8034-7d9a1e2f907f-c000.zstd.parquet",
+      "bytes": 499213584,
+      "rows": 4945022
+    },
+    {
+      "index": 466,
+      "id": "00466",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00466-acd56d24-6908-5c97-b7b0-0e620a9be391-c000.zstd.parquet",
+      "bytes": 490659654,
+      "rows": 4896293
+    },
+    {
+      "index": 467,
+      "id": "00467",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00467-059ebcab-5c89-5c9c-89b0-14196fa032e7-c000.zstd.parquet",
+      "bytes": 481406150,
+      "rows": 4876111
+    },
+    {
+      "index": 468,
+      "id": "00468",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00468-bb4fbb19-a021-5c0c-a559-cc78e216f30e-c000.zstd.parquet",
+      "bytes": 480636938,
+      "rows": 4892094
+    },
+    {
+      "index": 469,
+      "id": "00469",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00469-adf4ffc1-dd39-5e5e-b3b1-0e2c50788269-c000.zstd.parquet",
+      "bytes": 483746133,
+      "rows": 4936629
+    },
+    {
+      "index": 470,
+      "id": "00470",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00470-4177b6e7-2124-549d-8f03-85ff246e56cb-c000.zstd.parquet",
+      "bytes": 471340654,
+      "rows": 4909648
+    },
+    {
+      "index": 471,
+      "id": "00471",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00471-57faba59-a510-5e9e-9d12-b7316acdc184-c000.zstd.parquet",
+      "bytes": 461622114,
+      "rows": 4890707
+    },
+    {
+      "index": 472,
+      "id": "00472",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00472-8141475a-9d3f-53af-b295-ed3ee1ee69f5-c000.zstd.parquet",
+      "bytes": 510661248,
+      "rows": 4999098
+    },
+    {
+      "index": 473,
+      "id": "00473",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00473-05a0f377-3aa9-59a7-a8aa-763a54dfecae-c000.zstd.parquet",
+      "bytes": 506634960,
+      "rows": 4976960
+    },
+    {
+      "index": 474,
+      "id": "00474",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00474-2c76d927-10a1-5839-aabb-5b26b26ca074-c000.zstd.parquet",
+      "bytes": 510127342,
+      "rows": 4972420
+    },
+    {
+      "index": 475,
+      "id": "00475",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00475-b492ed6e-3a9e-5251-8f0d-7cf3771a1c15-c000.zstd.parquet",
+      "bytes": 477508552,
+      "rows": 4886177
+    },
+    {
+      "index": 476,
+      "id": "00476",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00476-3b9b40d2-bead-579d-8eb0-9e6e39fdec3a-c000.zstd.parquet",
+      "bytes": 496435822,
+      "rows": 4893781
+    },
+    {
+      "index": 477,
+      "id": "00477",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00477-3691c6e7-2ad9-53f6-8a6d-47f9b4999a9d-c000.zstd.parquet",
+      "bytes": 508404473,
+      "rows": 4871858
+    },
+    {
+      "index": 478,
+      "id": "00478",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00478-58b30f0a-49f4-50e5-b08c-f54613415c42-c000.zstd.parquet",
+      "bytes": 513096868,
+      "rows": 4970119
+    },
+    {
+      "index": 479,
+      "id": "00479",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00479-b3b21d5f-d9fe-5b6b-91a3-089434da3d5e-c000.zstd.parquet",
+      "bytes": 551536711,
+      "rows": 4911829
+    },
+    {
+      "index": 480,
+      "id": "00480",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00480-79570d25-5e95-5715-9fb5-d198deae5d25-c000.zstd.parquet",
+      "bytes": 484349366,
+      "rows": 4924034
+    },
+    {
+      "index": 481,
+      "id": "00481",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00481-5ccabfe4-d9ba-565e-9489-8fe8a76748ff-c000.zstd.parquet",
+      "bytes": 492524233,
+      "rows": 4898436
+    },
+    {
+      "index": 482,
+      "id": "00482",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00482-a9e60f68-eeaa-532f-9ef7-4c2e9ce18d72-c000.zstd.parquet",
+      "bytes": 486018285,
+      "rows": 4919601
+    },
+    {
+      "index": 483,
+      "id": "00483",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00483-34e6ccad-9ef2-58a2-89a0-df74482e6a4c-c000.zstd.parquet",
+      "bytes": 497152503,
+      "rows": 4926128
+    },
+    {
+      "index": 484,
+      "id": "00484",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00484-80006c5b-34f8-51d5-9065-fa4df197ab9c-c000.zstd.parquet",
+      "bytes": 481849519,
+      "rows": 4921041
+    },
+    {
+      "index": 485,
+      "id": "00485",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00485-9d4c5cbb-906b-5db5-82d6-efee7c090f91-c000.zstd.parquet",
+      "bytes": 475045433,
+      "rows": 4933487
+    },
+    {
+      "index": 486,
+      "id": "00486",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00486-d625ea5f-cfe2-5347-89ae-254b8c1fdee1-c000.zstd.parquet",
+      "bytes": 511014769,
+      "rows": 4984743
+    },
+    {
+      "index": 487,
+      "id": "00487",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00487-ab9d244f-18b6-5e79-b003-b7236c6711b1-c000.zstd.parquet",
+      "bytes": 479138220,
+      "rows": 4919215
+    },
+    {
+      "index": 488,
+      "id": "00488",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00488-6de5a5f5-9c03-59fb-84d5-ebd7aa1eeef5-c000.zstd.parquet",
+      "bytes": 470460914,
+      "rows": 4881900
+    },
+    {
+      "index": 489,
+      "id": "00489",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00489-1d8e36c1-aec9-5e91-95b1-cfab24eacf2b-c000.zstd.parquet",
+      "bytes": 490711232,
+      "rows": 4900855
+    },
+    {
+      "index": 490,
+      "id": "00490",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00490-17584744-bd7e-5aec-8107-b0af4b6696fd-c000.zstd.parquet",
+      "bytes": 482073135,
+      "rows": 4915479
+    },
+    {
+      "index": 491,
+      "id": "00491",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00491-c37f389f-6e77-5489-acf9-6546588c8284-c000.zstd.parquet",
+      "bytes": 487246646,
+      "rows": 4909259
+    },
+    {
+      "index": 492,
+      "id": "00492",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00492-92d5d4d9-405d-5920-ac68-387b1bd0be46-c000.zstd.parquet",
+      "bytes": 499125118,
+      "rows": 4953967
+    },
+    {
+      "index": 493,
+      "id": "00493",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00493-17bfc770-057e-5d59-a130-534d0ad6dc9c-c000.zstd.parquet",
+      "bytes": 502171758,
+      "rows": 4890533
+    },
+    {
+      "index": 494,
+      "id": "00494",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00494-ca020f09-8664-5eb6-8aaf-daba327a1bae-c000.zstd.parquet",
+      "bytes": 503079539,
+      "rows": 4909928
+    },
+    {
+      "index": 495,
+      "id": "00495",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00495-6f109081-7c3a-54c9-abe4-3be070ba6520-c000.zstd.parquet",
+      "bytes": 497155376,
+      "rows": 4922530
+    },
+    {
+      "index": 496,
+      "id": "00496",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00496-aeb7e8a9-c9a6-5f56-a56a-f747e662cfdd-c000.zstd.parquet",
+      "bytes": 529500451,
+      "rows": 4962149
+    },
+    {
+      "index": 497,
+      "id": "00497",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00497-46137f88-3e6b-525b-8902-4d8885ad7072-c000.zstd.parquet",
+      "bytes": 529077654,
+      "rows": 4996144
+    },
+    {
+      "index": 498,
+      "id": "00498",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00498-63a5fc1e-09d8-5e9d-93b8-5ccd82abcd92-c000.zstd.parquet",
+      "bytes": 528840102,
+      "rows": 4977803
+    },
+    {
+      "index": 499,
+      "id": "00499",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00499-606c1969-357a-5c9d-b448-bf383b5be546-c000.zstd.parquet",
+      "bytes": 535016099,
+      "rows": 4999865
+    },
+    {
+      "index": 500,
+      "id": "00500",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00500-38ebe484-5f9f-5a5c-b91a-449bc31f589c-c000.zstd.parquet",
+      "bytes": 528954376,
+      "rows": 5003093
+    },
+    {
+      "index": 501,
+      "id": "00501",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00501-05cd0a8f-c949-5fb5-ac09-33d7ca0e87ef-c000.zstd.parquet",
+      "bytes": 516998816,
+      "rows": 4954236
+    },
+    {
+      "index": 502,
+      "id": "00502",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00502-0d3ba487-6807-52f5-a9f9-a4d4663a6d06-c000.zstd.parquet",
+      "bytes": 562448756,
+      "rows": 5016841
+    },
+    {
+      "index": 503,
+      "id": "00503",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00503-d81247ab-2870-5c12-8fc3-9fb34c9d5edd-c000.zstd.parquet",
+      "bytes": 502684000,
+      "rows": 4978074
+    },
+    {
+      "index": 504,
+      "id": "00504",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00504-37642b24-cf56-5036-a2e6-c97ad0a8226c-c000.zstd.parquet",
+      "bytes": 527539698,
+      "rows": 4976012
+    },
+    {
+      "index": 505,
+      "id": "00505",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00505-2b60dbc3-9116-5a8d-9fe5-b6033b0b57b4-c000.zstd.parquet",
+      "bytes": 485244233,
+      "rows": 4953704
+    },
+    {
+      "index": 506,
+      "id": "00506",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00506-d0b2ff2c-ac10-5afc-971e-445ceba3787a-c000.zstd.parquet",
+      "bytes": 488108894,
+      "rows": 5001052
+    },
+    {
+      "index": 507,
+      "id": "00507",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00507-7916fe5e-6220-51cd-9613-cc41df319585-c000.zstd.parquet",
+      "bytes": 491235213,
+      "rows": 4949510
+    },
+    {
+      "index": 508,
+      "id": "00508",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00508-3c1ccc10-dba5-5c8a-9951-2b5d322250a2-c000.zstd.parquet",
+      "bytes": 493828499,
+      "rows": 4955192
+    },
+    {
+      "index": 509,
+      "id": "00509",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00509-653d258f-1ca1-5127-b824-ef17c184c863-c000.zstd.parquet",
+      "bytes": 507194508,
+      "rows": 4953731
+    },
+    {
+      "index": 510,
+      "id": "00510",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00510-a2679c58-3fa5-54f8-bca2-c5a4c36806a2-c000.zstd.parquet",
+      "bytes": 511888140,
+      "rows": 5024348
+    },
+    {
+      "index": 511,
+      "id": "00511",
+      "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00511-5dcf8371-19ed-5561-b25c-39dfa8239cc7-c000.zstd.parquet",
+      "bytes": 535696617,
+      "rows": 5009352
+    }
+  ],
+  "hazard_original_file": "LS_TH_original.tif",
+  "hazard_original_sha256": "8ea8dddf407d8d8dda3772c3ddcc539071380000cd6d40f626871ea82a2c87fe",
+  "source_nodata": 255,
+  "roster_sha256": "79a41dc670efe7843f56f7f7c586b7ad116bdb1fa0d1652236a11cc46ebde4af",
+  "country_policy": "195 BIT A/B countries; unmatched and multiple-owner points separate; no arbitrary country tie-break",
+  "boundary_manifest": "config/global_boundaries.json",
+  "identity_policy": "Global GERS UUID deduplication; differing geometry/lineage fingerprints quarantined; invalid IDs counted separately",
+  "batch_size": 65536,
+  "workers": 4,
+  "sensitivity": "centroid on all valid geometries; positive-area footprint on deterministic bounded sample",
+  "aws": {
+    "region": "us-west-2",
+    "instance_type": "m7i.2xlarge",
+    "vcpu": 8,
+    "memory_gib": 32,
+    "on_demand_usd_per_hour": 0.4032,
+    "volume_gb": 512,
+    "max_runtime_hours": 12,
+    "assumed_run_budget_usd": 10,
+    "bucket": "jianzbit-landslide-884776996556-usw2",
+    "run_prefix": "runs/global-20261114-v1",
+    "instance_shutdown_behavior": "terminate",
+    "inbound_network_access": "none",
+    "user_budget_usd": 10,
+    "intermediate_retention_days": 7,
+    "compute_ceiling_usd": 4.8384,
+    "budget_policy": "One 12-hour allocation maximum; no automatic replacement or restart; measure first partition; retain checkpoints if remaining work exceeds budget. Includes estimated temporary disk and 7-day intermediate storage allowance; actual billed charges tracked separately."
+  }
+}

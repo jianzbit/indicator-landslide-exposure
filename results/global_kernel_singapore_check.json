@@ -1,0 +1,60 @@
+{
+  "pilot": {
+    "summary": {
+      "mapped_buildings": 232804,
+      "classified_buildings": 200569,
+      "very_low_buildings": 44651,
+      "low_buildings": 154423,
+      "medium_buildings": 954,
+      "high_buildings": 541,
+      "medium_high_buildings": 1495,
+      "unknown_buildings": 32235,
+      "source_nodata_255": 32235,
+      "outside_raster": 0,
+      "invalid_geometry": 0,
+      "unclassified_code": 0,
+      "identity_conflict": 0,
+      "classification_coverage_percent": 86.1535884263157,
+      "medium_high_percent_mapped": 0.6421710967165513,
+      "medium_high_percent_classified": 0.7453793956194626,
+      "mapped_share_upper_percent": 14.488582670400852
+    },
+    "audit": {
+      "input_rows": 284995,
+      "retained_rows": 284995,
+      "invalid_id_rows": 0,
+      "invalid_geometry_rows": 0,
+      "missing_lineage_rows": 0
+    }
+  },
+  "global_boundary": {
+    "summary": {
+      "mapped_buildings": 232804,
+      "classified_buildings": 200569,
+      "very_low_buildings": 44651,
+      "low_buildings": 154423,
+      "medium_buildings": 954,
+      "high_buildings": 541,
+      "medium_high_buildings": 1495,
+      "unknown_buildings": 32235,
+      "source_nodata_255": 32235,
+      "outside_raster": 0,
+      "invalid_geometry": 0,
+      "unclassified_code": 0,
+      "identity_conflict": 0,
+      "classification_coverage_percent": 86.1535884263157,
+      "medium_high_percent_mapped": 0.6421710967165513,
+      "medium_high_percent_classified": 0.7453793956194626,
+      "mapped_share_upper_percent": 14.488582670400852
+    },
+    "audit": {
+      "input_rows": 284995,
+      "retained_rows": 284995,
+      "invalid_id_rows": 0,
+      "invalid_geometry_rows": 0,
+      "missing_lineage_rows": 0
+    }
+  },
+  "exact_pilot_count_regression_passed": true,
+  "scope": "Same bbox source records and source raster; boundary effect reported separately"
+}

@@ -1,0 +1,1180 @@
+{
+  "source_repository": "Building-Insights-Together/indicator-6.1.2-historical-flood",
+  "source_commit": "9acc74bd89bb7e8be2bf466050b5f84574202829",
+  "source_path": "handoff/global_input_manifest.json",
+  "provider": "geoBoundaries gbOpen v6.0.0",
+  "countries": [
+    "AFG",
+    "AGO",
+    "ALB",
+    "AND",
+    "ARE",
+    "ARG",
+    "ARM",
+    "ATG",
+    "AUS",
+    "AUT",
+    "AZE",
+    "BDI",
+    "BEL",
+    "BEN",
+    "BFA",
+    "BGD",
+    "BGR",
+    "BHR",
+    "BHS",
+    "BIH",
+    "BLR",
+    "BLZ",
+    "BOL",
+    "BRA",
+    "BRB",
+    "BRN",
+    "BTN",
+    "BWA",
+    "CAF",
+    "CAN",
+    "CHE",
+    "CHL",
+    "CHN",
+    "CIV",
+    "CMR",
+    "COD",
+    "COG",
+    "COL",
+    "COM",
+    "CPV",
+    "CRI",
+    "CUB",
+    "CYP",
+    "CZE",
+    "DEU",
+    "DJI",
+    "DMA",
+    "DNK",
+    "DOM",
+    "DZA",
+    "ECU",
+    "EGY",
+    "ERI",
+    "ESP",
+    "EST",
+    "ETH",
+    "FIN",
+    "FJI",
+    "FRA",
+    "FSM",
+    "GAB",
+    "GBR",
+    "GEO",
+    "GHA",
+    "GIN",
+    "GMB",
+    "GNB",
+    "GNQ",
+    "GRC",
+    "GRD",
+    "GTM",
+    "GUY",
+    "HND",
+    "HRV",
+    "HTI",
+    "HUN",
+    "IDN",
+    "IND",
+    "IRL",
+    "IRN",
+    "IRQ",
+    "ISL",
+    "ISR",
+    "ITA",
+    "JAM",
+    "JOR",
+    "JPN",
+    "KAZ",
+    "KEN",
+    "KGZ",
+    "KHM",
+    "KIR",
+    "KNA",
+    "KOR",
+    "KWT",
+    "LAO",
+    "LBN",
+    "LBR",
+    "LBY",
+    "LCA",
+    "LIE",
+    "LKA",
+    "LSO",
+    "LTU",
+    "LUX",
+    "LVA",
+    "MAR",
+    "MCO",
+    "MDA",
+    "MDG",
+    "MDV",
+    "MEX",
+    "MHL",
+    "MKD",
+    "MLI",
+    "MLT",
+    "MMR",
+    "MNE",
+    "MNG",
+    "MOZ",
+    "MRT",
+    "MUS",
+    "MWI",
+    "MYS",
+    "NAM",
+    "NER",
+    "NGA",
+    "NIC",
+    "NLD",
+    "NOR",
+    "NPL",
+    "NRU",
+    "NZL",
+    "OMN",
+    "PAK",
+    "PAN",
+    "PER",
+    "PHL",
+    "PLW",
+    "PNG",
+    "POL",
+    "PRK",
+    "PRT",
+    "PRY",
+    "PSE",
+    "QAT",
+    "ROU",
+    "RUS",
+    "RWA",
+    "SAU",
+    "SDN",
+    "SEN",
+    "SGP",
+    "SLB",
+    "SLE",
+    "SLV",
+    "SMR",
+    "SOM",
+    "SRB",
+    "SSD",
+    "STP",
+    "SUR",
+    "SVK",
+    "SVN",
+    "SWE",
+    "SWZ",
+    "SYC",
+    "SYR",
+    "TCD",
+    "TGO",
+    "THA",
+    "TJK",
+    "TKM",
+    "TLS",
+    "TON",
+    "TTO",
+    "TUN",
+    "TUR",
+    "TUV",
+    "TZA",
+    "UGA",
+    "UKR",
+    "URY",
+    "USA",
+    "UZB",
+    "VAT",
+    "VCT",
+    "VEN",
+    "VNM",
+    "VUT",
+    "WSM",
+    "YEM",
+    "ZAF",
+    "ZMB",
+    "ZWE"
+  ],
+  "boundaries": {
+    "AFG": {
+      "url": "https://media.githubusercontent.com/media/wmgeolab/geoBoundaries/v6.0.0/releaseData/gbOpen/AFG/ADM0/geoBoundaries-AFG-ADM0.geojson",
+      "sha256": "b8f29b1529103294ffa659865150ff9cd22f76812d7343b233380b66d6b56489",
+      "bytes": 920726
+    },
+    "AGO": {
+      "url": "https://media.githubusercontent.com/media/wmgeolab/geoBoundaries/v6.0.0/releaseData/gbOpen/AGO/ADM0/geoBoundaries-AGO-ADM0.geojson",
+      "sha256": "0f41c8560f80d2a11ec2c958205e573d360eeb39e269803d753d7a4b42408ea3",
+      "bytes": 1111178
+    },
+    "ALB": {
+      "url": "https://media.githubusercontent.com/media/wmgeolab/geoBoundaries/v6.0.0/releaseData/gbOpen/ALB/ADM0/geoBoundaries-ALB-ADM0.geojson",
+      "sha256": "3a0a49c137a0f12aab530c21846f7b341610319f9b1566fabe08277313e91e36",
+      "bytes": 46840
+    },
+    "AND": {
+      "url": "https://media.githubusercontent.com/media/wmgeolab/geoBoundaries/v6.0.0/releaseData/gbOpen/AND/ADM0/geoBoundaries-AND-ADM0.geojson",
+      "sha256": "d8bce1f35bd12a79ccb27f73bca8a214386d3f68b1eaaec094577bda85cfcc37",
+      "bytes": 29026
+    },
+    "ARE": {
+      "url": "https://media.githubusercontent.com/media/wmgeolab/geoBoundaries/v6.0.0/releaseData/gbOpen/ARE/ADM0/geoBoundaries-ARE-ADM0.geojson",
+      "sha256": "c2d458ef175a0e35a471d51daebf880f5243221a306094a3e8a99fcf744639f2",
+      "bytes": 77676
+    },
+    "ARG": {
+      "url": "https://media.githubusercontent.com/media/wmgeolab/geoBoundaries/v6.0.0/releaseData/gbOpen/ARG/ADM0/geoBoundaries-ARG-ADM0.geojson",
+      "sha256": "268672c529215e837d3d67e0d87cb3ab4754133ca99bbd91932e2448e88c5697",
+      "bytes": 61746
+    },
+    "ARM": {
+      "url": "https://media.githubusercontent.com/media/wmgeolab/geoBoundaries/v6.0.0/releaseData/gbOpen/ARM/ADM0/geoBoundaries-ARM-ADM0.geojson",
+      "sha256": "a21185f410aa03d2dd2949263f82c1855ce4a2ef8104c6e765b5e26674eacb2f",
+      "bytes": 43039
+    },
+    "ATG": {
+      "url": "https://media.githubusercontent.com/media/wmgeolab/geoBoundaries/v6.0.0/releaseData/gbOpen/ATG/ADM0/geoBoundaries-ATG-ADM0.geojson",
+      "sha256": "2b365bcf043f6bb3f39c24bc57804f9a0c7262383df4c576405973e1d0f3b9c1",
+      "bytes": 59064
+    },
+    "AUS": {
+      "url": "https://media.githubusercontent.com/media/wmgeolab/geoBoundaries/v6.0.0/releaseData/gbOpen/AUS/ADM0/geoBoundaries-AUS-ADM0.geojson",
+      "sha256": "3b94c9fa8bb43f35d8257a5129f8a1ec0819ff5bea3bb7657ec7221e48b54ebe",
+      "bytes": 66322651
+    },
+    "AUT": {
+      "url": "https://media.githubusercontent.com/media/wmgeolab/geoBoundaries/v6.0.0/releaseData/gbOpen/AUT/ADM0/geoBoundaries-AUT-ADM0.geojson",
+      "sha256": "4a4a417197ecbf8c78353a68ef23c7534fabfdd8eb5052047a0671b80ed4d1ee",
+      "bytes": 9696839
+    },
+    "AZE": {
+      "url": "https://media.githubusercontent.com/media/wmgeolab/geoBoundaries/v6.0.0/releaseData/gbOpen/AZE/ADM0/geoBoundaries-AZE-ADM0.geojson",
+      "sha256": "cd479a7e829f3c2b4bb0d1af2e21312fd3f55c9d9f0a137fbe826ea771109a9a",
+      "bytes": 11502261
+    },
+    "BDI": {
+      "url": "https://media.githubusercontent.com/media/wmgeolab/geoBoundaries/v6.0.0/releaseData/gbOpen/BDI/ADM0/geoBoundaries-BDI-ADM0.geojson",
+      "sha256": "a720a6b7088a85cdcdcc588a094c78dd90b3f9db07cee28121e149e8ad27e984",
+      "bytes": 38772
+    },
+    "BEL": {
+      "url": "https://media.githubusercontent.com/media/wmgeolab/geoBoundaries/v6.0.0/releaseData/gbOpen/BEL/ADM0/geoBoundaries-BEL-ADM0.geojson",
+      "sha256": "f07c1f47a7e97acf52ddf3bcae19010c4b6d45e68883677eeb4c7567a68bf6da",
+      "bytes": 14888
+    },
+    "BEN": {
+      "url": "https://media.githubusercontent.com/media/wmgeolab/geoBoundaries/v6.0.0/releaseData/gbOpen/BEN/ADM0/geoBoundaries-BEN-ADM0.geojson",
+      "sha256": "3d2460400ce0d578a283bc9a64623ccc1711643ff57d216a081febc17695d72c",
+      "bytes": 17596
+    },
+    "BFA": {
+      "url": "https://media.githubusercontent.com/media/wmgeolab/geoBoundaries/v6.0.0/releaseData/gbOpen/BFA/ADM0/geoBoundaries-BFA-ADM0.geojson",
+      "sha256": "c72a4929aad62dbf96a660858ad9866f288be044695eacb2573a9f8930a9a5b8",
+      "bytes": 43437
+    },
+    "BGD": {
+      "url": "https://media.githubusercontent.com/media/wmgeolab/geoBoundaries/v6.0.0/releaseData/gbOpen/BGD/ADM0/geoBoundaries-BGD-ADM0.geojson",
+      "sha256": "0919f2e708d08dfbd1cc2174e4bd2ce749dbc186d83509a0791b00c90301a6a0",
+      "bytes": 58468
+    },
+    "BGR": {
+      "url": "https://media.githubusercontent.com/media/wmgeolab/geoBoundaries/v6.0.0/releaseData/gbOpen/BGR/ADM0/geoBoundaries-BGR-ADM0.geojson",
+      "sha256": "3b404c556d0587f1feaeb0c64ab0a919b847bb64ef47373ebb5d962c92a88ca2",
+      "bytes": 60807
+    },
+    "BHR": {
+      "url": "https://media.githubusercontent.com/media/wmgeolab/geoBoundaries/v6.0.0/releaseData/gbOpen/BHR/ADM0/geoBoundaries-BHR-ADM0.geojson",
+      "sha256": "90d85c1b5053cc9404e0bb7d24427e5158852fac9f4e9116e451002723ef32cb",
+      "bytes": 362116
+    },
+    "BHS": {
+      "url": "https://media.githubusercontent.com/media/wmgeolab/geoBoundaries/v6.0.0/releaseData/gbOpen/BHS/ADM0/geoBoundaries-BHS-ADM0.geojson",
+      "sha256": "60959c95fae1d772cdc1864374a47a8149d545b294beb2cdf5da5fd23d853bfb",
+      "bytes": 63998
+    },
+    "BIH": {
+      "url": "https://media.githubusercontent.com/media/wmgeolab/geoBoundaries/v6.0.0/releaseData/gbOpen/BIH/ADM0/geoBoundaries-BIH-ADM0.geojson",
+      "sha256": "232763016e600a24eba2adcb888b213bc8e34a8d0ef46a1b6767cf84d4a3db66",
+      "bytes": 749470
+    },
+    "BLR": {
+      "url": "https://media.githubusercontent.com/media/wmgeolab/geoBoundaries/v6.0.0/releaseData/gbOpen/BLR/ADM0/geoBoundaries-BLR-ADM0.geojson",
+      "sha256": "90bef52e5d0787fa9aa2a25f4b8bb4914071b24df9e771301e3e274e6b2c295d",
+      "bytes": 9790
+    },
+    "BLZ": {
+      "url": "https://media.githubusercontent.com/media/wmgeolab/geoBoundaries/v6.0.0/releaseData/gbOpen/BLZ/ADM0/geoBoundaries-BLZ-ADM0.geojson",
+      "sha256": "906387d03c08b7dad2909df24f47c78ede0d32b7a2bee2366c51b8f5a0171b94",
+      "bytes": 589432
+    },
+    "BOL": {
+      "url": "https://media.githubusercontent.com/media/wmgeolab/geoBoundaries/v6.0.0/releaseData/gbOpen/BOL/ADM0/geoBoundaries-BOL-ADM0.geojson",
+      "sha256": "2f3404ae0a0f75653ccb2c240332fcfa2c443d65b0c3c02ec6877209d1be1df4",
+      "bytes": 3574252
+    },
+    "BRA": {
+      "url": "https://media.githubusercontent.com/media/wmgeolab/geoBoundaries/v6.0.0/releaseData/gbOpen/BRA/ADM0/geoBoundaries-BRA-ADM0.geojson",
+      "sha256": "6b85508192ca8274f7d1c8cfeeb3fd0864036bbe8fe82b0ba5da68ef839bd17b",
+      "bytes": 1751248
+    },
+    "BRB": {
+      "url": "https://media.githubusercontent.com/media/wmgeolab/geoBoundaries/v6.0.0/releaseData/gbOpen/BRB/ADM0/geoBoundaries-BRB-ADM0.geojson",
+      "sha256": "fef6d0cb1917ec4b6b06fff514c817fab42e7d40f6dc366b5ab70adb8c687420",
+      "bytes": 32474
+    },
+    "BRN": {
+      "url": "https://media.githubusercontent.com/media/wmgeolab/geoBoundaries/v6.0.0/releaseData/gbOpen/BRN/ADM0/geoBoundaries-BRN-ADM0.geojson",
+      "sha256": "2e98461cde4396b5d25da4fe7dc0605c20be4b4a94156e3892ebdd833eccebe3",
+      "bytes": 154397
+    },
+    "BTN": {
+      "url": "https://media.githubusercontent.com/media/wmgeolab/geoBoundaries/v6.0.0/releaseData/gbOpen/BTN/ADM0/geoBoundaries-BTN-ADM0.geojson",
+      "sha256": "b665894b2b26ae30687997ffebf930d56683a7d9d1a654380538c7b9de6c5d6f",
+      "bytes": 20179
+    },
+    "BWA": {
+      "url": "https://media.githubusercontent.com/media/wmgeolab/geoBoundaries/v6.0.0/releaseData/gbOpen/BWA/ADM0/geoBoundaries-BWA-ADM0.geojson",
+      "sha256": "0adc887849e006b2b7457b7b38ddfd8f08a79928bc8b029528d228bdd20bce10",
+      "bytes": 1638580
+    },
+    "CAF": {
+      "url": "https://media.githubusercontent.com/media/wmgeolab/geoBoundaries/v6.0.0/releaseData/gbOpen/CAF/ADM0/geoBoundaries-CAF-ADM0.geojson",
+      "sha256": "69185569b32c2eeafaf34972936657f5c691a1d140a05643c93157089173ba7c",
+      "bytes": 25820
+    },
+    "CAN": {
+      "url": "https://media.githubusercontent.com/media/wmgeolab/geoBoundaries/v6.0.0/releaseData/gbOpen/CAN/ADM0/geoBoundaries-CAN-ADM0.geojson",
+      "sha256": "09c7526dac3ffbd2438044b5c754ef83e74373fe9d1ff3df1046cccbb2ff5c8e",
+      "bytes": 14476998
+    },
+    "CHE": {
+      "url": "https://media.githubusercontent.com/media/wmgeolab/geoBoundaries/v6.0.0/releaseData/gbOpen/CHE/ADM0/geoBoundaries-CHE-ADM0.geojson",
+      "sha256": "ac1ac9f603a5e6f3d4c2f455e1a25385f5398925ad9333571f437262cb870c45",
+      "bytes": 1999159
+    },
+    "CHL": {
+      "url": "https://media.githubusercontent.com/media/wmgeolab/geoBoundaries/v6.0.0/releaseData/gbOpen/CHL/ADM0/geoBoundaries-CHL-ADM0.geojson",
+      "sha256": "a534b5b38cbd28507f444a5c9fb7a6077d139a96d399aef90f53ea9247725bcf",
+      "bytes": 691476
+    },
+    "CHN": {
+      "url": "https://media.githubusercontent.com/media/wmgeolab/geoBoundaries/v6.0.0/releaseData/gbOpen/CHN/ADM0/geoBoundaries-CHN-ADM0.geojson",
+      "sha256": "6a6cd9dc3d08d4dadb2a280f731a8ef78a5434a36211139c841289e7bc3c96ca",
+      "bytes": 85092
+    },
+    "CIV": {
+      "url": "https://media.githubusercontent.com/media/wmgeolab/geoBoundaries/v6.0.0/releaseData/gbOpen/CIV/ADM0/geoBoundaries-CIV-ADM0.geojson",
+      "sha256": "29333395c60aaa71681d9cffaf00a56d737767adca1644fee9a4cd91f9072b45",
+      "bytes": 62517
+    },
+    "CMR": {
+      "url": "https://media.githubusercontent.com/media/wmgeolab/geoBoundaries/v6.0.0/releaseData/gbOpen/CMR/ADM0/geoBoundaries-CMR-ADM0.geojson",
+      "sha256": "41655e137b0cc1e7655ffc5011d1bfe92c4eb83c83f4a5c8407b1dfdf7065b24",
+      "bytes": 54548
+    },
+    "COD": {
+      "url": "https://media.githubusercontent.com/media/wmgeolab/geoBoundaries/v6.0.0/releaseData/gbOpen/COD/ADM0/geoBoundaries-COD-ADM0.geojson",
+      "sha256": "08b930f8458ad899583ac9670a297b1b70cf5a689d7c28173f8e54dbb0118456",
+      "bytes": 2029692
+    },
+    "COG": {
+      "url": "https://media.githubusercontent.com/media/wmgeolab/geoBoundaries/v6.0.0/releaseData/gbOpen/COG/ADM0/geoBoundaries-COG-ADM0.geojson",
+      "sha256": "9ce5b52b769f1fee3625772430f9c8e885c4d0ba1bb172af3443c641761bf74e",
+      "bytes": 419013
+    },
+    "COL": {
+      "url": "https://media.githubusercontent.com/media/wmgeolab/geoBoundaries/v6.0.0/releaseData/gbOpen/COL/ADM0/geoBoundaries-COL-ADM0.geojson",
+      "sha256": "a675535d08b8fbb9c23fb4ddc8c4d63960665490e063fcbcef3521f0e0e3a3fa",
+      "bytes": 28855
+    },
+    "COM": {
+      "url": "https://media.githubusercontent.com/media/wmgeolab/geoBoundaries/v6.0.0/releaseData/gbOpen/COM/ADM0/geoBoundaries-COM-ADM0.geojson",
+      "sha256": "2278a8e3e4690afae4761fbb655d2ac381d58742992629c29ce48a0fb519e1bb",
+      "bytes": 184561
+    },
+    "CPV": {
+      "url": "https://media.githubusercontent.com/media/wmgeolab/geoBoundaries/v6.0.0/releaseData/gbOpen/CPV/ADM0/geoBoundaries-CPV-ADM0.geojson",
+      "sha256": "202a68dc22c64ddfd082c4611688726d82b692e3a3c19d0fc9bde72242238ee7",
+      "bytes": 722484
+    },
+    "CRI": {
+      "url": "https://media.githubusercontent.com/media/wmgeolab/geoBoundaries/v6.0.0/releaseData/gbOpen/CRI/ADM0/geoBoundaries-CRI-ADM0.geojson",
+      "sha256": "eaffd12dd20503f692647591a78d3e3365dee2a44c17fbfa4b5d7b0c66a86afc",
+      "bytes": 713042
+    },
+    "CUB": {
+      "url": "https://media.githubusercontent.com/media/wmgeolab/geoBoundaries/v6.0.0/releaseData/gbOpen/CUB/ADM0/geoBoundaries-CUB-ADM0.geojson",
+      "sha256": "46df37e61e73bd806eb0091f1dccb6e03e67c27db972f4b56c13676eaf28866f",
+      "bytes": 4293545
+    },
+    "CYP": {
+      "url": "https://media.githubusercontent.com/media/wmgeolab/geoBoundaries/v6.0.0/releaseData/gbOpen/CYP/ADM0/geoBoundaries-CYP-ADM0.geojson",
+      "sha256": "8575529b46a389e0e3a1b9c5600d5477e5085864878bc3db82a93b4c01e28701",
+      "bytes": 610844
+    },
+    "CZE": {
+      "url": "https://media.githubusercontent.com/media/wmgeolab/geoBoundaries/v6.0.0/releaseData/gbOpen/CZE/ADM0/geoBoundaries-CZE-ADM0.geojson",
+      "sha256": "9c62a7529107622951a20bcd45da29cd81d6ee00e48505560289eef4a7e992ed",
+      "bytes": 5150257
+    },
+    "DEU": {
+      "url": "https://media.githubusercontent.com/media/wmgeolab/geoBoundaries/v6.0.0/releaseData/gbOpen/DEU/ADM0/geoBoundaries-DEU-ADM0.geojson",
+      "sha256": "e0c38b9b84e30deab61a43d1356461319a321383245a7d1e2b7e7d6c0cdeea6c",
+      "bytes": 2507132
+    },
+    "DJI": {
+      "url": "https://media.githubusercontent.com/media/wmgeolab/geoBoundaries/v6.0.0/releaseData/gbOpen/DJI/ADM0/geoBoundaries-DJI-ADM0.geojson",
+      "sha256": "c1bcecb566f8ccf8767d90614cb41c5f7bfaa7dfb659668d03057e5392c2eb0d",
+      "bytes": 8388
+    },
+    "DMA": {
+      "url": "https://media.githubusercontent.com/media/wmgeolab/geoBoundaries/v6.0.0/releaseData/gbOpen/DMA/ADM0/geoBoundaries-DMA-ADM0.geojson",
+      "sha256": "7673e23712e06036099647633afdd1ce98a123d436bf3e850ee458fa1c6e7354",
+      "bytes": 40065
+    },
+    "DNK": {
+      "url": "https://media.githubusercontent.com/media/wmgeolab/geoBoundaries/v6.0.0/releaseData/gbOpen/DNK/ADM0/geoBoundaries-DNK-ADM0.geojson",
+      "sha256": "923811348132da4a437dc30a220cf3690c5f7ce41bf1f54a6a6a22d4b400c151",
+      "bytes": 523218
+    },
+    "DOM": {
+      "url": "https://media.githubusercontent.com/media/wmgeolab/geoBoundaries/v6.0.0/releaseData/gbOpen/DOM/ADM0/geoBoundaries-DOM-ADM0.geojson",
+      "sha256": "43c4208fa2fdfc87c5a06bccfc18d97459f0ff8d142c474f61c5f2eecc600491",
+      "bytes": 1784305
+    },
+    "DZA": {
+      "url": "https://media.githubusercontent.com/media/wmgeolab/geoBoundaries/v6.0.0/releaseData/gbOpen/DZA/ADM0/geoBoundaries-DZA-ADM0.geojson",
+      "sha256": "070fff427f3bb8c0f41efab967141d8000134ccdc819decd1bef3ae324270772",
+      "bytes": 1049582
+    },
+    "ECU": {
+      "url": "https://media.githubusercontent.com/media/wmgeolab/geoBoundaries/v6.0.0/releaseData/gbOpen/ECU/ADM0/geoBoundaries-ECU-ADM0.geojson",
+      "sha256": "a47487a5a576596d54f90b7dc8f290d412512a8741c2a8c321be57f2fd2033f5",
+      "bytes": 151191
+    },
+    "EGY": {
+      "url": "https://media.githubusercontent.com/media/wmgeolab/geoBoundaries/v6.0.0/releaseData/gbOpen/EGY/ADM0/geoBoundaries-EGY-ADM0.geojson",
+      "sha256": "41f22a7ab77253d13dccc37e2a6eae93a11c76a7f4c1c7d405487888a94bc172",
+      "bytes": 1393127
+    },
+    "ERI": {
+      "url": "https://media.githubusercontent.com/media/wmgeolab/geoBoundaries/v6.0.0/releaseData/gbOpen/ERI/ADM0/geoBoundaries-ERI-ADM0.geojson",
+      "sha256": "4f9e371ed7e0093c3704eb1a8858e1044560f483b9008483c9d32ecaf2c4ab42",
+      "bytes": 1255038
+    },
+    "ESP": {
+      "url": "https://media.githubusercontent.com/media/wmgeolab/geoBoundaries/v6.0.0/releaseData/gbOpen/ESP/ADM0/geoBoundaries-ESP-ADM0.geojson",
+      "sha256": "047bdfd8c9afdb4f031a0f13bce7d3ebe5e68738d5e5c8fba59ce5e8dff3d6a4",
+      "bytes": 22669249
+    },
+    "EST": {
+      "url": "https://media.githubusercontent.com/media/wmgeolab/geoBoundaries/v6.0.0/releaseData/gbOpen/EST/ADM0/geoBoundaries-EST-ADM0.geojson",
+      "sha256": "a881f2e8fbf9b31ba351d72a35d1becb43f163ed696f2903697cd11d8704552a",
+      "bytes": 14455073
+    },
+    "ETH": {
+      "url": "https://media.githubusercontent.com/media/wmgeolab/geoBoundaries/v6.0.0/releaseData/gbOpen/ETH/ADM0/geoBoundaries-ETH-ADM0.geojson",
+      "sha256": "a50867aacd6414f8c6d40128ebeccec332d64313f7a62daa2fac615d13e2028b",
+      "bytes": 111369
+    },
+    "FIN": {
+      "url": "https://media.githubusercontent.com/media/wmgeolab/geoBoundaries/v6.0.0/releaseData/gbOpen/FIN/ADM0/geoBoundaries-FIN-ADM0.geojson",
+      "sha256": "601acf99ec3f9cde0367c282b162e36c7342ff6c709cf2a3d0edc5ff5ca6f1ab",
+      "bytes": 11113850
+    },
+    "FJI": {
+      "url": "https://media.githubusercontent.com/media/wmgeolab/geoBoundaries/v6.0.0/releaseData/gbOpen/FJI/ADM0/geoBoundaries-FJI-ADM0.geojson",
+      "sha256": "7c0acebc638393cce3ab00770c08652b0872ada3374d372a88e15b4e1e461b6b",
+      "bytes": 1829255
+    },
+    "FRA": {
+      "url": "https://media.githubusercontent.com/media/wmgeolab/geoBoundaries/v6.0.0/releaseData/gbOpen/FRA/ADM0/geoBoundaries-FRA-ADM0.geojson",
+      "sha256": "1b72f8b56b4bb095130be975d507d4e26c47ee40cb5cfa8fd511e5848d16b30b",
+      "bytes": 134001
+    },
+    "FSM": {
+      "url": "https://media.githubusercontent.com/media/wmgeolab/geoBoundaries/v6.0.0/releaseData/gbOpen/FSM/ADM0/geoBoundaries-FSM-ADM0.geojson",
+      "sha256": "b2b6af8a75608299e0d8482e9edf1229d3db77e06f5a07e0cf75f719908cd531",
+      "bytes": 1773868
+    },
+    "GAB": {
+      "url": "https://media.githubusercontent.com/media/wmgeolab/geoBoundaries/v6.0.0/releaseData/gbOpen/GAB/ADM0/geoBoundaries-GAB-ADM0.geojson",
+      "sha256": "665e52a30c0515f50a2c82bcedc01b23ffca2d5fd9183665f6e141c3269a2fff",
+      "bytes": 51267
+    },
+    "GBR": {
+      "url": "https://media.githubusercontent.com/media/wmgeolab/geoBoundaries/v6.0.0/releaseData/gbOpen/GBR/ADM0/geoBoundaries-GBR-ADM0.geojson",
+      "sha256": "06d38130fde6958b5314e6e27b93671175d33247cdb4f1a984c48a3c5623fa00",
+      "bytes": 166441
+    },
+    "GEO": {
+      "url": "https://media.githubusercontent.com/media/wmgeolab/geoBoundaries/v6.0.0/releaseData/gbOpen/GEO/ADM0/geoBoundaries-GEO-ADM0.geojson",
+      "sha256": "fab176ebb6bc1973205a4c9aec035e2fbf36cd4e7a3e7976768fb0a37d96a636",
+      "bytes": 466721
+    },
+    "GHA": {
+      "url": "https://media.githubusercontent.com/media/wmgeolab/geoBoundaries/v6.0.0/releaseData/gbOpen/GHA/ADM0/geoBoundaries-GHA-ADM0.geojson",
+      "sha256": "98d105e5cf791b2b4480efa2f8c02fe7f7512f14a96420a8c7d0a4d48fc275da",
+      "bytes": 68038
+    },
+    "GIN": {
+      "url": "https://media.githubusercontent.com/media/wmgeolab/geoBoundaries/v6.0.0/releaseData/gbOpen/GIN/ADM0/geoBoundaries-GIN-ADM0.geojson",
+      "sha256": "1419a712ed140703ca98b91e07c786f0d1267022af0c6449423cfe70ce592241",
+      "bytes": 2360834
+    },
+    "GMB": {
+      "url": "https://media.githubusercontent.com/media/wmgeolab/geoBoundaries/v6.0.0/releaseData/gbOpen/GMB/ADM0/geoBoundaries-GMB-ADM0.geojson",
+      "sha256": "b44c87350f0df73c3d77cbedb4ddd59944eea20f4497cfbfed9868b6ce07339c",
+      "bytes": 275219
+    },
+    "GNB": {
+      "url": "https://media.githubusercontent.com/media/wmgeolab/geoBoundaries/v6.0.0/releaseData/gbOpen/GNB/ADM0/geoBoundaries-GNB-ADM0.geojson",
+      "sha256": "e11252a920aacc33e882a163373e77d136e87ab53e73d99bd18cb8f7d5fb9c62",
+      "bytes": 1057891
+    },
+    "GNQ": {
+      "url": "https://media.githubusercontent.com/media/wmgeolab/geoBoundaries/v6.0.0/releaseData/gbOpen/GNQ/ADM0/geoBoundaries-GNQ-ADM0.geojson",
+      "sha256": "01a1b701ba5f3ef449ad0a4331472acc3e5091337b9797b5c987eedd6ff36b71",
+      "bytes": 220210
+    },
+    "GRC": {
+      "url": "https://media.githubusercontent.com/media/wmgeolab/geoBoundaries/v6.0.0/releaseData/gbOpen/GRC/ADM0/geoBoundaries-GRC-ADM0.geojson",
+      "sha256": "19ebf43b5ba5254c3c83f155b50715c0a30f6305015950a57ff980c80382b6c5",
+      "bytes": 1070542
+    },
+    "GRD": {
+      "url": "https://media.githubusercontent.com/media/wmgeolab/geoBoundaries/v6.0.0/releaseData/gbOpen/GRD/ADM0/geoBoundaries-GRD-ADM0.geojson",
+      "sha256": "2e6eef255b4ea81b6d7478d12a5e490b1e86bbdadd42004650cd4b277d727480",
+      "bytes": 96022
+    },
+    "GTM": {
+      "url": "https://media.githubusercontent.com/media/wmgeolab/geoBoundaries/v6.0.0/releaseData/gbOpen/GTM/ADM0/geoBoundaries-GTM-ADM0.geojson",
+      "sha256": "7ce168b85197009ddbd1575766f2c896da36374140a2e7cfb88732fa6086cd2c",
+      "bytes": 586613
+    },
+    "GUY": {
+      "url": "https://media.githubusercontent.com/media/wmgeolab/geoBoundaries/v6.0.0/releaseData/gbOpen/GUY/ADM0/geoBoundaries-GUY-ADM0.geojson",
+      "sha256": "168c2f8a9e2b9cc89e0e2dada5b3ff77ca08e8e3c16b6c3290848628b3c01f2a",
+      "bytes": 21569
+    },
+    "HND": {
+      "url": "https://media.githubusercontent.com/media/wmgeolab/geoBoundaries/v6.0.0/releaseData/gbOpen/HND/ADM0/geoBoundaries-HND-ADM0.geojson",
+      "sha256": "132a9ce2a014396258cad5477d445b47a6c41b5b2808cc8792b2102b262f7221",
+      "bytes": 1558168
+    },
+    "HRV": {
+      "url": "https://media.githubusercontent.com/media/wmgeolab/geoBoundaries/v6.0.0/releaseData/gbOpen/HRV/ADM0/geoBoundaries-HRV-ADM0.geojson",
+      "sha256": "ebf65328667a87aecf480d5d6d0994a9b1c418db9f2f91f87c00798538854692",
+      "bytes": 7486877
+    },
+    "HTI": {
+      "url": "https://media.githubusercontent.com/media/wmgeolab/geoBoundaries/v6.0.0/releaseData/gbOpen/HTI/ADM0/geoBoundaries-HTI-ADM0.geojson",
+      "sha256": "07de4bba123bc7863713b6c3fc4b32cbef19b1d686268655fe66dd191031d7a8",
+      "bytes": 1271438
+    },
+    "HUN": {
+      "url": "https://media.githubusercontent.com/media/wmgeolab/geoBoundaries/v6.0.0/releaseData/gbOpen/HUN/ADM0/geoBoundaries-HUN-ADM0.geojson",
+      "sha256": "f499068f28f24f21f059caf5326a0564e60cf0fc84b0d8d5c75da1b85740d5ac",
+      "bytes": 44972
+    },
+    "IDN": {
+      "url": "https://media.githubusercontent.com/media/wmgeolab/geoBoundaries/v6.0.0/releaseData/gbOpen/IDN/ADM0/geoBoundaries-IDN-ADM0.geojson",
+      "sha256": "a5be279919d9fabad069ef8087810bc8f079f90f326b4b06bbcb03aabe60402d",
+      "bytes": 16427659
+    },
+    "IND": {
+      "url": "https://media.githubusercontent.com/media/wmgeolab/geoBoundaries/v6.0.0/releaseData/gbOpen/IND/ADM0/geoBoundaries-IND-ADM0.geojson",
+      "sha256": "2da70afefb5d906bc4d97da2b952e506403340c9523f24fe99644bfa16f0646c",
+      "bytes": 80263
+    },
+    "IRL": {
+      "url": "https://media.githubusercontent.com/media/wmgeolab/geoBoundaries/v6.0.0/releaseData/gbOpen/IRL/ADM0/geoBoundaries-IRL-ADM0.geojson",
+      "sha256": "1ef2988b6d31dcf1f1b67585be3d00f4d9109b831c302ab1d193d1aaf99e478f",
+      "bytes": 9750445
+    },
+    "IRN": {
+      "url": "https://media.githubusercontent.com/media/wmgeolab/geoBoundaries/v6.0.0/releaseData/gbOpen/IRN/ADM0/geoBoundaries-IRN-ADM0.geojson",
+      "sha256": "dfcf06caeeb9c23c7e53e5b38f23c161c6ba5f7e632192e1168fd3fa755235d8",
+      "bytes": 105572
+    },
+    "IRQ": {
+      "url": "https://media.githubusercontent.com/media/wmgeolab/geoBoundaries/v6.0.0/releaseData/gbOpen/IRQ/ADM0/geoBoundaries-IRQ-ADM0.geojson",
+      "sha256": "4d507368da3088b3a18177891930f1518722287e50dafef029a2241a99c81ff6",
+      "bytes": 32648
+    },
+    "ISL": {
+      "url": "https://media.githubusercontent.com/media/wmgeolab/geoBoundaries/v6.0.0/releaseData/gbOpen/ISL/ADM0/geoBoundaries-ISL-ADM0.geojson",
+      "sha256": "2b69f4b826113940dcea2f4ccfb9862a373da8e123555d421fd4d3b7208ca44b",
+      "bytes": 1665195
+    },
+    "ISR": {
+      "url": "https://media.githubusercontent.com/media/wmgeolab/geoBoundaries/v6.0.0/releaseData/gbOpen/ISR/ADM0/geoBoundaries-ISR-ADM0.geojson",
+      "sha256": "f9404cea8820cec808c4ca7b7d018c989c61dd885e006ad72c75a8da086b8dc6",
+      "bytes": 464450
+    },
+    "ITA": {
+      "url": "https://media.githubusercontent.com/media/wmgeolab/geoBoundaries/v6.0.0/releaseData/gbOpen/ITA/ADM0/geoBoundaries-ITA-ADM0.geojson",
+      "sha256": "dd285f91c2877f3667a78fa0dd98d5d31930729059dae31175967c11e5c0b6cd",
+      "bytes": 15257636
+    },
+    "JAM": {
+      "url": "https://media.githubusercontent.com/media/wmgeolab/geoBoundaries/v6.0.0/releaseData/gbOpen/JAM/ADM0/geoBoundaries-JAM-ADM0.geojson",
+      "sha256": "1d1dc557e78dfea0ac39b31ca153e553128ff7c278adc4c529d9e3e8dc775a00",
+      "bytes": 29680
+    },
+    "JOR": {
+      "url": "https://media.githubusercontent.com/media/wmgeolab/geoBoundaries/v6.0.0/releaseData/gbOpen/JOR/ADM0/geoBoundaries-JOR-ADM0.geojson",
+      "sha256": "3aa2993debd498132f7cf3c4d00c1f286b7b575f3ae8e57271b003aafe4cc4ae",
+      "bytes": 34934
+    },
+    "JPN": {
+      "url": "https://media.githubusercontent.com/media/wmgeolab/geoBoundaries/v6.0.0/releaseData/gbOpen/JPN/ADM0/geoBoundaries-JPN-ADM0.geojson",
+      "sha256": "e85d1b2d6155a49d864226d2c4f6de569510b4ff816a940d84ac4e3ed4b9f387",
+      "bytes": 6226529
+    },
+    "KAZ": {
+      "url": "https://media.githubusercontent.com/media/wmgeolab/geoBoundaries/v6.0.0/releaseData/gbOpen/KAZ/ADM0/geoBoundaries-KAZ-ADM0.geojson",
+      "sha256": "6321066f068e5800dd24927d86f531b012705286e2faea566d0a4e10c13aa3e7",
+      "bytes": 1740077
+    },
+    "KEN": {
+      "url": "https://media.githubusercontent.com/media/wmgeolab/geoBoundaries/v6.0.0/releaseData/gbOpen/KEN/ADM0/geoBoundaries-KEN-ADM0.geojson",
+      "sha256": "d398e73be8d52c2ceb817fd8adef0c64df2900808041a996d86262b0a959f0d5",
+      "bytes": 1190338
+    },
+    "KGZ": {
+      "url": "https://media.githubusercontent.com/media/wmgeolab/geoBoundaries/v6.0.0/releaseData/gbOpen/KGZ/ADM0/geoBoundaries-KGZ-ADM0.geojson",
+      "sha256": "f8b290b651125d197c17e24a69ba44311bbc4814a2e9f89fc65ad4ffb49f0904",
+      "bytes": 622405
+    },
+    "KHM": {
+      "url": "https://media.githubusercontent.com/media/wmgeolab/geoBoundaries/v6.0.0/releaseData/gbOpen/KHM/ADM0/geoBoundaries-KHM-ADM0.geojson",
+      "sha256": "39ce64a25b142f2b82ecdeb602e2b6b3d76279758d3338dc53324b33e129bb25",
+      "bytes": 770316
+    },
+    "KIR": {
+      "url": "https://media.githubusercontent.com/media/wmgeolab/geoBoundaries/v6.0.0/releaseData/gbOpen/KIR/ADM0/geoBoundaries-KIR-ADM0.geojson",
+      "sha256": "c54fef587d068f8812ed9d988a387f26c4a185dfe9ca56b79ca8e72c8ed577cb",
+      "bytes": 698086
+    },
+    "KNA": {
+      "url": "https://media.githubusercontent.com/media/wmgeolab/geoBoundaries/v6.0.0/releaseData/gbOpen/KNA/ADM0/geoBoundaries-KNA-ADM0.geojson",
+      "sha256": "99f66800e8a80b1d5dc144077ce2126d9088e60903591c196489124429981c98",
+      "bytes": 28272
+    },
+    "KOR": {
+      "url": "https://media.githubusercontent.com/media/wmgeolab/geoBoundaries/v6.0.0/releaseData/gbOpen/KOR/ADM0/geoBoundaries-KOR-ADM0.geojson",
+      "sha256": "d1bdd343c68b8aae4202693a1e751e27d37f00c83c010db53f5241a22123e41a",
+      "bytes": 119927
+    },
+    "KWT": {
+      "url": "https://media.githubusercontent.com/media/wmgeolab/geoBoundaries/v6.0.0/releaseData/gbOpen/KWT/ADM0/geoBoundaries-KWT-ADM0.geojson",
+      "sha256": "5c43d51e3443c3bf9513870f208423ad2d3c3b984bb722dfb7cedd73099dd630",
+      "bytes": 346167
+    },
+    "LAO": {
+      "url": "https://media.githubusercontent.com/media/wmgeolab/geoBoundaries/v6.0.0/releaseData/gbOpen/LAO/ADM0/geoBoundaries-LAO-ADM0.geojson",
+      "sha256": "e83dff125a5f59cfdb641b376fcca5ce033fdf042b5767d7424ced5b67a86484",
+      "bytes": 1130075
+    },
+    "LBN": {
+      "url": "https://media.githubusercontent.com/media/wmgeolab/geoBoundaries/v6.0.0/releaseData/gbOpen/LBN/ADM0/geoBoundaries-LBN-ADM0.geojson",
+      "sha256": "16ccc9bcf2cc47b07bfd0e75b70128c54d2184f2c0b19bd03234d3ca4a07625a",
+      "bytes": 82092
+    },
+    "LBR": {
+      "url": "https://media.githubusercontent.com/media/wmgeolab/geoBoundaries/v6.0.0/releaseData/gbOpen/LBR/ADM0/geoBoundaries-LBR-ADM0.geojson",
+      "sha256": "9f6bb956d509b5253c97e2f91d81f4671e3210366dd329f0b1d26e0916f8e057",
+      "bytes": 215732
+    },
+    "LBY": {
+      "url": "https://media.githubusercontent.com/media/wmgeolab/geoBoundaries/v6.0.0/releaseData/gbOpen/LBY/ADM0/geoBoundaries-LBY-ADM0.geojson",
+      "sha256": "0423ecbef94741b93875372ecf550cc086759d33d39a51a7abf9ee3d4bf01e7a",
+      "bytes": 25953
+    },
+    "LCA": {
+      "url": "https://media.githubusercontent.com/media/wmgeolab/geoBoundaries/v6.0.0/releaseData/gbOpen/LCA/ADM0/geoBoundaries-LCA-ADM0.geojson",
+      "sha256": "c6356e81642d7501a468a3ef39176383e9c1f011dc37f3a1dfd6f7fd7c090f5f",
+      "bytes": 121144
+    },
+    "LIE": {
+      "url": "https://media.githubusercontent.com/media/wmgeolab/geoBoundaries/v6.0.0/releaseData/gbOpen/LIE/ADM0/geoBoundaries-LIE-ADM0.geojson",
+      "sha256": "9c937c4c2af6339a9c9822ffb72be836738a6b0ca5eb8cd0afe8512ab007a77b",
+      "bytes": 84354
+    },
+    "LKA": {
+      "url": "https://media.githubusercontent.com/media/wmgeolab/geoBoundaries/v6.0.0/releaseData/gbOpen/LKA/ADM0/geoBoundaries-LKA-ADM0.geojson",
+      "sha256": "024219880905a8f467eaeccc8bdeecc0973ba3c2c0b7f108d02feb561f6e653a",
+      "bytes": 460049
+    },
+    "LSO": {
+      "url": "https://media.githubusercontent.com/media/wmgeolab/geoBoundaries/v6.0.0/releaseData/gbOpen/LSO/ADM0/geoBoundaries-LSO-ADM0.geojson",
+      "sha256": "18fcb2856ec7ae0a62aab34522348f2cd74d5e1a6857bce8375495a830c4039e",
+      "bytes": 665335
+    },
+    "LTU": {
+      "url": "https://media.githubusercontent.com/media/wmgeolab/geoBoundaries/v6.0.0/releaseData/gbOpen/LTU/ADM0/geoBoundaries-LTU-ADM0.geojson",
+      "sha256": "4bf1c9f35a3d54157d2de302cbc4cf2bf36c80224b8d6ed189f264acaeac11d2",
+      "bytes": 1850759
+    },
+    "LUX": {
+      "url": "https://media.githubusercontent.com/media/wmgeolab/geoBoundaries/v6.0.0/releaseData/gbOpen/LUX/ADM0/geoBoundaries-LUX-ADM0.geojson",
+      "sha256": "42107f61ef40690d019017a0476e16f3515f2b1ad77acbca26b57363fdd22c06",
+      "bytes": 554508
+    },
+    "LVA": {
+      "url": "https://media.githubusercontent.com/media/wmgeolab/geoBoundaries/v6.0.0/releaseData/gbOpen/LVA/ADM0/geoBoundaries-LVA-ADM0.geojson",
+      "sha256": "4ca9f9bd9e5fba07cfd37f964c213d5fd58293b0f84bae9efed0b8869185b932",
+      "bytes": 2756455
+    },
+    "MAR": {
+      "url": "https://media.githubusercontent.com/media/wmgeolab/geoBoundaries/v6.0.0/releaseData/gbOpen/MAR/ADM0/geoBoundaries-MAR-ADM0.geojson",
+      "sha256": "d6321af537ea2ef3780124a9b447541b11747acbe79b2b0928f50495e770aa35",
+      "bytes": 1723391
+    },
+    "MCO": {
+      "url": "https://media.githubusercontent.com/media/wmgeolab/geoBoundaries/v6.0.0/releaseData/gbOpen/MCO/ADM0/geoBoundaries-MCO-ADM0.geojson",
+      "sha256": "e50bc4a8d1eac83cd7e6f488e8facd6b7d9a5dc1f699dbf2a70cba1499237e3f",
+      "bytes": 19390
+    },
+    "MDA": {
+      "url": "https://media.githubusercontent.com/media/wmgeolab/geoBoundaries/v6.0.0/releaseData/gbOpen/MDA/ADM0/geoBoundaries-MDA-ADM0.geojson",
+      "sha256": "a0c6e7edb0a8716f42dffa72f83400405e607555186070b4a7cf000b2ba52e82",
+      "bytes": 60587
+    },
+    "MDG": {
+      "url": "https://media.githubusercontent.com/media/wmgeolab/geoBoundaries/v6.0.0/releaseData/gbOpen/MDG/ADM0/geoBoundaries-MDG-ADM0.geojson",
+      "sha256": "f4dadc353dbd73fc627753ba0adfbccdde38a3c61a4c2cd852a3d0a8aa797052",
+      "bytes": 2819245
+    },
+    "MDV": {
+      "url": "https://media.githubusercontent.com/media/wmgeolab/geoBoundaries/v6.0.0/releaseData/gbOpen/MDV/ADM0/geoBoundaries-MDV-ADM0.geojson",
+      "sha256": "c96f31cc193cbb996e973d25038c16464cff6ebf2c252bb08a6d6f273808655c",
+      "bytes": 1162184
+    },
+    "MEX": {
+      "url": "https://media.githubusercontent.com/media/wmgeolab/geoBoundaries/v6.0.0/releaseData/gbOpen/MEX/ADM0/geoBoundaries-MEX-ADM0.geojson",
+      "sha256": "b8f55442c1c406127a1c26655b2e0d96e8b201f30277558aceed01a1dbe611f3",
+      "bytes": 9336094
+    },
+    "MHL": {
+      "url": "https://media.githubusercontent.com/media/wmgeolab/geoBoundaries/v6.0.0/releaseData/gbOpen/MHL/ADM0/geoBoundaries-MHL-ADM0.geojson",
+      "sha256": "bdfc2d5d25a151e307ff552651d8a82204abe3850ff5e7b0df48449b50014357",
+      "bytes": 240166
+    },
+    "MKD": {
+      "url": "https://media.githubusercontent.com/media/wmgeolab/geoBoundaries/v6.0.0/releaseData/gbOpen/MKD/ADM0/geoBoundaries-MKD-ADM0.geojson",
+      "sha256": "fa55802d71dcd212edcfba628e357a45e41abfadda4d04ad3e0474c3e7f375ef",
+      "bytes": 81665
+    },
+    "MLI": {
+      "url": "https://media.githubusercontent.com/media/wmgeolab/geoBoundaries/v6.0.0/releaseData/gbOpen/MLI/ADM0/geoBoundaries-MLI-ADM0.geojson",
+      "sha256": "0accb59d68025d01fe3841e3a9352764ede0feaad880c8540a47a0ce23886a04",
+      "bytes": 314027
+    },
+    "MLT": {
+      "url": "https://media.githubusercontent.com/media/wmgeolab/geoBoundaries/v6.0.0/releaseData/gbOpen/MLT/ADM0/geoBoundaries-MLT-ADM0.geojson",
+      "sha256": "22e7afbc1cfd755a808397509f21c39193586316585102e9d49372bdf997539c",
+      "bytes": 211932
+    },
+    "MMR": {
+      "url": "https://media.githubusercontent.com/media/wmgeolab/geoBoundaries/v6.0.0/releaseData/gbOpen/MMR/ADM0/geoBoundaries-MMR-ADM0.geojson",
+      "sha256": "9530fbadbe0669953ac5be11cdcc4047e4ac200bde8e91d054ad71910d94aa47",
+      "bytes": 1491162
+    },
+    "MNE": {
+      "url": "https://media.githubusercontent.com/media/wmgeolab/geoBoundaries/v6.0.0/releaseData/gbOpen/MNE/ADM0/geoBoundaries-MNE-ADM0.geojson",
+      "sha256": "14e664699ce743d832c263a5a828a940188a454384ab382b05e120c450b525d3",
+      "bytes": 678490
+    },
+    "MNG": {
+      "url": "https://media.githubusercontent.com/media/wmgeolab/geoBoundaries/v6.0.0/releaseData/gbOpen/MNG/ADM0/geoBoundaries-MNG-ADM0.geojson",
+      "sha256": "49f256d56d404ac538ab58d2e7195f0ba8506d1af6429c9ee484814bb6902c86",
+      "bytes": 538534
+    },
+    "MOZ": {
+      "url": "https://media.githubusercontent.com/media/wmgeolab/geoBoundaries/v6.0.0/releaseData/gbOpen/MOZ/ADM0/geoBoundaries-MOZ-ADM0.geojson",
+      "sha256": "e26242130a94ed7dd7740761ae6cdf2258038d4201a1cd7312c392811add80bc",
+      "bytes": 2996404
+    },
+    "MRT": {
+      "url": "https://media.githubusercontent.com/media/wmgeolab/geoBoundaries/v6.0.0/releaseData/gbOpen/MRT/ADM0/geoBoundaries-MRT-ADM0.geojson",
+      "sha256": "2caa39f4ffe633ff211d332f3b1ce1ea69b932545291f28926acc9f4caa49f87",
+      "bytes": 44150
+    },
+    "MUS": {
+      "url": "https://media.githubusercontent.com/media/wmgeolab/geoBoundaries/v6.0.0/releaseData/gbOpen/MUS/ADM0/geoBoundaries-MUS-ADM0.geojson",
+      "sha256": "305e050f4b523393fc44a1fd79bdec954ab2738db6e22421cf1d1012a4c5f530",
+      "bytes": 317047
+    },
+    "MWI": {
+      "url": "https://media.githubusercontent.com/media/wmgeolab/geoBoundaries/v6.0.0/releaseData/gbOpen/MWI/ADM0/geoBoundaries-MWI-ADM0.geojson",
+      "sha256": "bf377fcb31287cb268d587cc7e39f5572b59785873d0876b21ae2b1563facb18",
+      "bytes": 756942
+    },
+    "MYS": {
+      "url": "https://media.githubusercontent.com/media/wmgeolab/geoBoundaries/v6.0.0/releaseData/gbOpen/MYS/ADM0/geoBoundaries-MYS-ADM0.geojson",
+      "sha256": "feac073b2218fb136819bf590b2ba63c5b5709ce96d830c491a78294155a6416",
+      "bytes": 2614958
+    },
+    "NAM": {
+      "url": "https://media.githubusercontent.com/media/wmgeolab/geoBoundaries/v6.0.0/releaseData/gbOpen/NAM/ADM0/geoBoundaries-NAM-ADM0.geojson",
+      "sha256": "52aa949ff37a6f69af23eba4aebd1c3f894cf38d62d40fa268ca959541116dcd",
+      "bytes": 28546
+    },
+    "NER": {
+      "url": "https://media.githubusercontent.com/media/wmgeolab/geoBoundaries/v6.0.0/releaseData/gbOpen/NER/ADM0/geoBoundaries-NER-ADM0.geojson",
+      "sha256": "b754468404f2e6cf4a8cc277a4cc17a560f40c4e146340bf1dee21d25408fbef",
+      "bytes": 158072
+    },
+    "NGA": {
+      "url": "https://media.githubusercontent.com/media/wmgeolab/geoBoundaries/v6.0.0/releaseData/gbOpen/NGA/ADM0/geoBoundaries-NGA-ADM0.geojson",
+      "sha256": "87deab900607c54338a8cbb8de963a8658f98970259d6a29aeaa763368ccd74e",
+      "bytes": 281692
+    },
+    "NIC": {
+      "url": "https://media.githubusercontent.com/media/wmgeolab/geoBoundaries/v6.0.0/releaseData/gbOpen/NIC/ADM0/geoBoundaries-NIC-ADM0.geojson",
+      "sha256": "5c22d401c46f3899a49320851fd72c37679516178151026122feaf9133f557bd",
+      "bytes": 117005
+    },
+    "NLD": {
+      "url": "https://media.githubusercontent.com/media/wmgeolab/geoBoundaries/v6.0.0/releaseData/gbOpen/NLD/ADM0/geoBoundaries-NLD-ADM0.geojson",
+      "sha256": "ff5b9626f3270f67d42967b1c3db9ac8aa506586e5b103af8f621629317cf341",
+      "bytes": 1387406
+    },
+    "NOR": {
+      "url": "https://media.githubusercontent.com/media/wmgeolab/geoBoundaries/v6.0.0/releaseData/gbOpen/NOR/ADM0/geoBoundaries-NOR-ADM0.geojson",
+      "sha256": "833a22c710768a8a6117ff88fd138ed35088a74415cfd40d7720f7fc330423c4",
+      "bytes": 56165425
+    },
+    "NPL": {
+      "url": "https://media.githubusercontent.com/media/wmgeolab/geoBoundaries/v6.0.0/releaseData/gbOpen/NPL/ADM0/geoBoundaries-NPL-ADM0.geojson",
+      "sha256": "e362dcf5c01c49032cc041580465ed2e1a2545b504538ef1886ac2510534d14b",
+      "bytes": 2540820
+    },
+    "NRU": {
+      "url": "https://media.githubusercontent.com/media/wmgeolab/geoBoundaries/v6.0.0/releaseData/gbOpen/NRU/ADM0/geoBoundaries-NRU-ADM0.geojson",
+      "sha256": "2d730e13e4a0dbdc56aaa153336cbf2a256ef1269626a36eca18188377b964f4",
+      "bytes": 5681
+    },
+    "NZL": {
+      "url": "https://media.githubusercontent.com/media/wmgeolab/geoBoundaries/v6.0.0/releaseData/gbOpen/NZL/ADM0/geoBoundaries-NZL-ADM0.geojson",
+      "sha256": "8ec125c7bb555184c67010d48d77dfbd56f61420c9c8b8b19b529013f22ce5e9",
+      "bytes": 106519463
+    },
+    "OMN": {
+      "url": "https://media.githubusercontent.com/media/wmgeolab/geoBoundaries/v6.0.0/releaseData/gbOpen/OMN/ADM0/geoBoundaries-OMN-ADM0.geojson",
+      "sha256": "f339fabff900bed897b00b26f9abcce20350d81c78c7edbffaab2a2538f9070e",
+      "bytes": 2680000
+    },
+    "PAK": {
+      "url": "https://media.githubusercontent.com/media/wmgeolab/geoBoundaries/v6.0.0/releaseData/gbOpen/PAK/ADM0/geoBoundaries-PAK-ADM0.geojson",
+      "sha256": "cbf6adb01c9fb6c8704a1c1a03cb8e6317d55d10d4ecd063e77f1697d7cec979",
+      "bytes": 2300097
+    },
+    "PAN": {
+      "url": "https://media.githubusercontent.com/media/wmgeolab/geoBoundaries/v6.0.0/releaseData/gbOpen/PAN/ADM0/geoBoundaries-PAN-ADM0.geojson",
+      "sha256": "d07e987e872dcc31122bb59d820bbf94d9274627da09d461d430a1aa9133d1ee",
+      "bytes": 196362
+    },
+    "PER": {
+      "url": "https://media.githubusercontent.com/media/wmgeolab/geoBoundaries/v6.0.0/releaseData/gbOpen/PER/ADM0/geoBoundaries-PER-ADM0.geojson",
+      "sha256": "b1d972eac2cef2cd6df8abf774ac015c4f1727380a8ae62bda99cbfb1693b78b",
+      "bytes": 3285
+    },
+    "PHL": {
+      "url": "https://media.githubusercontent.com/media/wmgeolab/geoBoundaries/v6.0.0/releaseData/gbOpen/PHL/ADM0/geoBoundaries-PHL-ADM0.geojson",
+      "sha256": "821c45c925bb03bf42670785fbc571e777859d9f701cb08d9e9af0754a781b2b",
+      "bytes": 15404190
+    },
+    "PLW": {
+      "url": "https://media.githubusercontent.com/media/wmgeolab/geoBoundaries/v6.0.0/releaseData/gbOpen/PLW/ADM0/geoBoundaries-PLW-ADM0.geojson",
+      "sha256": "cd8428f423f77f5cfb6832d0ef36aefe3a74d148e8ff50d579e6f3df5210ffea",
+      "bytes": 355226
+    },
+    "PNG": {
+      "url": "https://media.githubusercontent.com/media/wmgeolab/geoBoundaries/v6.0.0/releaseData/gbOpen/PNG/ADM0/geoBoundaries-PNG-ADM0.geojson",
+      "sha256": "6427bfcff06b6d63bc3f5c67b4ccbbbd6d3ed31c7b26cfe30e4f073a2f1e9645",
+      "bytes": 3655209
+    },
+    "POL": {
+      "url": "https://media.githubusercontent.com/media/wmgeolab/geoBoundaries/v6.0.0/releaseData/gbOpen/POL/ADM0/geoBoundaries-POL-ADM0.geojson",
+      "sha256": "383bbc0fae52faa1978639202e03849576fd839cdb60f84d3ac88ffed9d7ba3b",
+      "bytes": 1284511
+    },
+    "PRK": {
+      "url": "https://media.githubusercontent.com/media/wmgeolab/geoBoundaries/v6.0.0/releaseData/gbOpen/PRK/ADM0/geoBoundaries-PRK-ADM0.geojson",
+      "sha256": "b3ec4b5ae2b6c08e333c9c90a353c396df36856c77ca60f6b25bdcf03c9a51a5",
+      "bytes": 913753
+    },
+    "PRT": {
+      "url": "https://media.githubusercontent.com/media/wmgeolab/geoBoundaries/v6.0.0/releaseData/gbOpen/PRT/ADM0/geoBoundaries-PRT-ADM0.geojson",
+      "sha256": "268bc925501584a29e80435c606d0f50d6bb7c69cafd91bd96337d6cdcb68c81",
+      "bytes": 15234074
+    },
+    "PRY": {
+      "url": "https://media.githubusercontent.com/media/wmgeolab/geoBoundaries/v6.0.0/releaseData/gbOpen/PRY/ADM0/geoBoundaries-PRY-ADM0.geojson",
+      "sha256": "7204e634c2c1db6c9a7969f26ac57319f8733f28724dcfe642b9792921b461fd",
+      "bytes": 1577972
+    },
+    "PSE": {
+      "url": "https://media.githubusercontent.com/media/wmgeolab/geoBoundaries/v6.0.0/releaseData/gbOpen/PSE/ADM0/geoBoundaries-PSE-ADM0.geojson",
+      "sha256": "d1ea7c029871d6ea204e28d475a42da42cfbfa332192a8b96ab2e79a7d503e47",
+      "bytes": 586919
+    },
+    "QAT": {
+      "url": "https://media.githubusercontent.com/media/wmgeolab/geoBoundaries/v6.0.0/releaseData/gbOpen/QAT/ADM0/geoBoundaries-QAT-ADM0.geojson",
+      "sha256": "c001105b401844e2a1b1dd66f9583f5af6c394f71133bc33e18660d3c6f2dae0",
+      "bytes": 495382
+    },
+    "ROU": {
+      "url": "https://media.githubusercontent.com/media/wmgeolab/geoBoundaries/v6.0.0/releaseData/gbOpen/ROU/ADM0/geoBoundaries-ROU-ADM0.geojson",
+      "sha256": "e1c14a182375e44fcffa9caf2aab4795440aedf81f685a0c49808c7ac7afa11d",
+      "bytes": 112904
+    },
+    "RUS": {
+      "url": "https://media.githubusercontent.com/media/wmgeolab/geoBoundaries/v6.0.0/releaseData/gbOpen/RUS/ADM0/geoBoundaries-RUS-ADM0.geojson",
+      "sha256": "58d73ba1821bcdf909b87b35aca1f27a8b4e22c48affd3541433d559d9ce2bc5",
+      "bytes": 6044166
+    },
+    "RWA": {
+      "url": "https://media.githubusercontent.com/media/wmgeolab/geoBoundaries/v6.0.0/releaseData/gbOpen/RWA/ADM0/geoBoundaries-RWA-ADM0.geojson",
+      "sha256": "f45227d29736a0fd21d49a8262464dcac87978c3b2bfbdcf96d7a7093da1b4ff",
+      "bytes": 3005363
+    },
+    "SAU": {
+      "url": "https://media.githubusercontent.com/media/wmgeolab/geoBoundaries/v6.0.0/releaseData/gbOpen/SAU/ADM0/geoBoundaries-SAU-ADM0.geojson",
+      "sha256": "6fcf11256681d00b5041bbbf3a2bc97ba61e7b309ba5a2f3362194c4b915cb79",
+      "bytes": 2685136
+    },
+    "SDN": {
+      "url": "https://media.githubusercontent.com/media/wmgeolab/geoBoundaries/v6.0.0/releaseData/gbOpen/SDN/ADM0/geoBoundaries-SDN-ADM0.geojson",
+      "sha256": "582b3e7039f4c157c757f8b9d0f4a4d5233df6f900c3db52f7991e0aac57cebd",
+      "bytes": 236947
+    },
+    "SEN": {
+      "url": "https://media.githubusercontent.com/media/wmgeolab/geoBoundaries/v6.0.0/releaseData/gbOpen/SEN/ADM0/geoBoundaries-SEN-ADM0.geojson",
+      "sha256": "59f2240432d0a5688f3707219180297005d5b02f15bbe458eddb2ca10ef99938",
+      "bytes": 405593
+    },
+    "SGP": {
+      "url": "https://media.githubusercontent.com/media/wmgeolab/geoBoundaries/v6.0.0/releaseData/gbOpen/SGP/ADM0/geoBoundaries-SGP-ADM0.geojson",
+      "sha256": "4ee3abeec16f34f9d0ed5139e7af35bfae0c1ea29ac32ca7f27b1967aaea8229",
+      "bytes": 276367
+    },
+    "SLB": {
+      "url": "https://media.githubusercontent.com/media/wmgeolab/geoBoundaries/v6.0.0/releaseData/gbOpen/SLB/ADM0/geoBoundaries-SLB-ADM0.geojson",
+      "sha256": "588d09a0d81cdcd570ca3c668e01c0bb35f6f6dead89335d4ce8653a25df1db5",
+      "bytes": 86876
+    },
+    "SLE": {
+      "url": "https://media.githubusercontent.com/media/wmgeolab/geoBoundaries/v6.0.0/releaseData/gbOpen/SLE/ADM0/geoBoundaries-SLE-ADM0.geojson",
+      "sha256": "164bdfb2d65c067769123a27e7d1672250e56ef309e59b97030bb3b544536eba",
+      "bytes": 364968
+    },
+    "SLV": {
+      "url": "https://media.githubusercontent.com/media/wmgeolab/geoBoundaries/v6.0.0/releaseData/gbOpen/SLV/ADM0/geoBoundaries-SLV-ADM0.geojson",
+      "sha256": "8fe23ee79edc1b57dac6c75c68aa634ad8a1f7fdc9a4f4ba31e102db3807e278",
+      "bytes": 276851
+    },
+    "SMR": {
+      "url": "https://media.githubusercontent.com/media/wmgeolab/geoBoundaries/v6.0.0/releaseData/gbOpen/SMR/ADM0/geoBoundaries-SMR-ADM0.geojson",
+      "sha256": "307094ab877ddc4cb06713f616d9a266907d111360e7a495724188891d3cc3fc",
+      "bytes": 31755
+    },
+    "SOM": {
+      "url": "https://media.githubusercontent.com/media/wmgeolab/geoBoundaries/v6.0.0/releaseData/gbOpen/SOM/ADM0/geoBoundaries-SOM-ADM0.geojson",
+      "sha256": "3790b607df20b8192d36b3a135880bca4ea997b96f3493569090a2c86ab08579",
+      "bytes": 94843
+    },
+    "SRB": {
+      "url": "https://media.githubusercontent.com/media/wmgeolab/geoBoundaries/v6.0.0/releaseData/gbOpen/SRB/ADM0/geoBoundaries-SRB-ADM0.geojson",
+      "sha256": "20b0a61219d56ff757e1b69b50d144cc3f4f7652b5b07eb2096fe3085421c46b",
+      "bytes": 656813
+    },
+    "SSD": {
+      "url": "https://media.githubusercontent.com/media/wmgeolab/geoBoundaries/v6.0.0/releaseData/gbOpen/SSD/ADM0/geoBoundaries-SSD-ADM0.geojson",
+      "sha256": "17f66b43f59b99af732fc1f5026cb07583eefc70462fd3c94c24636901df41c5",
+      "bytes": 326205
+    },
+    "STP": {
+      "url": "https://media.githubusercontent.com/media/wmgeolab/geoBoundaries/v6.0.0/releaseData/gbOpen/STP/ADM0/geoBoundaries-STP-ADM0.geojson",
+      "sha256": "de21f76f08d10f7783bcc35df8f48fa174cedf38d2f1b4ac431a28e3449a9708",
+      "bytes": 104348
+    },
+    "SUR": {
+      "url": "https://media.githubusercontent.com/media/wmgeolab/geoBoundaries/v6.0.0/releaseData/gbOpen/SUR/ADM0/geoBoundaries-SUR-ADM0.geojson",
+      "sha256": "8508e836d5463c7ad1f553d6827cc6686afe9db14e8210d69837cf473c89f71d",
+      "bytes": 167442
+    },
+    "SVK": {
+      "url": "https://media.githubusercontent.com/media/wmgeolab/geoBoundaries/v6.0.0/releaseData/gbOpen/SVK/ADM0/geoBoundaries-SVK-ADM0.geojson",
+      "sha256": "0237a71578c400d2450f49ced051f2c17b95af95b60241d4ea08c98b04f263e7",
+      "bytes": 968894
+    },
+    "SVN": {
+      "url": "https://media.githubusercontent.com/media/wmgeolab/geoBoundaries/v6.0.0/releaseData/gbOpen/SVN/ADM0/geoBoundaries-SVN-ADM0.geojson",
+      "sha256": "c648b8846ff75a89ab562ea1873daae8fc1cce6436942d971236f165ae142c8b",
+      "bytes": 44690
+    },
+    "SWE": {
+      "url": "https://media.githubusercontent.com/media/wmgeolab/geoBoundaries/v6.0.0/releaseData/gbOpen/SWE/ADM0/geoBoundaries-SWE-ADM0.geojson",
+      "sha256": "0bfea87b4225a54ab00c337e65a2e213f6e09001bb520ccaee8d925db4d6f5f8",
+      "bytes": 28236
+    },
+    "SWZ": {
+      "url": "https://media.githubusercontent.com/media/wmgeolab/geoBoundaries/v6.0.0/releaseData/gbOpen/SWZ/ADM0/geoBoundaries-SWZ-ADM0.geojson",
+      "sha256": "8d2dcc4a87801f23400c485ce8fd20a23131eab4460726534ffda6bbe8c4bbac",
+      "bytes": 41239
+    },
+    "SYC": {
+      "url": "https://media.githubusercontent.com/media/wmgeolab/geoBoundaries/v6.0.0/releaseData/gbOpen/SYC/ADM0/geoBoundaries-SYC-ADM0.geojson",
+      "sha256": "8290658144bbfe3ba7a1e487934949957f6971a201fa1e419bdf41c00249bf44",
+      "bytes": 169767
+    },
+    "SYR": {
+      "url": "https://media.githubusercontent.com/media/wmgeolab/geoBoundaries/v6.0.0/releaseData/gbOpen/SYR/ADM0/geoBoundaries-SYR-ADM0.geojson",
+      "sha256": "8cdf725ac3113c53e4c68e5c77ae284510ae5543ebdd6397ecfefe2a6ba769f0",
+      "bytes": 357052
+    },
+    "TCD": {
+      "url": "https://media.githubusercontent.com/media/wmgeolab/geoBoundaries/v6.0.0/releaseData/gbOpen/TCD/ADM0/geoBoundaries-TCD-ADM0.geojson",
+      "sha256": "4861fa419e3001fdac8dbc7db4063f3fd202f2e595133fa464920678b2948b23",
+      "bytes": 278395
+    },
+    "TGO": {
+      "url": "https://media.githubusercontent.com/media/wmgeolab/geoBoundaries/v6.0.0/releaseData/gbOpen/TGO/ADM0/geoBoundaries-TGO-ADM0.geojson",
+      "sha256": "d7f93b941b6d59eb9c9ec02e5816a5eda68b7190a79c2f0ad107475ce42f32de",
+      "bytes": 368354
+    },
+    "THA": {
+      "url": "https://media.githubusercontent.com/media/wmgeolab/geoBoundaries/v6.0.0/releaseData/gbOpen/THA/ADM0/geoBoundaries-THA-ADM0.geojson",
+      "sha256": "0f543a166a4e04a9e896d3c318456ca0870327fb3e4c8124411ec43d4ebb1d1c",
+      "bytes": 2751540
+    },
+    "TJK": {
+      "url": "https://media.githubusercontent.com/media/wmgeolab/geoBoundaries/v6.0.0/releaseData/gbOpen/TJK/ADM0/geoBoundaries-TJK-ADM0.geojson",
+      "sha256": "1837aa68f5577ef0030b5c2000d87ca625353b3c68cb9ea5bade6b99cbfe3522",
+      "bytes": 425768
+    },
+    "TKM": {
+      "url": "https://media.githubusercontent.com/media/wmgeolab/geoBoundaries/v6.0.0/releaseData/gbOpen/TKM/ADM0/geoBoundaries-TKM-ADM0.geojson",
+      "sha256": "3bfafb20bf9b91012f223f5d361389da86f84b19b732d02a04435c06b722bea8",
+      "bytes": 31902
+    },
+    "TLS": {
+      "url": "https://media.githubusercontent.com/media/wmgeolab/geoBoundaries/v6.0.0/releaseData/gbOpen/TLS/ADM0/geoBoundaries-TLS-ADM0.geojson",
+      "sha256": "dcabd142bb838d59a72e9a85c820db0862f09c1faed4917cc33703e6eca78e62",
+      "bytes": 516660
+    },
+    "TON": {
+      "url": "https://media.githubusercontent.com/media/wmgeolab/geoBoundaries/v6.0.0/releaseData/gbOpen/TON/ADM0/geoBoundaries-TON-ADM0.geojson",
+      "sha256": "9823089ebd5f224b1eec223af4d04dfce0abe0f24ad327f55b36e5a2640c5e03",
+      "bytes": 1330858
+    },
+    "TTO": {
+      "url": "https://media.githubusercontent.com/media/wmgeolab/geoBoundaries/v6.0.0/releaseData/gbOpen/TTO/ADM0/geoBoundaries-TTO-ADM0.geojson",
+      "sha256": "53acc2562655d806d1be35e6bb01b318c40b7ed475a0622be505ffcb483521b4",
+      "bytes": 428783
+    },
+    "TUN": {
+      "url": "https://media.githubusercontent.com/media/wmgeolab/geoBoundaries/v6.0.0/releaseData/gbOpen/TUN/ADM0/geoBoundaries-TUN-ADM0.geojson",
+      "sha256": "7b78cb00466c2642a8fa0a2722ceb1da5c60c7d05d5a1b07ea4cea71d368ffd3",
+      "bytes": 1521746
+    },
+    "TUR": {
+      "url": "https://media.githubusercontent.com/media/wmgeolab/geoBoundaries/v6.0.0/releaseData/gbOpen/TUR/ADM0/geoBoundaries-TUR-ADM0.geojson",
+      "sha256": "9f26357e20bcd1b6a764752f722f75ff10432d2d9174e3e276474d63584cc89c",
+      "bytes": 6005966
+    },
+    "TUV": {
+      "url": "https://media.githubusercontent.com/media/wmgeolab/geoBoundaries/v6.0.0/releaseData/gbOpen/TUV/ADM0/geoBoundaries-TUV-ADM0.geojson",
+      "sha256": "0fb0a3a2354e035e04f8487c6c5cb3bc58d8728abc941cedd12c4c914e3e3943",
+      "bytes": 86603
+    },
+    "TZA": {
+      "url": "https://media.githubusercontent.com/media/wmgeolab/geoBoundaries/v6.0.0/releaseData/gbOpen/TZA/ADM0/geoBoundaries-TZA-ADM0.geojson",
+      "sha256": "1cbe642d3c376235fff93f91617c48c5647177caaae8f38dad37f3437d86c4a6",
+      "bytes": 10292090
+    },
+    "UGA": {
+      "url": "https://media.githubusercontent.com/media/wmgeolab/geoBoundaries/v6.0.0/releaseData/gbOpen/UGA/ADM0/geoBoundaries-UGA-ADM0.geojson",
+      "sha256": "f942b0393750e6e695fa616783fb18a87bafe2d3355dfaee8f86bbb0bdb376ce",
+      "bytes": 1426853
+    },
+    "UKR": {
+      "url": "https://media.githubusercontent.com/media/wmgeolab/geoBoundaries/v6.0.0/releaseData/gbOpen/UKR/ADM0/geoBoundaries-UKR-ADM0.geojson",
+      "sha256": "1b8cb1d6aa2d12756d525a4abb290139220ca468387eaddf590cdab0402fa461",
+      "bytes": 958349
+    },
+    "URY": {
+      "url": "https://media.githubusercontent.com/media/wmgeolab/geoBoundaries/v6.0.0/releaseData/gbOpen/URY/ADM0/geoBoundaries-URY-ADM0.geojson",
+      "sha256": "c0a987c2d77ac4f866ff88e5bc2460b019d66b7d05ea255f2828c72a47265871",
+      "bytes": 702481
+    },
+    "USA": {
+      "url": "https://media.githubusercontent.com/media/wmgeolab/geoBoundaries/v6.0.0/releaseData/gbOpen/USA/ADM0/geoBoundaries-USA-ADM0.geojson",
+      "sha256": "7c8717360ad6c66c40aa0117a9f64bada1dd2d74e6dfd5ee114a19d90482963a",
+      "bytes": 1225530
+    },
+    "UZB": {
+      "url": "https://media.githubusercontent.com/media/wmgeolab/geoBoundaries/v6.0.0/releaseData/gbOpen/UZB/ADM0/geoBoundaries-UZB-ADM0.geojson",
+      "sha256": "908aa1cd7f7007e4f53595ae31ebbd61c43f6cc541a4117472f184b05acde037",
+      "bytes": 399845
+    },
+    "VAT": {
+      "url": "https://media.githubusercontent.com/media/wmgeolab/geoBoundaries/v6.0.0/releaseData/gbOpen/VAT/ADM0/geoBoundaries-VAT-ADM0.geojson",
+      "sha256": "401ba4ad07a5d9b2692de3fa51466f4646f8f29ef7cfdfb9bcd37082a9f90d86",
+      "bytes": 6251
+    },
+    "VCT": {
+      "url": "https://media.githubusercontent.com/media/wmgeolab/geoBoundaries/v6.0.0/releaseData/gbOpen/VCT/ADM0/geoBoundaries-VCT-ADM0.geojson",
+      "sha256": "d14b0355cc0541e039064b08c38330d2e170823b704b77447280fe205fffd2f1",
+      "bytes": 191853
+    },
+    "VEN": {
+      "url": "https://media.githubusercontent.com/media/wmgeolab/geoBoundaries/v6.0.0/releaseData/gbOpen/VEN/ADM0/geoBoundaries-VEN-ADM0.geojson",
+      "sha256": "486d011c31a0f0e65d7dcd95b078d4f72f43b39fc93c0aceec8efb23f39d5fa7",
+      "bytes": 125979
+    },
+    "VNM": {
+      "url": "https://media.githubusercontent.com/media/wmgeolab/geoBoundaries/v6.0.0/releaseData/gbOpen/VNM/ADM0/geoBoundaries-VNM-ADM0.geojson",
+      "sha256": "7fd791f7a1f2247964c58050f25998bcc3df8c2732527f1c71be159361cebad1",
+      "bytes": 177086
+    },
+    "VUT": {
+      "url": "https://media.githubusercontent.com/media/wmgeolab/geoBoundaries/v6.0.0/releaseData/gbOpen/VUT/ADM0/geoBoundaries-VUT-ADM0.geojson",
+      "sha256": "4f6fa55cc90c1f49d54b830c6383e03ec923cf8b2d2f0b702f52ea64c2bff772",
+      "bytes": 1214133
+    },
+    "WSM": {
+      "url": "https://media.githubusercontent.com/media/wmgeolab/geoBoundaries/v6.0.0/releaseData/gbOpen/WSM/ADM0/geoBoundaries-WSM-ADM0.geojson",
+      "sha256": "9c5a18e866410b4d06b21abecf2bda2277997ef88cad34fd333bf6af1c0ad6b3",
+      "bytes": 421790
+    },
+    "YEM": {
+      "url": "https://media.githubusercontent.com/media/wmgeolab/geoBoundaries/v6.0.0/releaseData/gbOpen/YEM/ADM0/geoBoundaries-YEM-ADM0.geojson",
+      "sha256": "dfb81096f3867c7338ba18ed74b5579a8bea69b8b05bca6fa3ecdd6fde92e1ab",
+      "bytes": 1840160
+    },
+    "ZAF": {
+      "url": "https://media.githubusercontent.com/media/wmgeolab/geoBoundaries/v6.0.0/releaseData/gbOpen/ZAF/ADM0/geoBoundaries-ZAF-ADM0.geojson",
+      "sha256": "70e76405f69d0019243aa5ada758f7daa75ae0425feea093b1ec58407229a3bd",
+      "bytes": 11614273
+    },
+    "ZMB": {
+      "url": "https://media.githubusercontent.com/media/wmgeolab/geoBoundaries/v6.0.0/releaseData/gbOpen/ZMB/ADM0/geoBoundaries-ZMB-ADM0.geojson",
+      "sha256": "78d717a7b41035ae7d6d1798cdd06d295130a60233106918bcb0157775032c58",
+      "bytes": 557635
+    },
+    "ZWE": {
+      "url": "https://media.githubusercontent.com/media/wmgeolab/geoBoundaries/v6.0.0/releaseData/gbOpen/ZWE/ADM0/geoBoundaries-ZWE-ADM0.geojson",
+      "sha256": "3a490f768a98ce816d3c9ad8c1e1eaf0d09d895d3bde23950203b686ac69b0c3",
+      "bytes": 1592744
+    }
+  }
+}

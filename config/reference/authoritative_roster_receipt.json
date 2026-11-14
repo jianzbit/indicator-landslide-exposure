@@ -1,0 +1,21 @@
+{
+  "standard_id": "BIT-ONT-GEO-2026.1",
+  "source_slug": "standards/global-country-and-jurisdiction-ontology",
+  "source_updated_at": "2026-08-22T15:07:42.743288Z",
+  "source_sha256": "6b6654c20e6911b29a938c31a97f06f16a2f7458c525b6bf8b7f871f5fcc88da",
+  "country_count": 195,
+  "supplemental_count": 53,
+  "category_counts": {
+    "A": 193,
+    "B": 2,
+    "C": 10,
+    "D": 41,
+    "E": 2
+  },
+  "scope": "195 countries (193 UN member states and 2 UN observer states)",
+  "supplemental_policy": "C/D/E are separately keyed and excluded from country headline totals; EU is a macro aggregate; Antarctica excluded from national rankings.",
+  "dom_note_policy": "Five French DOM use the authoritative note's alpha-2 keys with alpha-3/M49 missing; no unpinned codes invented.",
+  "aggregation_caution": "A sovereign headline roster does not establish complete sovereign territory coverage. Parent and child geometries require explicit no-overlap checks before combining values.",
+  "csv_sha256": "79a41dc670efe7843f56f7f7c586b7ad116bdb1fa0d1652236a11cc46ebde4af",
+  "retrieved_from_commit": "d2a20d23795eb8118a4eae873f21e41bc2ba843a"
+}

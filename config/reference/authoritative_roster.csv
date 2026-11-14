@@ -1,0 +1,196 @@
+country_id,country_name,category,reporting_layer,iso2,iso3,un_m49,parent_or_claimant_country_id,m49_region,m49_subregion,income_tier_as_recorded,code_status,source_section,source_updated_at
+AFG,Afghanistan (Islamic Republic of),A,sovereign_country,AF,AFG,004,,Asia,Southern Asia,Low income,ISO 3166-1,Category A: UN Member States (193 Countries),2026-08-22T15:07:42.743288Z
+ALB,Albania (Republic of),A,sovereign_country,AL,ALB,008,,Europe,Southern Europe,Upper middle income,ISO 3166-1,Category A: UN Member States (193 Countries),2026-08-22T15:07:42.743288Z
+DZA,Algeria (People's Democratic Republic of),A,sovereign_country,DZ,DZA,012,,Africa,Northern Africa,Upper middle income,ISO 3166-1,Category A: UN Member States (193 Countries),2026-08-22T15:07:42.743288Z
+AND,Andorra (Principality of),A,sovereign_country,AD,AND,020,,Europe,Southern Europe,High income,ISO 3166-1,Category A: UN Member States (193 Countries),2026-08-22T15:07:42.743288Z
+AGO,Angola (Republic of),A,sovereign_country,AO,AGO,024,,Africa,Middle Africa,Lower middle income,ISO 3166-1,Category A: UN Member States (193 Countries),2026-08-22T15:07:42.743288Z
+ATG,Antigua and Barbuda,A,sovereign_country,AG,ATG,028,,Americas,Caribbean,High income,ISO 3166-1,Category A: UN Member States (193 Countries),2026-08-22T15:07:42.743288Z
+ARG,Argentina (Argentine Republic),A,sovereign_country,AR,ARG,032,,Americas,South America,Upper middle income,ISO 3166-1,Category A: UN Member States (193 Countries),2026-08-22T15:07:42.743288Z
+ARM,Armenia (Republic of),A,sovereign_country,AM,ARM,051,,Asia,Western Asia,Upper middle income,ISO 3166-1,Category A: UN Member States (193 Countries),2026-08-22T15:07:42.743288Z
+AUS,Australia (Commonwealth of),A,sovereign_country,AU,AUS,036,,Oceania,Australia and New Zealand,High income,ISO 3166-1,Category A: UN Member States (193 Countries),2026-08-22T15:07:42.743288Z
+AUT,Austria (Republic of),A,sovereign_country,AT,AUT,040,,Europe,Western Europe,High income,ISO 3166-1,Category A: UN Member States (193 Countries),2026-08-22T15:07:42.743288Z
+AZE,Azerbaijan (Republic of),A,sovereign_country,AZ,AZE,031,,Asia,Western Asia,Upper middle income,ISO 3166-1,Category A: UN Member States (193 Countries),2026-08-22T15:07:42.743288Z
+BHS,Bahamas (Commonwealth of the),A,sovereign_country,BS,BHS,044,,Americas,Caribbean,High income,ISO 3166-1,Category A: UN Member States (193 Countries),2026-08-22T15:07:42.743288Z
+BHR,Bahrain (Kingdom of),A,sovereign_country,BH,BHR,048,,Asia,Western Asia,High income,ISO 3166-1,Category A: UN Member States (193 Countries),2026-08-22T15:07:42.743288Z
+BGD,Bangladesh (People's Republic of),A,sovereign_country,BD,BGD,050,,Asia,Southern Asia,Lower middle income,ISO 3166-1,Category A: UN Member States (193 Countries),2026-08-22T15:07:42.743288Z
+BRB,Barbados,A,sovereign_country,BB,BRB,052,,Americas,Caribbean,High income,ISO 3166-1,Category A: UN Member States (193 Countries),2026-08-22T15:07:42.743288Z
+BLR,Belarus (Republic of),A,sovereign_country,BY,BLR,112,,Europe,Eastern Europe,Upper middle income,ISO 3166-1,Category A: UN Member States (193 Countries),2026-08-22T15:07:42.743288Z
+BEL,Belgium (Kingdom of),A,sovereign_country,BE,BEL,056,,Europe,Western Europe,High income,ISO 3166-1,Category A: UN Member States (193 Countries),2026-08-22T15:07:42.743288Z
+BLZ,Belize,A,sovereign_country,BZ,BLZ,084,,Americas,Central America,Upper middle income,ISO 3166-1,Category A: UN Member States (193 Countries),2026-08-22T15:07:42.743288Z
+BEN,Benin (Republic of),A,sovereign_country,BJ,BEN,204,,Africa,Western Africa,Lower middle income,ISO 3166-1,Category A: UN Member States (193 Countries),2026-08-22T15:07:42.743288Z
+BTN,Bhutan (Kingdom of),A,sovereign_country,BT,BTN,064,,Asia,Southern Asia,Lower middle income,ISO 3166-1,Category A: UN Member States (193 Countries),2026-08-22T15:07:42.743288Z
+BOL,Bolivia (Plurinational State of),A,sovereign_country,BO,BOL,068,,Americas,South America,Lower middle income,ISO 3166-1,Category A: UN Member States (193 Countries),2026-08-22T15:07:42.743288Z
+BIH,Bosnia and Herzegovina,A,sovereign_country,BA,BIH,070,,Europe,Southern Europe,Upper middle income,ISO 3166-1,Category A: UN Member States (193 Countries),2026-08-22T15:07:42.743288Z
+BWA,Botswana (Republic of),A,sovereign_country,BW,BWA,072,,Africa,Southern Africa,Upper middle income,ISO 3166-1,Category A: UN Member States (193 Countries),2026-08-22T15:07:42.743288Z
+BRA,Brazil (Federative Republic of),A,sovereign_country,BR,BRA,076,,Americas,South America,Upper middle income,ISO 3166-1,Category A: UN Member States (193 Countries),2026-08-22T15:07:42.743288Z
+BRN,Brunei Darussalam,A,sovereign_country,BN,BRN,096,,Asia,South-eastern Asia,High income,ISO 3166-1,Category A: UN Member States (193 Countries),2026-08-22T15:07:42.743288Z
+BGR,Bulgaria (Republic of),A,sovereign_country,BG,BGR,100,,Europe,Eastern Europe,High income,ISO 3166-1,Category A: UN Member States (193 Countries),2026-08-22T15:07:42.743288Z
+BFA,Burkina Faso,A,sovereign_country,BF,BFA,854,,Africa,Western Africa,Low income,ISO 3166-1,Category A: UN Member States (193 Countries),2026-08-22T15:07:42.743288Z
+BDI,Burundi (Republic of),A,sovereign_country,BI,BDI,108,,Africa,Eastern Africa,Low income,ISO 3166-1,Category A: UN Member States (193 Countries),2026-08-22T15:07:42.743288Z
+CPV,Cabo Verde (Republic of),A,sovereign_country,CV,CPV,132,,Africa,Western Africa,Lower middle income,ISO 3166-1,Category A: UN Member States (193 Countries),2026-08-22T15:07:42.743288Z
+KHM,Cambodia (Kingdom of),A,sovereign_country,KH,KHM,116,,Asia,South-eastern Asia,Lower middle income,ISO 3166-1,Category A: UN Member States (193 Countries),2026-08-22T15:07:42.743288Z
+CMR,Cameroon (Republic of),A,sovereign_country,CM,CMR,120,,Africa,Middle Africa,Lower middle income,ISO 3166-1,Category A: UN Member States (193 Countries),2026-08-22T15:07:42.743288Z
+CAN,Canada,A,sovereign_country,CA,CAN,124,,Americas,Northern America,High income,ISO 3166-1,Category A: UN Member States (193 Countries),2026-08-22T15:07:42.743288Z
+CAF,Central African Republic,A,sovereign_country,CF,CAF,140,,Africa,Middle Africa,Low income,ISO 3166-1,Category A: UN Member States (193 Countries),2026-08-22T15:07:42.743288Z
+TCD,Chad (Republic of),A,sovereign_country,TD,TCD,148,,Africa,Middle Africa,Low income,ISO 3166-1,Category A: UN Member States (193 Countries),2026-08-22T15:07:42.743288Z
+CHL,Chile (Republic of),A,sovereign_country,CL,CHL,152,,Americas,South America,High income,ISO 3166-1,Category A: UN Member States (193 Countries),2026-08-22T15:07:42.743288Z
+CHN,China (People's Republic of),A,sovereign_country,CN,CHN,156,,Asia,Eastern Asia,Upper middle income,ISO 3166-1,Category A: UN Member States (193 Countries),2026-08-22T15:07:42.743288Z
+COL,Colombia (Republic of),A,sovereign_country,CO,COL,170,,Americas,South America,Upper middle income,ISO 3166-1,Category A: UN Member States (193 Countries),2026-08-22T15:07:42.743288Z
+COM,Comoros (Union of the),A,sovereign_country,KM,COM,174,,Africa,Eastern Africa,Lower middle income,ISO 3166-1,Category A: UN Member States (193 Countries),2026-08-22T15:07:42.743288Z
+COD,Congo (Democratic Republic of the),A,sovereign_country,CD,COD,180,,Africa,Middle Africa,Low income,ISO 3166-1,Category A: UN Member States (193 Countries),2026-08-22T15:07:42.743288Z
+COG,Congo (Republic of the),A,sovereign_country,CG,COG,178,,Africa,Middle Africa,Lower middle income,ISO 3166-1,Category A: UN Member States (193 Countries),2026-08-22T15:07:42.743288Z
+CRI,Costa Rica (Republic of),A,sovereign_country,CR,CRI,188,,Americas,Central America,Upper middle income,ISO 3166-1,Category A: UN Member States (193 Countries),2026-08-22T15:07:42.743288Z
+CIV,Côte d'Ivoire (Republic of),A,sovereign_country,CI,CIV,384,,Africa,Western Africa,Lower middle income,ISO 3166-1,Category A: UN Member States (193 Countries),2026-08-22T15:07:42.743288Z
+HRV,Croatia (Republic of),A,sovereign_country,HR,HRV,191,,Europe,Southern Europe,High income,ISO 3166-1,Category A: UN Member States (193 Countries),2026-08-22T15:07:42.743288Z
+CUB,Cuba (Republic of),A,sovereign_country,CU,CUB,192,,Americas,Caribbean,Upper middle income,ISO 3166-1,Category A: UN Member States (193 Countries),2026-08-22T15:07:42.743288Z
+CYP,Cyprus (Republic of),A,sovereign_country,CY,CYP,196,,Asia,Western Asia,High income,ISO 3166-1,Category A: UN Member States (193 Countries),2026-08-22T15:07:42.743288Z
+CZE,Czechia (Czech Republic),A,sovereign_country,CZ,CZE,203,,Europe,Eastern Europe,High income,ISO 3166-1,Category A: UN Member States (193 Countries),2026-08-22T15:07:42.743288Z
+DNK,Denmark (Kingdom of),A,sovereign_country,DK,DNK,208,,Europe,Northern Europe,High income,ISO 3166-1,Category A: UN Member States (193 Countries),2026-08-22T15:07:42.743288Z
+DJI,Djibouti (Republic of),A,sovereign_country,DJ,DJI,262,,Africa,Eastern Africa,Lower middle income,ISO 3166-1,Category A: UN Member States (193 Countries),2026-08-22T15:07:42.743288Z
+DMA,Dominica (Commonwealth of),A,sovereign_country,DM,DMA,212,,Americas,Caribbean,Upper middle income,ISO 3166-1,Category A: UN Member States (193 Countries),2026-08-22T15:07:42.743288Z
+DOM,Dominican Republic,A,sovereign_country,DO,DOM,214,,Americas,Caribbean,Upper middle income,ISO 3166-1,Category A: UN Member States (193 Countries),2026-08-22T15:07:42.743288Z
+ECU,Ecuador (Republic of),A,sovereign_country,EC,ECU,218,,Americas,South America,Upper middle income,ISO 3166-1,Category A: UN Member States (193 Countries),2026-08-22T15:07:42.743288Z
+EGY,Egypt (Arab Republic of),A,sovereign_country,EG,EGY,818,,Africa,Northern Africa,Lower middle income,ISO 3166-1,Category A: UN Member States (193 Countries),2026-08-22T15:07:42.743288Z
+SLV,El Salvador (Republic of),A,sovereign_country,SV,SLV,222,,Americas,Central America,Upper middle income,ISO 3166-1,Category A: UN Member States (193 Countries),2026-08-22T15:07:42.743288Z
+GNQ,Equatorial Guinea (Republic of),A,sovereign_country,GQ,GNQ,226,,Africa,Middle Africa,Upper middle income,ISO 3166-1,Category A: UN Member States (193 Countries),2026-08-22T15:07:42.743288Z
+ERI,Eritrea (State of),A,sovereign_country,ER,ERI,232,,Africa,Eastern Africa,Low income,ISO 3166-1,Category A: UN Member States (193 Countries),2026-08-22T15:07:42.743288Z
+EST,Estonia (Republic of),A,sovereign_country,EE,EST,233,,Europe,Northern Europe,High income,ISO 3166-1,Category A: UN Member States (193 Countries),2026-08-22T15:07:42.743288Z
+SWZ,Eswatini (Kingdom of),A,sovereign_country,SZ,SWZ,748,,Africa,Southern Africa,Lower middle income,ISO 3166-1,Category A: UN Member States (193 Countries),2026-08-22T15:07:42.743288Z
+ETH,Ethiopia (Federal Democratic Republic of),A,sovereign_country,ET,ETH,231,,Africa,Eastern Africa,Low income,ISO 3166-1,Category A: UN Member States (193 Countries),2026-08-22T15:07:42.743288Z
+FJI,Fiji (Republic of),A,sovereign_country,FJ,FJI,242,,Oceania,Melanesia,Upper middle income,ISO 3166-1,Category A: UN Member States (193 Countries),2026-08-22T15:07:42.743288Z
+FIN,Finland (Republic of),A,sovereign_country,FI,FIN,246,,Europe,Northern Europe,High income,ISO 3166-1,Category A: UN Member States (193 Countries),2026-08-22T15:07:42.743288Z
+FRA,France (French Republic),A,sovereign_country,FR,FRA,250,,Europe,Western Europe,High income,ISO 3166-1,Category A: UN Member States (193 Countries),2026-08-22T15:07:42.743288Z
+GAB,Gabon (Gabonese Republic),A,sovereign_country,GA,GAB,266,,Africa,Middle Africa,Upper middle income,ISO 3166-1,Category A: UN Member States (193 Countries),2026-08-22T15:07:42.743288Z
+GMB,Gambia (Republic of the),A,sovereign_country,GM,GMB,270,,Africa,Western Africa,Low income,ISO 3166-1,Category A: UN Member States (193 Countries),2026-08-22T15:07:42.743288Z
+GEO,Georgia,A,sovereign_country,GE,GEO,268,,Asia,Western Asia,Upper middle income,ISO 3166-1,Category A: UN Member States (193 Countries),2026-08-22T15:07:42.743288Z
+DEU,Germany (Federal Republic of),A,sovereign_country,DE,DEU,276,,Europe,Western Europe,High income,ISO 3166-1,Category A: UN Member States (193 Countries),2026-08-22T15:07:42.743288Z
+GHA,Ghana (Republic of),A,sovereign_country,GH,GHA,288,,Africa,Western Africa,Lower middle income,ISO 3166-1,Category A: UN Member States (193 Countries),2026-08-22T15:07:42.743288Z
+GRC,Greece (Hellenic Republic),A,sovereign_country,GR,GRC,300,,Europe,Southern Europe,High income,ISO 3166-1,Category A: UN Member States (193 Countries),2026-08-22T15:07:42.743288Z
+GRD,Grenada,A,sovereign_country,GD,GRD,308,,Americas,Caribbean,Upper middle income,ISO 3166-1,Category A: UN Member States (193 Countries),2026-08-22T15:07:42.743288Z
+GTM,Guatemala (Republic of),A,sovereign_country,GT,GTM,320,,Americas,Central America,Upper middle income,ISO 3166-1,Category A: UN Member States (193 Countries),2026-08-22T15:07:42.743288Z
+GIN,Guinea (Republic of),A,sovereign_country,GN,GIN,324,,Africa,Western Africa,Lower middle income,ISO 3166-1,Category A: UN Member States (193 Countries),2026-08-22T15:07:42.743288Z
+GNB,Guinea-Bissau (Republic of),A,sovereign_country,GW,GNB,624,,Africa,Western Africa,Low income,ISO 3166-1,Category A: UN Member States (193 Countries),2026-08-22T15:07:42.743288Z
+GUY,Guyana (Co-operative Republic of),A,sovereign_country,GY,GUY,328,,Americas,South America,High income,ISO 3166-1,Category A: UN Member States (193 Countries),2026-08-22T15:07:42.743288Z
+HTI,Haiti (Republic of),A,sovereign_country,HT,HTI,332,,Americas,Caribbean,Low income,ISO 3166-1,Category A: UN Member States (193 Countries),2026-08-22T15:07:42.743288Z
+HND,Honduras (Republic of),A,sovereign_country,HN,HND,340,,Americas,Central America,Lower middle income,ISO 3166-1,Category A: UN Member States (193 Countries),2026-08-22T15:07:42.743288Z
+HUN,Hungary,A,sovereign_country,HU,HUN,348,,Europe,Eastern Europe,High income,ISO 3166-1,Category A: UN Member States (193 Countries),2026-08-22T15:07:42.743288Z
+ISL,Iceland,A,sovereign_country,IS,ISL,352,,Europe,Northern Europe,High income,ISO 3166-1,Category A: UN Member States (193 Countries),2026-08-22T15:07:42.743288Z
+IND,India (Republic of),A,sovereign_country,IN,IND,356,,Asia,Southern Asia,Lower middle income,ISO 3166-1,Category A: UN Member States (193 Countries),2026-08-22T15:07:42.743288Z
+IDN,Indonesia (Republic of),A,sovereign_country,ID,IDN,360,,Asia,South-eastern Asia,Upper middle income,ISO 3166-1,Category A: UN Member States (193 Countries),2026-08-22T15:07:42.743288Z
+IRN,Iran (Islamic Republic of),A,sovereign_country,IR,IRN,364,,Asia,Southern Asia,Upper middle income,ISO 3166-1,Category A: UN Member States (193 Countries),2026-08-22T15:07:42.743288Z
+IRQ,Iraq (Republic of),A,sovereign_country,IQ,IRQ,368,,Asia,Western Asia,Upper middle income,ISO 3166-1,Category A: UN Member States (193 Countries),2026-08-22T15:07:42.743288Z
+IRL,Ireland,A,sovereign_country,IE,IRL,372,,Europe,Northern Europe,High income,ISO 3166-1,Category A: UN Member States (193 Countries),2026-08-22T15:07:42.743288Z
+ISR,Israel (State of),A,sovereign_country,IL,ISR,376,,Asia,Western Asia,High income,ISO 3166-1,Category A: UN Member States (193 Countries),2026-08-22T15:07:42.743288Z
+ITA,Italy (Italian Republic),A,sovereign_country,IT,ITA,380,,Europe,Southern Europe,High income,ISO 3166-1,Category A: UN Member States (193 Countries),2026-08-22T15:07:42.743288Z
+JAM,Jamaica,A,sovereign_country,JM,JAM,388,,Americas,Caribbean,Upper middle income,ISO 3166-1,Category A: UN Member States (193 Countries),2026-08-22T15:07:42.743288Z
+JPN,Japan,A,sovereign_country,JP,JPN,392,,Asia,Eastern Asia,High income,ISO 3166-1,Category A: UN Member States (193 Countries),2026-08-22T15:07:42.743288Z
+JOR,Jordan (Hashemite Kingdom of),A,sovereign_country,JO,JOR,400,,Asia,Western Asia,Lower middle income,ISO 3166-1,Category A: UN Member States (193 Countries),2026-08-22T15:07:42.743288Z
+KAZ,Kazakhstan (Republic of),A,sovereign_country,KZ,KAZ,398,,Asia,Central Asia,Upper middle income,ISO 3166-1,Category A: UN Member States (193 Countries),2026-08-22T15:07:42.743288Z
+KEN,Kenya (Republic of),A,sovereign_country,KE,KEN,404,,Africa,Eastern Africa,Lower middle income,ISO 3166-1,Category A: UN Member States (193 Countries),2026-08-22T15:07:42.743288Z
+KIR,Kiribati (Republic of),A,sovereign_country,KI,KIR,296,,Oceania,Micronesia,Lower middle income,ISO 3166-1,Category A: UN Member States (193 Countries),2026-08-22T15:07:42.743288Z
+PRK,Korea (Democratic People's Republic of),A,sovereign_country,KP,PRK,408,,Asia,Eastern Asia,Low income,ISO 3166-1,Category A: UN Member States (193 Countries),2026-08-22T15:07:42.743288Z
+KOR,Korea (Republic of),A,sovereign_country,KR,KOR,410,,Asia,Eastern Asia,High income,ISO 3166-1,Category A: UN Member States (193 Countries),2026-08-22T15:07:42.743288Z
+KWT,Kuwait (State of),A,sovereign_country,KW,KWT,414,,Asia,Western Asia,High income,ISO 3166-1,Category A: UN Member States (193 Countries),2026-08-22T15:07:42.743288Z
+KGZ,Kyrgyzstan (Kyrgyz Republic),A,sovereign_country,KG,KGZ,417,,Asia,Central Asia,Lower middle income,ISO 3166-1,Category A: UN Member States (193 Countries),2026-08-22T15:07:42.743288Z
+LAO,Lao People's Democratic Republic,A,sovereign_country,LA,LAO,418,,Asia,South-eastern Asia,Lower middle income,ISO 3166-1,Category A: UN Member States (193 Countries),2026-08-22T15:07:42.743288Z
+LVA,Latvia (Republic of),A,sovereign_country,LV,LVA,428,,Europe,Northern Europe,High income,ISO 3166-1,Category A: UN Member States (193 Countries),2026-08-22T15:07:42.743288Z
+LBN,Lebanon (Lebanese Republic),A,sovereign_country,LB,LBN,422,,Asia,Western Asia,Lower middle income,ISO 3166-1,Category A: UN Member States (193 Countries),2026-08-22T15:07:42.743288Z
+LSO,Lesotho (Kingdom of),A,sovereign_country,LS,LSO,426,,Africa,Southern Africa,Lower middle income,ISO 3166-1,Category A: UN Member States (193 Countries),2026-08-22T15:07:42.743288Z
+LBR,Liberia (Republic of),A,sovereign_country,LR,LBR,430,,Africa,Western Africa,Low income,ISO 3166-1,Category A: UN Member States (193 Countries),2026-08-22T15:07:42.743288Z
+LBY,Libya (State of),A,sovereign_country,LY,LBY,434,,Africa,Northern Africa,Upper middle income,ISO 3166-1,Category A: UN Member States (193 Countries),2026-08-22T15:07:42.743288Z
+LIE,Liechtenstein (Principality of),A,sovereign_country,LI,LIE,438,,Europe,Western Europe,High income,ISO 3166-1,Category A: UN Member States (193 Countries),2026-08-22T15:07:42.743288Z
+LTU,Lithuania (Republic of),A,sovereign_country,LT,LTU,440,,Europe,Northern Europe,High income,ISO 3166-1,Category A: UN Member States (193 Countries),2026-08-22T15:07:42.743288Z
+LUX,Luxembourg (Grand Duchy of),A,sovereign_country,LU,LUX,442,,Europe,Western Europe,High income,ISO 3166-1,Category A: UN Member States (193 Countries),2026-08-22T15:07:42.743288Z
+MDG,Madagascar (Republic of),A,sovereign_country,MG,MDG,450,,Africa,Eastern Africa,Low income,ISO 3166-1,Category A: UN Member States (193 Countries),2026-08-22T15:07:42.743288Z
+MWI,Malawi (Republic of),A,sovereign_country,MW,MWI,454,,Africa,Eastern Africa,Low income,ISO 3166-1,Category A: UN Member States (193 Countries),2026-08-22T15:07:42.743288Z
+MYS,Malaysia,A,sovereign_country,MY,MYS,458,,Asia,South-eastern Asia,Upper middle income,ISO 3166-1,Category A: UN Member States (193 Countries),2026-08-22T15:07:42.743288Z
+MDV,Maldives (Republic of),A,sovereign_country,MV,MDV,462,,Asia,Southern Asia,Upper middle income,ISO 3166-1,Category A: UN Member States (193 Countries),2026-08-22T15:07:42.743288Z
+MLI,Mali (Republic of),A,sovereign_country,ML,MLI,466,,Africa,Western Africa,Low income,ISO 3166-1,Category A: UN Member States (193 Countries),2026-08-22T15:07:42.743288Z
+MLT,Malta (Republic of),A,sovereign_country,MT,MLT,470,,Europe,Southern Europe,High income,ISO 3166-1,Category A: UN Member States (193 Countries),2026-08-22T15:07:42.743288Z
+MHL,Marshall Islands (Republic of the),A,sovereign_country,MH,MHL,584,,Oceania,Micronesia,Upper middle income,ISO 3166-1,Category A: UN Member States (193 Countries),2026-08-22T15:07:42.743288Z
+MRT,Mauritania (Islamic Republic of),A,sovereign_country,MR,MRT,478,,Africa,Western Africa,Lower middle income,ISO 3166-1,Category A: UN Member States (193 Countries),2026-08-22T15:07:42.743288Z
+MUS,Mauritius (Republic of),A,sovereign_country,MU,MUS,480,,Africa,Eastern Africa,Upper middle income,ISO 3166-1,Category A: UN Member States (193 Countries),2026-08-22T15:07:42.743288Z
+MEX,Mexico (United Mexican States),A,sovereign_country,MX,MEX,484,,Americas,Central America,Upper middle income,ISO 3166-1,Category A: UN Member States (193 Countries),2026-08-22T15:07:42.743288Z
+FSM,Micronesia (Federated States of),A,sovereign_country,FM,FSM,583,,Oceania,Micronesia,Lower middle income,ISO 3166-1,Category A: UN Member States (193 Countries),2026-08-22T15:07:42.743288Z
+MDA,Moldova (Republic of),A,sovereign_country,MD,MDA,498,,Europe,Eastern Europe,Upper middle income,ISO 3166-1,Category A: UN Member States (193 Countries),2026-08-22T15:07:42.743288Z
+MCO,Monaco (Principality of),A,sovereign_country,MC,MCO,492,,Europe,Western Europe,High income,ISO 3166-1,Category A: UN Member States (193 Countries),2026-08-22T15:07:42.743288Z
+MNG,Mongolia,A,sovereign_country,MN,MNG,496,,Asia,Eastern Asia,Upper middle income,ISO 3166-1,Category A: UN Member States (193 Countries),2026-08-22T15:07:42.743288Z
+MNE,Montenegro,A,sovereign_country,ME,MNE,499,,Europe,Southern Europe,Upper middle income,ISO 3166-1,Category A: UN Member States (193 Countries),2026-08-22T15:07:42.743288Z
+MAR,Morocco (Kingdom of),A,sovereign_country,MA,MAR,504,,Africa,Northern Africa,Lower middle income,ISO 3166-1,Category A: UN Member States (193 Countries),2026-08-22T15:07:42.743288Z
+MOZ,Mozambique (Republic of),A,sovereign_country,MZ,MOZ,508,,Africa,Eastern Africa,Low income,ISO 3166-1,Category A: UN Member States (193 Countries),2026-08-22T15:07:42.743288Z
+MMR,Myanmar (Republic of the Union of),A,sovereign_country,MM,MMR,104,,Asia,South-eastern Asia,Lower middle income,ISO 3166-1,Category A: UN Member States (193 Countries),2026-08-22T15:07:42.743288Z
+NAM,Namibia (Republic of),A,sovereign_country,NA,NAM,516,,Africa,Southern Africa,Upper middle income,ISO 3166-1,Category A: UN Member States (193 Countries),2026-08-22T15:07:42.743288Z
+NRU,Nauru (Republic of),A,sovereign_country,NR,NRU,520,,Oceania,Micronesia,High income,ISO 3166-1,Category A: UN Member States (193 Countries),2026-08-22T15:07:42.743288Z
+NPL,Nepal (Federal Democratic Republic of),A,sovereign_country,NP,NPL,524,,Asia,Southern Asia,Lower middle income,ISO 3166-1,Category A: UN Member States (193 Countries),2026-08-22T15:07:42.743288Z
+NLD,Netherlands (Kingdom of the),A,sovereign_country,NL,NLD,528,,Europe,Western Europe,High income,ISO 3166-1,Category A: UN Member States (193 Countries),2026-08-22T15:07:42.743288Z
+NZL,New Zealand,A,sovereign_country,NZ,NZL,554,,Oceania,Australia and New Zealand,High income,ISO 3166-1,Category A: UN Member States (193 Countries),2026-08-22T15:07:42.743288Z
+NIC,Nicaragua (Republic of),A,sovereign_country,NI,NIC,558,,Americas,Central America,Lower middle income,ISO 3166-1,Category A: UN Member States (193 Countries),2026-08-22T15:07:42.743288Z
+NER,Niger (Republic of the),A,sovereign_country,NE,NER,562,,Africa,Western Africa,Low income,ISO 3166-1,Category A: UN Member States (193 Countries),2026-08-22T15:07:42.743288Z
+NGA,Nigeria (Federal Republic of),A,sovereign_country,NG,NGA,566,,Africa,Western Africa,Lower middle income,ISO 3166-1,Category A: UN Member States (193 Countries),2026-08-22T15:07:42.743288Z
+MKD,North Macedonia (Republic of),A,sovereign_country,MK,MKD,807,,Europe,Southern Europe,Upper middle income,ISO 3166-1,Category A: UN Member States (193 Countries),2026-08-22T15:07:42.743288Z
+NOR,Norway (Kingdom of),A,sovereign_country,NO,NOR,578,,Europe,Northern Europe,High income,ISO 3166-1,Category A: UN Member States (193 Countries),2026-08-22T15:07:42.743288Z
+OMN,Oman (Sultanate of),A,sovereign_country,OM,OMN,512,,Asia,Western Asia,High income,ISO 3166-1,Category A: UN Member States (193 Countries),2026-08-22T15:07:42.743288Z
+PAK,Pakistan (Islamic Republic of),A,sovereign_country,PK,PAK,586,,Asia,Southern Asia,Lower middle income,ISO 3166-1,Category A: UN Member States (193 Countries),2026-08-22T15:07:42.743288Z
+PLW,Palau (Republic of),A,sovereign_country,PW,PLW,585,,Oceania,Micronesia,Upper middle income,ISO 3166-1,Category A: UN Member States (193 Countries),2026-08-22T15:07:42.743288Z
+PAN,Panama (Republic of),A,sovereign_country,PA,PAN,591,,Americas,Central America,High income,ISO 3166-1,Category A: UN Member States (193 Countries),2026-08-22T15:07:42.743288Z
+PNG,Papua New Guinea (Independent State of),A,sovereign_country,PG,PNG,598,,Oceania,Melanesia,Lower middle income,ISO 3166-1,Category A: UN Member States (193 Countries),2026-08-22T15:07:42.743288Z
+PRY,Paraguay (Republic of),A,sovereign_country,PY,PRY,600,,Americas,South America,Upper middle income,ISO 3166-1,Category A: UN Member States (193 Countries),2026-08-22T15:07:42.743288Z
+PER,Peru (Republic of),A,sovereign_country,PE,PER,604,,Americas,South America,Upper middle income,ISO 3166-1,Category A: UN Member States (193 Countries),2026-08-22T15:07:42.743288Z
+PHL,Philippines (Republic of the),A,sovereign_country,PH,PHL,608,,Asia,South-eastern Asia,Lower middle income,ISO 3166-1,Category A: UN Member States (193 Countries),2026-08-22T15:07:42.743288Z
+POL,Poland (Republic of),A,sovereign_country,PL,POL,616,,Europe,Eastern Europe,High income,ISO 3166-1,Category A: UN Member States (193 Countries),2026-08-22T15:07:42.743288Z
+PRT,Portugal (Portuguese Republic),A,sovereign_country,PT,PRT,620,,Europe,Southern Europe,High income,ISO 3166-1,Category A: UN Member States (193 Countries),2026-08-22T15:07:42.743288Z
+QAT,Qatar (State of),A,sovereign_country,QA,QAT,634,,Asia,Western Asia,High income,ISO 3166-1,Category A: UN Member States (193 Countries),2026-08-22T15:07:42.743288Z
+ROU,Romania,A,sovereign_country,RO,ROU,642,,Europe,Eastern Europe,High income,ISO 3166-1,Category A: UN Member States (193 Countries),2026-08-22T15:07:42.743288Z
+RUS,Russian Federation,A,sovereign_country,RU,RUS,643,,Europe,Eastern Europe,High income,ISO 3166-1,Category A: UN Member States (193 Countries),2026-08-22T15:07:42.743288Z
+RWA,Rwanda (Republic of),A,sovereign_country,RW,RWA,646,,Africa,Eastern Africa,Low income,ISO 3166-1,Category A: UN Member States (193 Countries),2026-08-22T15:07:42.743288Z
+KNA,Saint Kitts and Nevis (Federation of),A,sovereign_country,KN,KNA,659,,Americas,Caribbean,High income,ISO 3166-1,Category A: UN Member States (193 Countries),2026-08-22T15:07:42.743288Z
+LCA,Saint Lucia,A,sovereign_country,LC,LCA,662,,Americas,Caribbean,Upper middle income,ISO 3166-1,Category A: UN Member States (193 Countries),2026-08-22T15:07:42.743288Z
+VCT,Saint Vincent and the Grenadines,A,sovereign_country,VC,VCT,670,,Americas,Caribbean,Upper middle income,ISO 3166-1,Category A: UN Member States (193 Countries),2026-08-22T15:07:42.743288Z
+WSM,Samoa (Independent State of),A,sovereign_country,WS,WSM,882,,Oceania,Polynesia,Lower middle income,ISO 3166-1,Category A: UN Member States (193 Countries),2026-08-22T15:07:42.743288Z
+SMR,San Marino (Republic of),A,sovereign_country,SM,SMR,674,,Europe,Southern Europe,High income,ISO 3166-1,Category A: UN Member States (193 Countries),2026-08-22T15:07:42.743288Z
+STP,Sao Tome and Principe (Democratic Republic of),A,sovereign_country,ST,STP,678,,Africa,Middle Africa,Lower middle income,ISO 3166-1,Category A: UN Member States (193 Countries),2026-08-22T15:07:42.743288Z
+SAU,Saudi Arabia (Kingdom of),A,sovereign_country,SA,SAU,682,,Asia,Western Asia,High income,ISO 3166-1,Category A: UN Member States (193 Countries),2026-08-22T15:07:42.743288Z
+SEN,Senegal (Republic of),A,sovereign_country,SN,SEN,686,,Africa,Western Africa,Lower middle income,ISO 3166-1,Category A: UN Member States (193 Countries),2026-08-22T15:07:42.743288Z
+SRB,Serbia (Republic of),A,sovereign_country,RS,SRB,688,,Europe,Southern Europe,Upper middle income,ISO 3166-1,Category A: UN Member States (193 Countries),2026-08-22T15:07:42.743288Z
+SYC,Seychelles (Republic of),A,sovereign_country,SC,SYC,690,,Africa,Eastern Africa,High income,ISO 3166-1,Category A: UN Member States (193 Countries),2026-08-22T15:07:42.743288Z
+SLE,Sierra Leone (Republic of),A,sovereign_country,SL,SLE,694,,Africa,Western Africa,Low income,ISO 3166-1,Category A: UN Member States (193 Countries),2026-08-22T15:07:42.743288Z
+SGP,Singapore (Republic of),A,sovereign_country,SG,SGP,702,,Asia,South-eastern Asia,High income,ISO 3166-1,Category A: UN Member States (193 Countries),2026-08-22T15:07:42.743288Z
+SVK,Slovakia (Slovak Republic),A,sovereign_country,SK,SVK,703,,Europe,Eastern Europe,High income,ISO 3166-1,Category A: UN Member States (193 Countries),2026-08-22T15:07:42.743288Z
+SVN,Slovenia (Republic of),A,sovereign_country,SI,SVN,705,,Europe,Southern Europe,High income,ISO 3166-1,Category A: UN Member States (193 Countries),2026-08-22T15:07:42.743288Z
+SLB,Solomon Islands,A,sovereign_country,SB,SLB,090,,Oceania,Melanesia,Lower middle income,ISO 3166-1,Category A: UN Member States (193 Countries),2026-08-22T15:07:42.743288Z
+SOM,Somalia (Federal Republic of),A,sovereign_country,SO,SOM,706,,Africa,Eastern Africa,Low income,ISO 3166-1,Category A: UN Member States (193 Countries),2026-08-22T15:07:42.743288Z
+ZAF,South Africa (Republic of),A,sovereign_country,ZA,ZAF,710,,Africa,Southern Africa,Upper middle income,ISO 3166-1,Category A: UN Member States (193 Countries),2026-08-22T15:07:42.743288Z
+SSD,South Sudan (Republic of),A,sovereign_country,SS,SSD,728,,Africa,Eastern Africa,Low income,ISO 3166-1,Category A: UN Member States (193 Countries),2026-08-22T15:07:42.743288Z
+ESP,Spain (Kingdom of),A,sovereign_country,ES,ESP,724,,Europe,Southern Europe,High income,ISO 3166-1,Category A: UN Member States (193 Countries),2026-08-22T15:07:42.743288Z
+LKA,Sri Lanka (Democratic Socialist Republic of),A,sovereign_country,LK,LKA,144,,Asia,Southern Asia,Lower middle income,ISO 3166-1,Category A: UN Member States (193 Countries),2026-08-22T15:07:42.743288Z
+SDN,Sudan (Republic of the),A,sovereign_country,SD,SDN,729,,Africa,Northern Africa,Low income,ISO 3166-1,Category A: UN Member States (193 Countries),2026-08-22T15:07:42.743288Z
+SUR,Suriname (Republic of),A,sovereign_country,SR,SUR,740,,Americas,South America,Upper middle income,ISO 3166-1,Category A: UN Member States (193 Countries),2026-08-22T15:07:42.743288Z
+SWE,Sweden (Kingdom of),A,sovereign_country,SE,SWE,752,,Europe,Northern Europe,High income,ISO 3166-1,Category A: UN Member States (193 Countries),2026-08-22T15:07:42.743288Z
+CHE,Switzerland (Swiss Confederation),A,sovereign_country,CH,CHE,756,,Europe,Western Europe,High income,ISO 3166-1,Category A: UN Member States (193 Countries),2026-08-22T15:07:42.743288Z
+SYR,Syrian Arab Republic,A,sovereign_country,SY,SYR,760,,Asia,Western Asia,Low income,ISO 3166-1,Category A: UN Member States (193 Countries),2026-08-22T15:07:42.743288Z
+TJK,Tajikistan (Republic of),A,sovereign_country,TJ,TJK,762,,Asia,Central Asia,Lower middle income,ISO 3166-1,Category A: UN Member States (193 Countries),2026-08-22T15:07:42.743288Z
+TZA,Tanzania (United Republic of),A,sovereign_country,TZ,TZA,834,,Africa,Eastern Africa,Lower middle income,ISO 3166-1,Category A: UN Member States (193 Countries),2026-08-22T15:07:42.743288Z
+THA,Thailand (Kingdom of),A,sovereign_country,TH,THA,764,,Asia,South-eastern Asia,Upper middle income,ISO 3166-1,Category A: UN Member States (193 Countries),2026-08-22T15:07:42.743288Z
+TLS,Timor-Leste (Democratic Republic of),A,sovereign_country,TL,TLS,626,,Asia,South-eastern Asia,Lower middle income,ISO 3166-1,Category A: UN Member States (193 Countries),2026-08-22T15:07:42.743288Z
+TGO,Togo (Togolese Republic),A,sovereign_country,TG,TGO,768,,Africa,Western Africa,Low income,ISO 3166-1,Category A: UN Member States (193 Countries),2026-08-22T15:07:42.743288Z
+TON,Tonga (Kingdom of),A,sovereign_country,TO,TON,776,,Oceania,Polynesia,Upper middle income,ISO 3166-1,Category A: UN Member States (193 Countries),2026-08-22T15:07:42.743288Z
+TTO,Trinidad and Tobago (Republic of),A,sovereign_country,TT,TTO,780,,Americas,Caribbean,High income,ISO 3166-1,Category A: UN Member States (193 Countries),2026-08-22T15:07:42.743288Z
+TUN,Tunisia (Republic of),A,sovereign_country,TN,TUN,788,,Africa,Northern Africa,Lower middle income,ISO 3166-1,Category A: UN Member States (193 Countries),2026-08-22T15:07:42.743288Z
+TUR,Türkiye (Republic of),A,sovereign_country,TR,TUR,792,,Asia,Western Asia,Upper middle income,ISO 3166-1,Category A: UN Member States (193 Countries),2026-08-22T15:07:42.743288Z
+TKM,Turkmenistan,A,sovereign_country,TM,TKM,795,,Asia,Central Asia,Upper middle income,ISO 3166-1,Category A: UN Member States (193 Countries),2026-08-22T15:07:42.743288Z
+TUV,Tuvalu,A,sovereign_country,TV,TUV,798,,Oceania,Polynesia,Upper middle income,ISO 3166-1,Category A: UN Member States (193 Countries),2026-08-22T15:07:42.743288Z
+UGA,Uganda (Republic of),A,sovereign_country,UG,UGA,800,,Africa,Eastern Africa,Low income,ISO 3166-1,Category A: UN Member States (193 Countries),2026-08-22T15:07:42.743288Z
+UKR,Ukraine,A,sovereign_country,UA,UKR,804,,Europe,Eastern Europe,Upper middle income,ISO 3166-1,Category A: UN Member States (193 Countries),2026-08-22T15:07:42.743288Z
+ARE,United Arab Emirates,A,sovereign_country,AE,ARE,784,,Asia,Western Asia,High income,ISO 3166-1,Category A: UN Member States (193 Countries),2026-08-22T15:07:42.743288Z
+GBR,United Kingdom of Great Britain and Northern Ireland,A,sovereign_country,GB,GBR,826,,Europe,Northern Europe,High income,ISO 3166-1,Category A: UN Member States (193 Countries),2026-08-22T15:07:42.743288Z
+USA,United States of America,A,sovereign_country,US,USA,840,,Americas,Northern America,High income,ISO 3166-1,Category A: UN Member States (193 Countries),2026-08-22T15:07:42.743288Z
+URY,Uruguay (Oriental Republic of),A,sovereign_country,UY,URY,858,,Americas,South America,High income,ISO 3166-1,Category A: UN Member States (193 Countries),2026-08-22T15:07:42.743288Z
+UZB,Uzbekistan (Republic of),A,sovereign_country,UZ,UZB,860,,Asia,Central Asia,Lower middle income,ISO 3166-1,Category A: UN Member States (193 Countries),2026-08-22T15:07:42.743288Z
+VUT,Vanuatu (Republic of),A,sovereign_country,VU,VUT,548,,Oceania,Melanesia,Lower middle income,ISO 3166-1,Category A: UN Member States (193 Countries),2026-08-22T15:07:42.743288Z
+VEN,Venezuela (Bolivarian Republic of),A,sovereign_country,VE,VEN,862,,Americas,South America,Upper middle income,ISO 3166-1,Category A: UN Member States (193 Countries),2026-08-22T15:07:42.743288Z
+VNM,Viet Nam (Socialist Republic of),A,sovereign_country,VN,VNM,704,,Asia,South-eastern Asia,Lower middle income,ISO 3166-1,Category A: UN Member States (193 Countries),2026-08-22T15:07:42.743288Z
+YEM,Yemen (Republic of),A,sovereign_country,YE,YEM,887,,Asia,Western Asia,Low income,ISO 3166-1,Category A: UN Member States (193 Countries),2026-08-22T15:07:42.743288Z
+ZMB,Zambia (Republic of),A,sovereign_country,ZM,ZMB,894,,Africa,Eastern Africa,Lower middle income,ISO 3166-1,Category A: UN Member States (193 Countries),2026-08-22T15:07:42.743288Z
+ZWE,Zimbabwe (Republic of),A,sovereign_country,ZW,ZWE,716,,Africa,Eastern Africa,Lower middle income,ISO 3166-1,Category A: UN Member States (193 Countries),2026-08-22T15:07:42.743288Z
+VAT,Holy See (State of the Vatican City),B,sovereign_country,VA,VAT,336,,Europe,Southern Europe,High income,ISO 3166-1,Category B: UN General Assembly Permanent Observer States (2 States),2026-08-22T15:07:42.743288Z
+PSE,State of Palestine,B,sovereign_country,PS,PSE,275,,Asia,Western Asia,Upper middle income,ISO 3166-1,Category B: UN General Assembly Permanent Observer States (2 States),2026-08-22T15:07:42.743288Z

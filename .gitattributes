@@ -1,0 +1,2 @@
+# Preserve the exact hash-pinned upstream CSV bytes.
+config/reference/authoritative_roster.csv -text whitespace=cr-at-eol
