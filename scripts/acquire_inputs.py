@@ -3,6 +3,8 @@ from pathlib import Path
 import json
 import subprocess
 import sys
+import shutil
+import zipfile
 from urllib.request import urlopen
 
 import pyarrow.compute as pc
@@ -29,6 +31,15 @@ def acquire():
             temp.rename(target)
         if digest(target) != config["static_input_sha256"][name]:
             raise ValueError(f"Frozen local bytes changed: {name}")
+    for archive, members in config.get("archive_members", {}).items():
+        with zipfile.ZipFile(raw/archive) as source:
+            for member, name in members.items():
+                target = raw/name
+                if not target.exists():
+                    with source.open(member) as stream, target.open("wb") as output:
+                        shutil.copyfileobj(stream, output)
+                if digest(target) != config["static_input_sha256"][name]:
+                    raise ValueError(f"Original archive member differs: {name}")
     target = raw/"sgp_buildings_bbox.parquet"
     if not target.exists():
         paths = [url.removeprefix("s3://") for url in config["building_partition_s3_urls"]]
@@ -41,6 +52,7 @@ def acquire():
             for batch in dataset.to_batches(filter=selected):
                 writer.write_batch(batch)
         temp.rename(target)
+    subprocess.run([sys.executable, str(ROOT/"scripts/audit_source.py")], check=True)
     subprocess.run([sys.executable, str(ROOT/"scripts/run_singapore.py")], check=True)
 
 

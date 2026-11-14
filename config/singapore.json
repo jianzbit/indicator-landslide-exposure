@@ -101,13 +101,16 @@
     "LS_TH_COG.tif": "https://datacatalogfiles.worldbank.org/ddh-published/0037584/DR0045417/LS_TH_COG.tif",
     "global-landslide-hazard-map-report.pdf": "https://datacatalogfiles.worldbank.org/ddh-published/0037584/DR0045411/global-landslide-hazard-map-report.pdf",
     "sgp_boundary.geojson": "https://media.githubusercontent.com/media/wmgeolab/geoBoundaries/9469f09/releaseData/gbOpen/SGP/ADM0/geoBoundaries-SGP-ADM0.geojson",
-    "overture_collections.parquet": "https://stac.overturemaps.org/2026-10-21.0/collections.parquet"
+    "overture_collections.parquet": "https://stac.overturemaps.org/2026-10-21.0/collections.parquet",
+    "ls_th_original.zip": "https://datacatalogfiles.worldbank.org/ddh-published/0037584/DR0045415/ls_th.zip"
   },
   "static_input_sha256": {
     "LS_TH_COG.tif": "8360a264c48b329a0a4d8f1f052a5c21bc79193c08207024da0e24c78798b6f3",
     "global-landslide-hazard-map-report.pdf": "79ce3c86328cc5c4961324a00f32e72cdc7d66374994fe40b8b1c85e8369ffcd",
     "sgp_boundary.geojson": "d347c753ec38568609f9414da6b85ec46d2a776d1a3c99b9634822735a335c38",
-    "overture_collections.parquet": "9c8547707a30b1a733ba8dceea6f001c1ddfc66696960807d3d6af532c52c428"
+    "overture_collections.parquet": "9c8547707a30b1a733ba8dceea6f001c1ddfc66696960807d3d6af532c52c428",
+    "ls_th_original.zip": "4a9e6adc1404d00746f7ae89294d9e45668c9e6bbf41ce08eef672a05008f1f3",
+    "LS_TH_original.tif": "8ea8dddf407d8d8dda3772c3ddcc539071380000cd6d40f626871ea82a2c87fe"
   },
   "expected_logical_extract_sha256": "60b0e235b657cf7e117d88351297ae5bab55013ffea14bf079bfa87559086023",
   "hazard_code_mapping": {
@@ -117,5 +120,11 @@
     "4": "High"
   },
   "unclassified_codes_are_unknown": true,
-  "licence_status": "World Bank primary catalogue CC BY-NC 4.0; ENERGYDATA CC BY 4.0; unresolved metadata conflict; no raw hazard redistribution."
+  "licence_status": "World Bank primary catalogue CC BY-NC 4.0; ENERGYDATA CC BY 4.0; unresolved metadata conflict; no raw hazard redistribution.",
+  "source_nodata": 255,
+  "archive_members": {
+    "ls_th_original.zip": {
+      "LS_TH.tif": "LS_TH_original.tif"
+    }
+  }
 }

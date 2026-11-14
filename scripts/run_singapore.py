@@ -38,7 +38,7 @@ def save_json(path, obj):
     Path(path).write_text(json.dumps(obj, indent=2, allow_nan=False) + "\n")
 
 
-def sample_points(dataset, points):
+def sample_points(dataset, points, source_nodata=None):
     """Use the original containing pixel; unknown codes stay unknown."""
     n = len(points)
     values = np.full(n, np.nan)
@@ -64,8 +64,9 @@ def sample_points(dataset, points):
         selected = arr[rr[inside]-r0, cc[inside]-c0]
         usable = mask[rr[inside]-r0, cc[inside]-c0]
         values[inside] = selected
-        reasons[inside] = ["valid" if good and val in LABELS else
-                           "raster_mask" if not good else
+        reasons[inside] = ["raster_mask" if not good else
+                           f"source_nodata_{val:g}" if source_nodata is not None and val == source_nodata else
+                           "valid" if val in LABELS else
                            f"unclassified_code_{val:g}" for val, good in zip(selected, usable)]
     return values, reasons, rows, cols
 
@@ -192,9 +193,9 @@ def run(root=ROOT):
     selected, points = geometries[inside], points[inside]
     centroids = shapely.centroid(selected)
     with rasterio.open(raw/"LS_TH_COG.tif") as dataset:
-        values, reasons, rows, cols = sample_points(dataset, points)
+        values, reasons, rows, cols = sample_points(dataset, points, lock["source_nodata"])
         baseline = summarize(values, reasons)
-        cv, cr, _, _ = sample_points(dataset, centroids)
+        cv, cr, _, _ = sample_points(dataset, centroids, lock["source_nodata"])
         centroid = summarize(cv, cr)
         footprint, hit = footprint_sensitivity(dataset, selected)
         # Separate point sampling code path for every retained record.
@@ -205,10 +206,12 @@ def run(root=ROOT):
                     "nodata": dataset.nodata, "dtype": dataset.dtypes[0],
                     "mask_flags": [str(f) for f in dataset.mask_flag_enums[0]],
                     "bounds": list(dataset.bounds), "class_mapping": LABELS,
+                    "original_distribution_nodata": lock["source_nodata"],
+                    "nodata_source": "Original publisher ZIP LS_TH.tif; full-grid values match the COG",
                     "unrecognised_values_are_unknown": True}
         all_centroids = shapely.centroid(geometries)
         centroid_inside = shapely.covers(boundary, all_centroids)
-        vv, rr, _, _ = sample_points(dataset, all_centroids[centroid_inside])
+        vv, rr, _, _ = sample_points(dataset, all_centroids[centroid_inside], lock["source_nodata"])
         centroid_frame = summarize(vv, rr)
     assert sum(baseline["class_counts"].values()) == baseline["classified_buildings"]
     assert baseline["classified_buildings"] + baseline["unknown_buildings"] == frame.num_rows
@@ -230,15 +233,15 @@ def run(root=ROOT):
     # Source-derived building records remain local; tracked outputs are aggregates.
     import csv
     with (output/"singapore_class_counts.csv").open("w") as stream:
-        writer = csv.writer(stream)
+        writer = csv.writer(stream, lineterminator="\n")
         writer.writerow(["code", "label", "building_count", "percent_classified", "percent_mapped"])
         for code, label in LABELS.items():
             count = baseline["class_counts"][label]
             writer.writerow([code, label, count, 100*count/baseline["classified_buildings"], 100*count/frame.num_rows])
-        writer.writerow([255, "Unknown unclassified code", baseline["unknown_buildings"], "", 100*baseline["unknown_buildings"]/frame.num_rows])
+        writer.writerow([255, "Source NoData hazard unknown", baseline["unknown_buildings"], "", 100*baseline["unknown_buildings"]/frame.num_rows])
     by_cell = Counter(zip(rows.tolist(), cols.tolist(), values.tolist()))
     with (output/"singapore_grid_counts.csv").open("w") as stream:
-        writer = csv.writer(stream)
+        writer = csv.writer(stream, lineterminator="\n")
         writer.writerow(["raster_row", "raster_col", "source_value", "building_count"])
         writer.writerows([r, c, v, n] for (r, c, v), n in sorted(by_cell.items()))
     result = {"indicator_id": lock["indicator_id"], "country": "Singapore",

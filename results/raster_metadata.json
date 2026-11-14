@@ -30,5 +30,7 @@
     "3": "Medium",
     "4": "High"
   },
+  "original_distribution_nodata": 255,
+  "nodata_source": "Original publisher ZIP LS_TH.tif; full-grid values match the COG",
   "unrecognised_values_are_unknown": true
 }

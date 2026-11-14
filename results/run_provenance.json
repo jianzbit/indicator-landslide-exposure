@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-14T07:11:15.515035+00:00",
+  "generated_at": "2026-11-14T07:18:37.554090+00:00",
   "config": {
     "indicator_id": "p-71648c300c1b3d789a95",
     "overture_release": "2026-10-21.0",
@@ -103,13 +103,16 @@
       "LS_TH_COG.tif": "https://datacatalogfiles.worldbank.org/ddh-published/0037584/DR0045417/LS_TH_COG.tif",
       "global-landslide-hazard-map-report.pdf": "https://datacatalogfiles.worldbank.org/ddh-published/0037584/DR0045411/global-landslide-hazard-map-report.pdf",
       "sgp_boundary.geojson": "https://media.githubusercontent.com/media/wmgeolab/geoBoundaries/9469f09/releaseData/gbOpen/SGP/ADM0/geoBoundaries-SGP-ADM0.geojson",
-      "overture_collections.parquet": "https://stac.overturemaps.org/2026-10-21.0/collections.parquet"
+      "overture_collections.parquet": "https://stac.overturemaps.org/2026-10-21.0/collections.parquet",
+      "ls_th_original.zip": "https://datacatalogfiles.worldbank.org/ddh-published/0037584/DR0045415/ls_th.zip"
     },
     "static_input_sha256": {
       "LS_TH_COG.tif": "8360a264c48b329a0a4d8f1f052a5c21bc79193c08207024da0e24c78798b6f3",
       "global-landslide-hazard-map-report.pdf": "79ce3c86328cc5c4961324a00f32e72cdc7d66374994fe40b8b1c85e8369ffcd",
       "sgp_boundary.geojson": "d347c753ec38568609f9414da6b85ec46d2a776d1a3c99b9634822735a335c38",
-      "overture_collections.parquet": "9c8547707a30b1a733ba8dceea6f001c1ddfc66696960807d3d6af532c52c428"
+      "overture_collections.parquet": "9c8547707a30b1a733ba8dceea6f001c1ddfc66696960807d3d6af532c52c428",
+      "ls_th_original.zip": "4a9e6adc1404d00746f7ae89294d9e45668c9e6bbf41ce08eef672a05008f1f3",
+      "LS_TH_original.tif": "8ea8dddf407d8d8dda3772c3ddcc539071380000cd6d40f626871ea82a2c87fe"
     },
     "expected_logical_extract_sha256": "60b0e235b657cf7e117d88351297ae5bab55013ffea14bf079bfa87559086023",
     "hazard_code_mapping": {
@@ -119,7 +122,13 @@
       "4": "High"
     },
     "unclassified_codes_are_unknown": true,
-    "licence_status": "World Bank primary catalogue CC BY-NC 4.0; ENERGYDATA CC BY 4.0; unresolved metadata conflict; no raw hazard redistribution."
+    "licence_status": "World Bank primary catalogue CC BY-NC 4.0; ENERGYDATA CC BY 4.0; unresolved metadata conflict; no raw hazard redistribution.",
+    "source_nodata": 255,
+    "archive_members": {
+      "ls_th_original.zip": {
+        "LS_TH.tif": "LS_TH_original.tif"
+      }
+    }
   },
   "python_packages": {
     "numpy": "2.5.4",
@@ -142,6 +151,10 @@
       "sha256": "d347c753ec38568609f9414da6b85ec46d2a776d1a3c99b9634822735a335c38",
       "bytes": 313973
     },
+    "data/raw/ls_th_original.zip": {
+      "sha256": "4a9e6adc1404d00746f7ae89294d9e45668c9e6bbf41ce08eef672a05008f1f3",
+      "bytes": 18942026
+    },
     "data/raw/overture_collections.parquet": {
       "sha256": "9c8547707a30b1a733ba8dceea6f001c1ddfc66696960807d3d6af532c52c428",
       "bytes": 149268
@@ -158,6 +171,14 @@
       "sha256": "0be1011fc43a9f99764fd5c8908d55ce2feaa2b6023fc9734a144e1b5ea8825c",
       "bytes": 1633
     },
+    "data/raw/energydata_package.json": {
+      "sha256": "1cc9e9fe07f3cf469051413c33583cc66a05270afc48c17ab646d5394442fefd",
+      "bytes": 16969
+    },
+    "data/raw/LS_TH_original.tif": {
+      "sha256": "8ea8dddf407d8d8dda3772c3ddcc539071380000cd6d40f626871ea82a2c87fe",
+      "bytes": 25556988
+    },
     "data/raw/sgp_buildings_bbox.initial_cli.parquet": {
       "sha256": "76cb6e4889566c799349ea8e0b7d3a01770e38e4c2d0860616a43805e6760948",
       "bytes": 52169906
@@ -171,5 +192,5 @@
       "bytes": 11126
     }
   },
-  "implementation_sha256": "d0845561898409748ee311290a061cae5f16449994c8a1bb1cd5ac02d744279f"
+  "implementation_sha256": "e4c71c76a7110b96fbd75ccd6ca27f024a12e43cabb78637d4d2cb32bb2d16f9"
 }

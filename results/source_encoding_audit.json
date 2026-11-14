@@ -1,0 +1,24 @@
+{
+  "original_archive_url": "https://datacatalogfiles.worldbank.org/ddh-published/0037584/DR0045415/ls_th.zip",
+  "original_member": "LS_TH.tif",
+  "original_nodata": 255.0,
+  "cog_nodata": null,
+  "same_grid": true,
+  "pixels_compared": 681668579,
+  "pixel_value_mismatches": 0,
+  "mask_differences": 474870110,
+  "original_pixel_counts": {
+    "1": 151249277,
+    "2": 31977682,
+    "3": 14479904,
+    "4": 9091606,
+    "255": 474870110
+  },
+  "meaning": "255 is declared NoData by the original publisher TIFF. NoData means unavailable hazard, not zero risk.",
+  "cause_limit": "The spatial causes of source NoData cannot be determined from the sentinel alone.",
+  "sha256": {
+    "LS_TH_original.tif": "8ea8dddf407d8d8dda3772c3ddcc539071380000cd6d40f626871ea82a2c87fe",
+    "LS_TH_COG.tif": "8360a264c48b329a0a4d8f1f052a5c21bc79193c08207024da0e24c78798b6f3",
+    "ls_th_original.zip": "4a9e6adc1404d00746f7ae89294d9e45668c9e6bbf41ce08eef672a05008f1f3"
+  }
+}

@@ -1,6 +1,6 @@
 {
   "software_tests": {
-    "passed": 5,
+    "passed": 6,
     "failed": 0
   },
   "reextraction": {
@@ -15,5 +15,12 @@
     "point_sample_comparisons": 232804,
     "class_and_inventory_reconciliation": true
   },
-  "scope": "Computational verification of a pinned Singapore mapped frame; no independent scientific hazard or completeness validation"
+  "scope": "Computational verification of a pinned Singapore mapped frame; no independent scientific hazard or completeness validation",
+  "source_encoding_audit": {
+    "original_nodata": 255,
+    "original_and_cog_pixel_values_match": true,
+    "pixels_compared": 681668579,
+    "cog_nodata_metadata_missing": true,
+    "nodata_means_zero_risk": false
+  }
 }

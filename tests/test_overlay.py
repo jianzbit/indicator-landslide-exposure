@@ -67,3 +67,16 @@ def test_empty_denominator_is_null():
     result = pilot.summarize(np.array([]), np.array([], dtype=object))
     assert result["medium_high_percent_classified"] is None
     assert result["classification_coverage_percent"] is None
+
+
+def test_publisher_nodata_is_preserved_when_cog_metadata_loses_it():
+    with MemoryFile() as memory:
+        with memory.open(driver="GTiff", width=1, height=1, count=1, dtype="float32",
+                         crs="EPSG:4326", transform=from_origin(0, 1, 1, 1)) as ds:
+            ds.write(np.array([[255]], dtype="float32"), 1)
+            values, reasons, _, _ = pilot.sample_points(ds, shapely.points([[.5, .5]]), source_nodata=255)
+            assert reasons[0] == "source_nodata_255"
+            result = pilot.summarize(values, reasons)
+            assert result["classified_buildings"] == 0
+            assert result["unknown_buildings"] == 1
+            assert result["medium_high_percent_classified"] is None

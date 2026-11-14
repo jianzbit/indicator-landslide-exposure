@@ -24,7 +24,7 @@
     "high_buildings": 541,
     "unknown_buildings": 32235,
     "unknown_reasons": {
-      "unclassified_code_255": 32235
+      "source_nodata_255": 32235
     },
     "classification_coverage_percent": 86.1535884263157,
     "medium_high_percent_classified": 0.7453793956194626,
@@ -46,7 +46,7 @@
       "high_buildings": 540,
       "unknown_buildings": 32232,
       "unknown_reasons": {
-        "unclassified_code_255": 32232
+        "source_nodata_255": 32232
       },
       "classification_coverage_percent": 86.15487706396797,
       "medium_high_percent_classified": 0.7468639690485213,
@@ -69,7 +69,7 @@
       "high_buildings": 540,
       "unknown_buildings": 32233,
       "unknown_reasons": {
-        "unclassified_code_255": 32233
+        "source_nodata_255": 32233
       },
       "classification_coverage_percent": 86.15450699082923,
       "medium_high_percent_classified": 0.7468639690485213,
@@ -120,5 +120,5 @@
   "national_physical_building_census_complete": false,
   "scientific_validation": "not_established",
   "publication_status": "research_pilot",
-  "elapsed_seconds": 29.269
+  "elapsed_seconds": 26.884
 }

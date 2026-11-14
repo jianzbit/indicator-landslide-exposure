@@ -15,8 +15,10 @@ The completed pilot uses Overture **2026-10-21.0**, verified as the latest relea
 | Medium or High | **1,495** |
 | Medium or High as a share of classified buildings | **0.745%** |
 | High only | 541 |
-| Unknown class, source value 255 | 32,235 |
+| Source NoData, hazard unknown | 32,235 |
 | Classification coverage | 86.154% |
+
+**NoData does not mean zero risk.** The original publisher TIFF declares value 255 as NoData; the current COG preserves the pixel values but omits that metadata. These records remain outside the classified denominator. Even Very Low is a hazard class, not a zero-risk guarantee.
 
 These are model-derived exposure counts for the selected mapped inventory. The hazard grid is approximately 1 km and uses a historical baseline. Building omissions, source vintages, boundary changes and missing hazard classifications limit inference about the present-day physical building stock. Exposure does not establish building damage or an individual failure probability.
 
@@ -36,7 +38,7 @@ uv pip install --python .venv/bin/python -r requirements.txt
 .venv/bin/python -m pytest -q
 ```
 
-The acquisition script downloads the pinned original hazard COG, source report, boundary and STAC index, checks their SHA-256 values and extracts the selected building partition using a bounding-box filter. It then runs the complete analysis. Source identities and the logical building-record digest are frozen in [config/singapore.json](config/singapore.json). The runtime never switches to a different Overture release. Public release retention can limit later downloads; retain local `data/` inputs for replay.
+The acquisition script downloads the pinned original hazard COG, source report, original qualitative ZIP, boundary and STAC index, checks their SHA-256 values and extracts the selected building partition using a bounding-box filter. It compares every original and COG pixel, then runs the complete analysis. Source identities and the logical building-record digest are frozen in [config/singapore.json](config/singapore.json). The runtime never switches to a different Overture release. Public release retention can limit later downloads; retain local `data/` inputs for replay.
 
 With acquired inputs, rerun offline:
 

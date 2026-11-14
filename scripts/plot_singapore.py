@@ -53,6 +53,6 @@ fig.text(.055, .93, "Singapore mapped building exposure to landslide hazard", fo
 fig.text(.055, .875, f"Medium or High: {b['medium_high_buildings']:,}  |  {b['medium_high_percent_classified']:.3f}% of classified buildings", fontsize=13, color="#233248")
 fig.text(.055, .825, f"{b['mapped_buildings']:,} mapped buildings  ·  {b['classification_coverage_percent']:.2f}% classified  ·  research pilot", fontsize=11, color="#576678")
 fig.text(.055, .075, "Overture 2026-10-21.0 · World Bank / GFDRR / Arup historical hazard baseline · geoBoundaries 2016 land boundary", fontsize=9, color="#576678")
-fig.text(.055, .035, "Unknown code 255 is retained as missing classification. Building exposure does not establish damage or individual failure probability.", fontsize=9, color="#576678")
+fig.text(.055, .035, "Original source NoData (255) means unknown hazard, not zero risk. Exposure does not establish damage or individual failure probability.", fontsize=9, color="#576678")
 fig.savefig(ROOT/"results/singapore_exposure.png", dpi=220)
 print(ROOT/"results/singapore_exposure.png")
