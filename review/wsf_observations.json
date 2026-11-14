@@ -1,0 +1,66 @@
+{
+  "retrieved_at": "2026-11-14T07:33:28.237722+00:00",
+  "source_urls": {
+    "map": "https://worldsettlementfootprint.com/map?region=Admin0&panel=true&section=hazards&hazard=Seismic&admins=SGP:Singapore",
+    "platform": "https://worldsettlementfootprint.com/",
+    "api_docs": "https://worldsettlementfootprint.com/api-access",
+    "hazard_metadata": "https://worldsettlementfootprint.com/api/statistics/hazard_metadata",
+    "singapore_totals": "https://worldsettlementfootprint.com/api/statistics/adm0?ids=SGP",
+    "singapore_seismic": "https://worldsettlementfootprint.com/api/statistics/adm0?ids=SGP&category=seismic",
+    "tracker_product": "https://e.geoservice.dlr.de/web/datasets/wsf_tracker",
+    "gem_hazard": "https://www.globalquakemodel.org/product/global-seismic-hazard-map"
+  },
+  "available_hazard_categories": [
+    "cyclone",
+    "flood",
+    "heat",
+    "seismic",
+    "subsidence"
+  ],
+  "quantity": "built-up area in square kilometres; not physical building counts",
+  "tracker_delivered_resolution_m": 10,
+  "latest_api_interval": {
+    "start_date": "2025-07-01",
+    "end_date": "2025-12-31"
+  },
+  "ui_label_observed": "2026 Jan",
+  "total_land_area_km2": 737.790187510003,
+  "total_builtup_area_km2": 200.32052759391757,
+  "latest_seismic_builtup_by_level_km2": {
+    "1": 200.32052759391755,
+    "0": 2.842170943040401e-14
+  },
+  "seismic_level_labels": {
+    "0": "None",
+    "1": "Very Low",
+    "2": "Low",
+    "3": "Moderate",
+    "4": "High",
+    "5": "Very High"
+  },
+  "all_20_singapore_periods_reconcile_to_total": true,
+  "maximum_absolute_class_sum_difference_km2": 5.684341886080802e-14,
+  "relative_chart_help": "Affected fractions out of the total; this describes the intended statistic, not audited backend code.",
+  "nodata_policy_verified": false,
+  "nodata_policy_limitation": "Public API metadata and statistics expose no NoData field. Level 0 is labelled None. Whether upstream missing cells are included in that class is not documented or established by this inspection.",
+  "level_zero_observation": "Latest level 0 is approximately 2.84e-14 km2, consistent with a floating-point residual. This does not prove how the backend handles missing hazard cells.",
+  "source_version_caveat": "Platform homepage describes GEM hazard v2023.1; API seismic source link points to a GEM risk product. Exact deployed raster/version and class breakpoints are not independently verified.",
+  "time_probability_caveat": {
+    "ui_parameter_label": "50 years",
+    "homepage_probability": "10 percent exceedance in 50 years",
+    "equivalent_poisson_return_period_years": 474.56107905149526,
+    "qualification": "Derived conversion under a stationary Poisson assumption; the 50-year probability window is not itself a 50-year return period."
+  },
+  "implementation_limitations": [
+    "Public JavaScript fetches were denied with HTTP 403. No access-control workaround was attempted.",
+    "Backend overlay alignment, resampling, area weighting, boundary provenance and NoData transformations remain uninspected.",
+    "Seismic area totals are not independent validation of the separate landslide building-count pilot."
+  ],
+  "snapshot_sha256": {
+    "hazard_metadata.json": "5796789b7cbd976e7ea7a7c204e9c6548b1a79f070c4f5968af0af7d964cacc7",
+    "sgp_statistics.json": "cb3b574eb20b3fc073fd0a1cf1d490dd45fb5b5781fdd68dae6d9ac555a985a0",
+    "sgp_seismic_statistics.json": "410d455033d840aaf6407f3a3b7749f822c5740a1d14aca37ba7254783aadc1e"
+  },
+  "indicator_calculation_changed": false,
+  "bit_integration_performed": false
+}
