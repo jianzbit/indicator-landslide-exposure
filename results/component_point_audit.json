@@ -1,0 +1,208 @@
+{
+  "scope": "Singapore frozen building-point frame; no global component audit",
+  "assignment_sha256": "e9ddafdc36e5ce5dc5524c314db72543a05990d702d76acede57a1445c8bd352",
+  "point_count": 232804,
+  "source_files": {
+    "LS_RF_Median_1980-2018_COG.tif": {
+      "url": "https://datacatalogfiles.worldbank.org/ddh-published/0037584/DR0045419/LS_RF_Median_1980-2018_COG.tif",
+      "sha256": "c79fd147118fb7a4d74e211e7d6e778d1f30cfee748e698f26e97f872393acaf",
+      "bytes": 129702110
+    },
+    "ls_eq_tiled.tif": {
+      "url": "https://datacatalogfiles.worldbank.org/ddh-published/0037584/DR0045416/ls_eq_tiled.tif",
+      "sha256": "e170e5b13f8ee19424121cb7952f56e34d78a725c83c4d15f25cafa54d378d97",
+      "bytes": 59488345
+    },
+    "ls_rf_median_1980-2018.zip": {
+      "url": "https://datacatalogfiles.worldbank.org/ddh-published/0037584/DR0045414/ls_rf_median_1980-2018.zip",
+      "member": "LS_RF_Median_1980-2018.tif",
+      "sha256": "9b437ed83124b6bf7083302bf9ef081fa8281a83ec9b6d97743aab926b5ad674",
+      "bytes": 83942895
+    },
+    "ls_eq.zip": {
+      "url": "https://datacatalogfiles.worldbank.org/ddh-published/0037584/DR0045412/ls_eq.zip",
+      "member": "LS_EQ.tif",
+      "sha256": "cc09072f0b41c8615e4cf85cb4f242bbbf1191905af9367b59f08bee296f6dff",
+      "bytes": 15952584
+    }
+  },
+  "component_pairs": [
+    {
+      "original_archive": "ls_rf_median_1980-2018.zip",
+      "original_member": "LS_RF_Median_1980-2018.tif",
+      "cog": "LS_RF_Median_1980-2018_COG.tif",
+      "original_metadata": {
+        "nodata": 0.0,
+        "dtype": "float32",
+        "crs": "EPSG:4326",
+        "shape": [
+          15779,
+          43201
+        ],
+        "transform": [
+          0.00833333333223768,
+          0.0,
+          -180.0,
+          0.0,
+          -0.00833333333223768,
+          72.00005998571058,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "cog_metadata": {
+        "nodata": null,
+        "dtype": "float32",
+        "crs": "EPSG:4326",
+        "shape": [
+          15779,
+          43201
+        ],
+        "transform": [
+          0.00833333333223768,
+          0.0,
+          -180.0,
+          0.0,
+          -0.00833333333223768,
+          72.00005998571058,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "point_value_mismatches": 0,
+      "groups": [
+        {
+          "th_class": 1,
+          "point_count": 44651,
+          "numeric_zero_count": 44651,
+          "finite_count": 44651,
+          "minimum": 0.0,
+          "maximum": 0.0
+        },
+        {
+          "th_class": 2,
+          "point_count": 154423,
+          "numeric_zero_count": 154423,
+          "finite_count": 154423,
+          "minimum": 0.0,
+          "maximum": 0.0
+        },
+        {
+          "th_class": 3,
+          "point_count": 954,
+          "numeric_zero_count": 556,
+          "finite_count": 954,
+          "minimum": 0.0,
+          "maximum": 0.009752042591571808
+        },
+        {
+          "th_class": 4,
+          "point_count": 541,
+          "numeric_zero_count": 0,
+          "finite_count": 541,
+          "minimum": 0.010073755867779255,
+          "maximum": 0.01014593057334423
+        },
+        {
+          "th_class": 255,
+          "point_count": 32235,
+          "numeric_zero_count": 32235,
+          "finite_count": 32235,
+          "minimum": 0.0,
+          "maximum": 0.0
+        }
+      ]
+    },
+    {
+      "original_archive": "ls_eq.zip",
+      "original_member": "LS_EQ.tif",
+      "cog": "ls_eq_tiled.tif",
+      "original_metadata": {
+        "nodata": 0.0,
+        "dtype": "float32",
+        "crs": "EPSG:4326",
+        "shape": [
+          15779,
+          43201
+        ],
+        "transform": [
+          0.00833333333332562,
+          0.0,
+          -180.0,
+          0.0,
+          -0.00833333333332562,
+          72.00006000287715,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "cog_metadata": {
+        "nodata": 0.0,
+        "dtype": "float32",
+        "crs": "EPSG:4326",
+        "shape": [
+          15779,
+          43201
+        ],
+        "transform": [
+          0.00833333333332562,
+          0.0,
+          -180.0,
+          0.0,
+          -0.00833333333332562,
+          72.00006000287715,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "point_value_mismatches": 0,
+      "groups": [
+        {
+          "th_class": 1,
+          "point_count": 44651,
+          "numeric_zero_count": 44651,
+          "finite_count": 44651,
+          "minimum": 0.0,
+          "maximum": 0.0
+        },
+        {
+          "th_class": 2,
+          "point_count": 154423,
+          "numeric_zero_count": 141783,
+          "finite_count": 154423,
+          "minimum": 0.0,
+          "maximum": 2.9999999242136255e-05
+        },
+        {
+          "th_class": 3,
+          "point_count": 954,
+          "numeric_zero_count": 0,
+          "finite_count": 954,
+          "minimum": 2.9999999242136255e-05,
+          "maximum": 2.9999999242136255e-05
+        },
+        {
+          "th_class": 4,
+          "point_count": 541,
+          "numeric_zero_count": 0,
+          "finite_count": 541,
+          "minimum": 2.9999999242136255e-05,
+          "maximum": 2.9999999242136255e-05
+        },
+        {
+          "th_class": 255,
+          "point_count": 32235,
+          "numeric_zero_count": 32235,
+          "finite_count": 32235,
+          "minimum": 0.0,
+          "maximum": 0.0
+        }
+      ]
+    }
+  ],
+  "interpretation": "All TH-255 points have numeric zero in both original components. Numeric component zeros also occur in published valid TH classes. Component zero values and their NoData metadata cannot by themselves identify the spatial cause of TH-255 or reconstruct TH classes. No building classification or pilot estimate is changed."
+}

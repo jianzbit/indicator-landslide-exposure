@@ -1,0 +1,27 @@
+{
+  "retrieved_date": "2026-11-14",
+  "files": {
+    "LS_RF_Median_1980-2018_COG.tif": {
+      "url": "https://datacatalogfiles.worldbank.org/ddh-published/0037584/DR0045419/LS_RF_Median_1980-2018_COG.tif",
+      "sha256": "c79fd147118fb7a4d74e211e7d6e778d1f30cfee748e698f26e97f872393acaf"
+    },
+    "ls_eq_tiled.tif": {
+      "url": "https://datacatalogfiles.worldbank.org/ddh-published/0037584/DR0045416/ls_eq_tiled.tif",
+      "sha256": "e170e5b13f8ee19424121cb7952f56e34d78a725c83c4d15f25cafa54d378d97"
+    },
+    "ls_rf_median_1980-2018.zip": {
+      "url": "https://datacatalogfiles.worldbank.org/ddh-published/0037584/DR0045414/ls_rf_median_1980-2018.zip",
+      "member": "LS_RF_Median_1980-2018.tif",
+      "sha256": "9b437ed83124b6bf7083302bf9ef081fa8281a83ec9b6d97743aab926b5ad674"
+    },
+    "ls_eq.zip": {
+      "url": "https://datacatalogfiles.worldbank.org/ddh-published/0037584/DR0045412/ls_eq.zip",
+      "member": "LS_EQ.tif",
+      "sha256": "cc09072f0b41c8615e4cf85cb4f242bbbf1191905af9367b59f08bee296f6dff"
+    }
+  },
+  "pairs": [
+    ["ls_rf_median_1980-2018.zip", "LS_RF_Median_1980-2018_COG.tif"],
+    ["ls_eq.zip", "ls_eq_tiled.tif"]
+  ]
+}
