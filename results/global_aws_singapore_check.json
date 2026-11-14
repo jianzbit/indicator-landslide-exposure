@@ -1,0 +1,14 @@
+{
+  "scope": "First complete cloud source partition; Singapore subset regression only",
+  "cloud_source_rows": 4896092,
+  "singapore_rows": 232804,
+  "singapore_class_counts": {
+    "1": 44651,
+    "2": 154423,
+    "3": 954,
+    "4": 541,
+    "255": 32235
+  },
+  "cloud_singapore_regression_passed": true,
+  "full_global_results_available": false
+}

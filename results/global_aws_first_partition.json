@@ -1,0 +1,22 @@
+{
+  "source": {
+    "index": 339,
+    "id": "00339",
+    "url": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00339-56c04507-09f7-5449-b82e-86d667d78315-c000.zstd.parquet",
+    "bytes": 525861354,
+    "rows": 4896092
+  },
+  "source_sha256": "d86f7dbdeb64b16ba61406ca573bc6aa030060c5f4762207779e10bba03b7db7",
+  "audit": {
+    "input_rows": 4896092,
+    "retained_rows": 4896092,
+    "invalid_id_rows": 0,
+    "invalid_geometry_rows": 0,
+    "missing_lineage_rows": 0
+  },
+  "run_signature": "13b6abbd34dd5fd13389f878cc436b140a64fb742d92e57c84ba5c03c5680a6b",
+  "output_sha256": "b37a0624d012e7318b8a8d8c040b347e7da37d9b6cc44f0d8fc4f98cd4ae3b1d",
+  "output_bytes": 340092968,
+  "completed_at": "2026-11-14T23:16:32.602619+00:00",
+  "elapsed_seconds": 85.345
+}
