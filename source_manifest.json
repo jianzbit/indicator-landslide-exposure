@@ -1,0 +1,16 @@
+{
+  "indicator_id": "p-71648c300c1b3d789a95",
+  "status": "accepted_research_indicator",
+  "implementation_repository": "https://github.com/jianzbit/indicator-landslide-exposure",
+  "integration_status": "private_staging_pending_review",
+  "bit_repository_contains_pilot": false,
+  "overture_release": "2026-10-21.0",
+  "latest_verified_via": "Original Overture STAC catalogue downloaded on 2026-11-14",
+  "config": "config/singapore.json",
+  "results": "results/singapore_results.json",
+  "provenance": "results/run_provenance.json",
+  "scientific_validation": "not_established",
+  "computation_complete": true,
+  "global_run_started": false,
+  "raw_data_redistributed": false
+}

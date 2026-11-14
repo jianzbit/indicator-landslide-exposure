@@ -1,0 +1,34 @@
+{
+  "crs": "EPSG:4326",
+  "width": 43201,
+  "height": 15779,
+  "transform": [
+    0.00833333333223768,
+    0.0,
+    -180.0,
+    0.0,
+    -0.008333333332213701,
+    72.000059985,
+    0.0,
+    0.0,
+    1.0
+  ],
+  "nodata": null,
+  "dtype": "float32",
+  "mask_flags": [
+    "1"
+  ],
+  "bounds": [
+    -180.0,
+    -59.491606664,
+    180.00833328600004,
+    72.000059985
+  ],
+  "class_mapping": {
+    "1": "Very Low",
+    "2": "Low",
+    "3": "Medium",
+    "4": "High"
+  },
+  "unrecognised_values_are_unknown": true
+}

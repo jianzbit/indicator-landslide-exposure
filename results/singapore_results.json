@@ -1,0 +1,124 @@
+{
+  "indicator_id": "p-71648c300c1b3d789a95",
+  "country": "Singapore",
+  "overture_release": "2026-10-21.0",
+  "study_boundary": {
+    "provider": "geoBoundaries gbOpen",
+    "boundary_id": "SGP-ADM0-21272760",
+    "source": "Urban Redevelopment Authority, derived from ADM3",
+    "year_represented": "2016",
+    "commit": "9469f09",
+    "licence": "ODbL 1.0",
+    "scope_limitation": "Selected historical land boundary; later reclamation and omitted outlying areas limit a present-day all-country interpretation."
+  },
+  "baseline": {
+    "mapped_buildings": 232804,
+    "classified_buildings": 200569,
+    "class_counts": {
+      "Very Low": 44651,
+      "Low": 154423,
+      "Medium": 954,
+      "High": 541
+    },
+    "medium_high_buildings": 1495,
+    "high_buildings": 541,
+    "unknown_buildings": 32235,
+    "unknown_reasons": {
+      "unclassified_code_255": 32235
+    },
+    "classification_coverage_percent": 86.1535884263157,
+    "medium_high_percent_classified": 0.7453793956194626,
+    "high_percent_classified": 0.2697326107224945,
+    "mapped_share_lower_percent": 0.6421710967165513,
+    "mapped_share_upper_percent": 14.488582670400852
+  },
+  "sensitivity": {
+    "centroid_same_buildings": {
+      "mapped_buildings": 232804,
+      "classified_buildings": 200572,
+      "class_counts": {
+        "Very Low": 44631,
+        "Low": 154443,
+        "Medium": 958,
+        "High": 540
+      },
+      "medium_high_buildings": 1498,
+      "high_buildings": 540,
+      "unknown_buildings": 32232,
+      "unknown_reasons": {
+        "unclassified_code_255": 32232
+      },
+      "classification_coverage_percent": 86.15487706396797,
+      "medium_high_percent_classified": 0.7468639690485213,
+      "high_percent_classified": 0.26923000219372595,
+      "mapped_share_lower_percent": 0.6434597343688253,
+      "mapped_share_upper_percent": 14.488582670400852
+    },
+    "centroid_class_changed": 86,
+    "centroid_changes_country_membership": 1,
+    "centroid_country_frame": {
+      "mapped_buildings": 232805,
+      "classified_buildings": 200572,
+      "class_counts": {
+        "Very Low": 44631,
+        "Low": 154443,
+        "Medium": 958,
+        "High": 540
+      },
+      "medium_high_buildings": 1498,
+      "high_buildings": 540,
+      "unknown_buildings": 32233,
+      "unknown_reasons": {
+        "unclassified_code_255": 32233
+      },
+      "classification_coverage_percent": 86.15450699082923,
+      "medium_high_percent_classified": 0.7468639690485213,
+      "high_percent_classified": 0.26923000219372595,
+      "mapped_share_lower_percent": 0.6434569704258929,
+      "mapped_share_upper_percent": 14.488949979596658
+    },
+    "footprint_positive_area_same_buildings": {
+      "class_overlap_counts_not_mutually_exclusive": {
+        "Very Low": 45737,
+        "Low": 155706,
+        "Medium": 1012,
+        "High": 581
+      },
+      "medium_high": {
+        "known_hits": 1593,
+        "unknown_without_known_hit": 32562,
+        "lower_percent_mapped": 0.6842665933575024,
+        "upper_percent_mapped": 14.671139671139672
+      },
+      "high": {
+        "known_hits": 581,
+        "unknown_without_known_hit": 32600,
+        "lower_percent_mapped": 0.24956615865706774,
+        "upper_percent_mapped": 14.252761980034707
+      },
+      "any_unknown_overlap": 32606
+    }
+  },
+  "accounting": {
+    "source_bbox_rows": 284995,
+    "distinct_valid_ids": 284995,
+    "invalid_id_rows": 0,
+    "conflicting_ids": [],
+    "identical_repeated_rows": 0,
+    "logical_extract_sha256": "60b0e235b657cf7e117d88351297ae5bab55013ffea14bf079bfa87559086023",
+    "outside_boundary_bbox_records": 52191,
+    "invalid_geometries": 0,
+    "lineage_missing_records": 0
+  },
+  "verification": {
+    "all_point_samples_match_second_code_path": true,
+    "point_sample_comparisons": 232804,
+    "class_and_inventory_reconciliation": true
+  },
+  "computation_complete": true,
+  "mapped_frame_reconciled": true,
+  "national_physical_building_census_complete": false,
+  "scientific_validation": "not_established",
+  "publication_status": "research_pilot",
+  "elapsed_seconds": 29.269
+}

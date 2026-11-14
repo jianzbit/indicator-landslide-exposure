@@ -1,0 +1,121 @@
+{
+  "indicator_id": "p-71648c300c1b3d789a95",
+  "overture_release": "2026-10-21.0",
+  "latest_verified_via_stac": "2026-11-14",
+  "study_boundary": {
+    "provider": "geoBoundaries gbOpen",
+    "boundary_id": "SGP-ADM0-21272760",
+    "source": "Urban Redevelopment Authority, derived from ADM3",
+    "year_represented": "2016",
+    "commit": "9469f09",
+    "licence": "ODbL 1.0",
+    "scope_limitation": "Selected historical land boundary; later reclamation and omitted outlying areas limit a present-day all-country interpretation."
+  },
+  "query_bbox": [
+    103.6053499,
+    1.1890457,
+    104.0885094,
+    1.4708518
+  ],
+  "building_partition_s3_urls": [
+    "s3://overturemaps-us-west-2/release/2026-10-21.0/theme=buildings/type=building/part-00339-56c04507-09f7-5449-b82e-86d667d78315-c000.zstd.parquet"
+  ],
+  "building_partition_stac": [
+    {
+      "type": "Feature",
+      "stac_version": "1.1.0",
+      "stac_extensions": [
+        "https://stac-extensions.github.io/storage/v2.0.0/schema.json",
+        "https://stac-extensions.github.io/alternate-assets/v1.2.0/schema.json",
+        "https://stac-extensions.github.io/file/v2.1.0/schema.json"
+      ],
+      "id": "00339",
+      "storage:schemes": {
+        "aws": {
+          "type": "aws-s3",
+          "platform": "https://{bucket}.s3.{region}.amazonaws.com",
+          "bucket": "overturemaps-us-west-2",
+          "region": "us-west-2",
+          "requester_pays": false
+        },
+        "azure": {
+          "type": "ms-azure",
+          "platform": "https://{account}.blob.core.windows.net",
+          "account": "overturemapswestus2",
+          "requester_pays": false
+        }
+      },
+      "num_row_groups": 128,
+      "links": [],
+      "assets": {
+        "aws": {
+          "href": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=buildings/type=building/part-00339-56c04507-09f7-5449-b82e-86d667d78315-c000.zstd.parquet",
+          "title": "GeoParquet on AWS S3",
+          "description": "Zstd-compressed GeoParquet in the overturemaps-us-west-2 bucket, served over HTTPS.",
+          "type": "application/vnd.apache.parquet",
+          "roles": [
+            "data"
+          ],
+          "storage:refs": [
+            "aws"
+          ],
+          "file:size": 525861354,
+          "alternate:name": "HTTPS",
+          "alternate": {
+            "s3": {
+              "href": "s3://overturemaps-us-west-2/release/2026-10-21.0/theme=buildings/type=building/part-00339-56c04507-09f7-5449-b82e-86d667d78315-c000.zstd.parquet",
+              "alternate:name": "S3",
+              "description": "Access the files via regular Amazon AWS S3 tooling.",
+              "roles": [
+                "data"
+              ]
+            }
+          }
+        },
+        "azure": {
+          "href": "https://overturemapswestus2.blob.core.windows.net/release/2026-10-21.0/theme=buildings/type=building/part-00339-56c04507-09f7-5449-b82e-86d667d78315-c000.zstd.parquet",
+          "title": "GeoParquet on Azure Blob Storage",
+          "description": "Zstd-compressed GeoParquet in the overturemapswestus2 storage account (West US 2), served over HTTPS.",
+          "type": "application/vnd.apache.parquet",
+          "roles": [
+            "data"
+          ],
+          "storage:refs": [
+            "azure"
+          ],
+          "file:size": 525861354
+        }
+      },
+      "collection": "building",
+      "datetime": "2026-10-21 00:00:00+00:00",
+      "num_rows": 4896092,
+      "bbox": {
+        "xmin": 103.36373901367188,
+        "ymin": -4.165878772735596,
+        "xmax": 106.1527099609375,
+        "ymax": 2.9417622089385986
+      }
+    }
+  ],
+  "static_input_urls": {
+    "LS_TH_COG.tif": "https://datacatalogfiles.worldbank.org/ddh-published/0037584/DR0045417/LS_TH_COG.tif",
+    "global-landslide-hazard-map-report.pdf": "https://datacatalogfiles.worldbank.org/ddh-published/0037584/DR0045411/global-landslide-hazard-map-report.pdf",
+    "sgp_boundary.geojson": "https://media.githubusercontent.com/media/wmgeolab/geoBoundaries/9469f09/releaseData/gbOpen/SGP/ADM0/geoBoundaries-SGP-ADM0.geojson",
+    "overture_collections.parquet": "https://stac.overturemaps.org/2026-10-21.0/collections.parquet"
+  },
+  "static_input_sha256": {
+    "LS_TH_COG.tif": "8360a264c48b329a0a4d8f1f052a5c21bc79193c08207024da0e24c78798b6f3",
+    "global-landslide-hazard-map-report.pdf": "79ce3c86328cc5c4961324a00f32e72cdc7d66374994fe40b8b1c85e8369ffcd",
+    "sgp_boundary.geojson": "d347c753ec38568609f9414da6b85ec46d2a776d1a3c99b9634822735a335c38",
+    "overture_collections.parquet": "9c8547707a30b1a733ba8dceea6f001c1ddfc66696960807d3d6af532c52c428"
+  },
+  "expected_logical_extract_sha256": "60b0e235b657cf7e117d88351297ae5bab55013ffea14bf079bfa87559086023",
+  "hazard_code_mapping": {
+    "1": "Very Low",
+    "2": "Low",
+    "3": "Medium",
+    "4": "High"
+  },
+  "unclassified_codes_are_unknown": true,
+  "licence_status": "World Bank primary catalogue CC BY-NC 4.0; ENERGYDATA CC BY 4.0; unresolved metadata conflict; no raw hazard redistribution."
+}

@@ -1,0 +1,19 @@
+{
+  "software_tests": {
+    "passed": 5,
+    "failed": 0
+  },
+  "reextraction": {
+    "original_path": "Overture CLI 2.1.1",
+    "replay_path": "PyArrow explicit frozen S3 partition scanner",
+    "logical_extract_sha256_match": true,
+    "point_counts_match": true,
+    "all_sensitivity_counts_match": true
+  },
+  "point_sampling": {
+    "all_point_samples_match_second_code_path": true,
+    "point_sample_comparisons": 232804,
+    "class_and_inventory_reconciliation": true
+  },
+  "scope": "Computational verification of a pinned Singapore mapped frame; no independent scientific hazard or completeness validation"
+}

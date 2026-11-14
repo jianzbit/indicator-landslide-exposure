@@ -1,0 +1,113 @@
+{
+  "schema_version": "1.0",
+  "checked_at": "2026-11-14T06:51:15Z",
+  "user_timezone": "America/Toronto",
+  "proposal_status": "needs_review",
+  "candidate_id": "pi-71648c300c1b3d789a954d2b10af9eeb940af6e5058717829b03385570fc5f94",
+  "execution": {
+    "computation_complete": false,
+    "building_count": null,
+    "global_run_started": false,
+    "canonical_indicator_id": null,
+    "repository_provisioned": false,
+    "github_writes": false
+  },
+  "buildings": {
+    "provider": "Overture Maps Foundation",
+    "proposed_release": "2026-10-21.0",
+    "theme": "buildings",
+    "type": "building",
+    "exclude_type": "building_part",
+    "release_selection_basis": "Official release notes and calendar; STAC direct retrieval failed",
+    "latest_recheck_required": true,
+    "geometry_method": "point_on_surface",
+    "deduplication_key": "GERS id",
+    "sources": [
+      "https://docs.overturemaps.org/blog/2026/10/21/release-notes/",
+      "https://docs.overturemaps.org/release-calendar.json",
+      "https://stac.overturemaps.org/catalog.json"
+    ],
+    "lineage_caveat": "October building data carried forward from September; release date is not observation date"
+  },
+  "hazard": {
+    "name": "Global landslide hazard map",
+    "proposed_layer": "TH ranks",
+    "catalogue_url": "https://datacatalog.worldbank.org/search/dataset/0037584/global-landslide-hazard-map",
+    "cog_url": "https://datacatalogfiles.worldbank.org/ddh-published/0037584/DR0045417/LS_TH_COG.tif",
+    "report_url": "https://datacatalogfiles.worldbank.org/ddh-published/0037584/DR0045411/global-landslide-hazard-map-report.pdf",
+    "catalogue_domain_latitude": [
+      -60,
+      72
+    ],
+    "rainfall_reference_years": [
+      1980,
+      2018
+    ],
+    "classes": [
+      "Very Low",
+      "Low",
+      "Medium",
+      "High"
+    ],
+    "proposed_headline_classes": [
+      "Medium",
+      "High"
+    ],
+    "raster_inspected": false,
+    "project_report_inspected": false,
+    "native_resolution": null,
+    "delivered_resolution": null,
+    "crs": null,
+    "nodata": null,
+    "class_code_mapping": null,
+    "licence_status": "conflicting_publisher_metadata",
+    "catalogue_licence": "CC BY-NC 4.0",
+    "energydata_licence": "CC BY 4.0",
+    "energydata_url": "https://energydata.info/dataset/global-landslide-hazard-map"
+  },
+  "method": {
+    "normalization": "Counts and percentages; conditional denominator is valid classified mapped buildings",
+    "unknown_handling": "Explicit reasons, coverage and mapped-stock envelopes when inventory and ownership are reconciled",
+    "fitted_model": false,
+    "composite_weights": null,
+    "validation_status": "proposed_not_run"
+  },
+  "github_precedent": {
+    "repository": "Building-Insights-Together/indicator-6.1.3-modeled-flood",
+    "path": "README.md",
+    "ref": "main",
+    "blob_sha": "17c926140a2ae9937f6febdb7007ed6614f66be4",
+    "url": "https://github.com/Building-Insights-Together/indicator-6.1.3-modeled-flood/blob/main/README.md",
+    "inspection": "Authenticated GitHub connector",
+    "reusable_concepts": [
+      "point-on-surface",
+      "GERS deduplication",
+      "explicit coverage accounting",
+      "resumable processing"
+    ],
+    "scientific_validation": false
+  },
+  "purpose_cards": [
+    {
+      "slug": "indicators/process",
+      "updated_at": "2026-11-12T15:25:17.811307Z"
+    },
+    {
+      "slug": "guidelines/methodology",
+      "updated_at": "2026-08-29T15:35:22.523747Z"
+    }
+  ],
+  "canonical_comparison": {
+    "registry_version": "0fe81e02f641b4bdda894967227b32c7aaf35a6dbb987dc31f2a885a1c75fe9d",
+    "registry_count": 54,
+    "method": "exact_name_and_gin_lexical_v1",
+    "review_required": true,
+    "formal_relationships_saved": [],
+    "manually_inspected_related_ids": [
+      "6.1.1",
+      "6.1.2",
+      "6.1.3"
+    ],
+    "limitation": "Server lexical retrieval did not return these directly inspected hazard indicators; this does not establish semantic non-duplication."
+  }
+}
