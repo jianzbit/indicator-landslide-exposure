@@ -1,0 +1,77 @@
+{
+  "checked_at_utc": "2026-11-15T01:02:06.758632+00:00",
+  "checked_at_toronto": "2026-11-14T20:02:06.758632-05:00",
+  "runtime_code_commit": "1501261e5f411972cc94981d791028a64b759eda",
+  "instance_id": "i-03ea1fe3641110ccd",
+  "instance_state": "running",
+  "worker": {
+    "status": "processing_source_partitions",
+    "completed_files": 70,
+    "selected_files": 512,
+    "global_files": 512,
+    "failures": [],
+    "source_rows_processed": 345675730,
+    "run_signature": "13b6abbd34dd5fd13389f878cc436b140a64fb742d92e57c84ba5c03c5680a6b",
+    "updated_at": "2026-11-15T01:01:25.667019+00:00",
+    "environment": {
+      "numpy": "2.5.4",
+      "pyarrow": "26.0.1",
+      "rasterio": "1.5.2",
+      "shapely": "2.2.0",
+      "duckdb": "2.0.0",
+      "boto3": "1.44.3"
+    },
+    "elapsed_seconds": 6471.9
+  },
+  "source_record_total": 2533842612,
+  "partition_completion_percent": 13.671875,
+  "source_record_completion_percent": 13.642352068866384,
+  "estimated_remaining_scan_hours": 11.227512731968002,
+  "eta_excludes_global_identity_reduction": true,
+  "resource_usage": {
+    "checked_at_utc": "2026-11-15T01:00:23.376691+00:00",
+    "instance_state": "running",
+    "launch_time": "2026-11-14T23:12:18+00:00",
+    "elapsed_hours": 1.801493525277778,
+    "volumes": [
+      {
+        "id": "vol-0c7cb7487f25c3d4b",
+        "size_gib": 256,
+        "type": "gp3",
+        "throughput": 250,
+        "iops": 3000,
+        "created": "2026-11-14T23:12:19.022000+00:00"
+      }
+    ],
+    "s3_objects": 143,
+    "s3_bytes": 23937134130,
+    "s3_partition_receipts": 69,
+    "s3_partition_bytes": 23474734140,
+    "compute_estimate_usd": 0.1725110199806,
+    "public_ipv4_estimate_usd": 0.00900746762638889
+  },
+  "cost_estimate": {
+    "currency": "USD",
+    "elapsed_hours": 1.801493525277778,
+    "ec2_compute": 0.1725110199806,
+    "ebs_storage_and_extra_throughput": 0.06375285420010803,
+    "public_ipv4": 0.00900746762638889,
+    "s3_storage_accrued": 0.0006432972307792447,
+    "resource_subtotal": 0.24591463903787616,
+    "small_request_and_billing_api_allowance": 0.04,
+    "approximate_total": 0.2859146390378762,
+    "not_a_final_aws_invoice": true,
+    "credits_or_free_plan_benefits_not_assumed": true,
+    "future_storage_after_snapshot_not_in_accrued_subtotal": true,
+    "as_of_utc": "2026-11-15T01:00:23.376691+00:00"
+  },
+  "billing_status": {
+    "cost_explorer_estimated": true,
+    "account_current_amount_approximately_zero": true,
+    "project_cost_tag_active": false,
+    "task_attributed_final_charge_available": false,
+    "note": "Cost Explorer is account-wide and estimated; no activated Project cost allocation tag. Do not interpret the account near-zero display as final zero task cost."
+  },
+  "budget_usd": 10,
+  "global_country_results_available": false
+}
