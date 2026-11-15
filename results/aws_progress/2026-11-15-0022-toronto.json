@@ -1,0 +1,93 @@
+{
+  "checked_at_utc": "2026-11-15T05:22:06.024584+00:00",
+  "checked_at_toronto": "2026-11-15T00:22:06.024584-05:00",
+  "runtime_code_commit": "1501261e5f411972cc94981d791028a64b759eda",
+  "instance": {
+    "id": "i-03ea1fe3641110ccd",
+    "state": "running",
+    "type": "m7i-flex.large",
+    "launch_time": "2026-11-14T23:12:18+00:00",
+    "state_reason": null
+  },
+  "worker": {
+    "status": "processing_source_partitions",
+    "completed_files": 245,
+    "selected_files": 512,
+    "global_files": 512,
+    "failures": [],
+    "source_rows_processed": 1218577546,
+    "run_signature": "13b6abbd34dd5fd13389f878cc436b140a64fb742d92e57c84ba5c03c5680a6b",
+    "updated_at": "2026-11-15T05:21:13.902165+00:00",
+    "environment": {
+      "numpy": "2.5.4",
+      "pyarrow": "26.0.1",
+      "rasterio": "1.5.2",
+      "shapely": "2.2.0",
+      "duckdb": "2.0.0",
+      "boto3": "1.44.3"
+    },
+    "elapsed_seconds": 22060.1
+  },
+  "source_record_total": 2533842612,
+  "partition_completion_percent": 47.8515625,
+  "source_record_completion_percent": 48.09207723593212,
+  "estimated_remaining_scan_hours": 6.588019480425235,
+  "eta_excludes_global_identity_reduction": true,
+  "since_previous_check": {
+    "additional_files": 175,
+    "additional_source_records": 872901816
+  },
+  "resource_usage": {
+    "elapsed_hours": 6.163340162222222,
+    "volumes": [
+      {
+        "id": "vol-0c7cb7487f25c3d4b",
+        "size_gib": 256,
+        "type": "gp3",
+        "throughput": 250,
+        "iops": 3000,
+        "created_at": "2026-11-14T23:12:19.022000+00:00"
+      }
+    ],
+    "s3_objects": 495,
+    "s3_bytes": 84587643284,
+    "partition_receipts": 245
+  },
+  "cost_estimate": {
+    "currency": "USD",
+    "ec2_compute": 0.5902014539343999,
+    "ebs_storage_and_extra_throughput": 0.21811376018530865,
+    "public_ipv4": 0.03081670081111111,
+    "s3_storage_accrued": 0.007684024653770056,
+    "resource_subtotal": 0.8468159395845897,
+    "cumulative_request_and_billing_api_allowance": 0.1,
+    "approximate_total": 0.9468159395845896,
+    "not_a_final_aws_invoice": true,
+    "credits_or_free_plan_benefits_not_assumed": true,
+    "future_storage_after_snapshot_excluded": true,
+    "rates": {
+      "ec2_per_hour": 0.09576,
+      "gp3_per_gib_month": 0.08,
+      "extra_gp3_mibps_month": 0.04,
+      "public_ipv4_per_hour": 0.005,
+      "s3_standard_gb_month": 0.023
+    },
+    "request_allowance_basis": "Approximate multipart cache uploads plus small requests and billing API queries; not a metered request count."
+  },
+  "billing_status": {
+    "query_window_utc": [
+      "2026-11-14",
+      "2026-11-16"
+    ],
+    "account_unblended_cost_display_usd": -2.099999999999999e-09,
+    "account_results_estimated": [
+      true,
+      true
+    ],
+    "project_cost_tag_active": false,
+    "task_attributed_final_charge_available": false
+  },
+  "budget_usd": 10,
+  "cloud_resources_changed": false,
+  "global_country_results_available": false
+}
