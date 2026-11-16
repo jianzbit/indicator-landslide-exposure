@@ -1,0 +1,9 @@
+{
+  "status": "built",
+  "html_bytes": 12306495,
+  "html_sha256": "9d55e21cacf3feb8f8635d98dfd117e3846382547642229c89118dae0fa0d6f4",
+  "point_worker_bytes": 386562,
+  "source_data_commit": "fbda352343a29cbecf905508349d44b0cf175f9a",
+  "native_hazard_service": "loopback only; original uint8 ranks and NoData=255",
+  "heat_scenarios_used": false
+}

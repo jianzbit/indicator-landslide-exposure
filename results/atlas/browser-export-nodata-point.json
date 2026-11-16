@@ -1,0 +1,16 @@
+{
+  "id": "396eb35f-2fd0-4a23-bd73-c721c53ca662",
+  "x": 103.6063485,
+  "y": 1.221155,
+  "cell": 366940125,
+  "source_value": 255,
+  "c": 4,
+  "kind": "sgp",
+  "release": "2026-10-21.0",
+  "hazard_class": "unknown",
+  "source_model": "World Bank / Arup combined landslide hazard; 26 June 2020",
+  "hazard_source_sha256": "8ea8dddf407d8d8dda3772c3ddcc539071380000cd6d40f626871ea82a2c87fe",
+  "source_data_commit": "fbda352343a29cbecf905508349d44b0cf175f9a",
+  "point_method": "Point on complete unclipped polygon surface",
+  "qualification": "Local point inspection; not a recomputation of national totals. Original source NoData 255 is unknown. Scientific accuracy remains unvalidated."
+}

@@ -1,0 +1,21 @@
+{
+  "status": "passed",
+  "data_commit": "fbda352343a29cbecf905508349d44b0cf175f9a",
+  "countries": 195,
+  "country_rows_sha256": "d2349bd8ebeae0773b64a25cc157edfb37e9037af53222051dde8723377153de",
+  "global_mapped_buildings": 2533842612,
+  "singapore_points": 232804,
+  "singapore_source_class_counts": {
+    "255": 32235,
+    "1": 44651,
+    "2": 154423,
+    "3": 954,
+    "4": 541
+  },
+  "all_fragment_urls_rows_and_bytes_match_frozen_global_manifest": true,
+  "navigation_asset_sha256": "7caf560422bab04bd4d857b15b934e3b8b6333b32e033520d5b8f0161e0261e8",
+  "reference_heat_commit": "5969aa64ebcbfe5a0755c5ce63326a53ae1b9718",
+  "heat_measurements_or_totals_used": false,
+  "source_nodata_255_preserved": true,
+  "scientific_accuracy_validated": false
+}

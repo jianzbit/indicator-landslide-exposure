@@ -1,0 +1,34 @@
+{
+  "purpose": "Private local atlas evidence and preview; original hazard values and fixed national results unchanged",
+  "source_data_commit": "fbda352343a29cbecf905508349d44b0cf175f9a",
+  "files": {
+    "results/atlas/browser-export-nodata-point.json": {
+      "sha256": "09a4bbc064d1101178d3f0dd5d2920ff07697956c125d54a475a4f172ce61164",
+      "bytes": 688
+    },
+    "results/atlas/browser-qa.json": {
+      "sha256": "653ca93da30bf58be5a142735224bc44394e5111ae5e4b10a881df7d701b4957",
+      "bytes": 1951
+    },
+    "results/atlas/build-audit.json": {
+      "sha256": "d8bc83f03ea7d9e5282d01541146c537b0519c155e85bf15a4ebb2d8d543e385",
+      "bytes": 348
+    },
+    "results/atlas/data-audit.json": {
+      "sha256": "db53b0acaeda19adf85ff64cdc7014061a9bdce48a3a6b42ddeaec466474ced1",
+      "bytes": 757
+    },
+    "results/atlas/native-service-parity.json": {
+      "sha256": "9b5592b490fdf89af26d5a76e559bd9360b16681095a12818cd58a387bafa7c8",
+      "bytes": 525
+    },
+    "results/atlas/point-engine-parity.json": {
+      "sha256": "7d9dead5620ef144a424b0870385b4c4e93a9035c07d3ff9f909b17728c4b799",
+      "bytes": 350
+    },
+    "results/atlas/singapore-map-preview.png": {
+      "sha256": "737377497fb2a94bf07295de1e7f3a0077b49b9cdb1d2de3db1b4426d9cc962d",
+      "bytes": 676074
+    }
+  }
+}

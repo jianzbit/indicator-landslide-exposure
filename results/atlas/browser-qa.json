@@ -1,0 +1,46 @@
+{
+  "status": "passed",
+  "checked_at_utc": "2026-11-16T14:54:16.410713+00:00",
+  "local_url": "http://127.0.0.1:8788/",
+  "source_data_commit": "fbda352343a29cbecf905508349d44b0cf175f9a",
+  "observations": {
+    "global_country_summary": "9.82% Medium + High; 2,533,842,612 mapped records",
+    "singapore_summary": "1,495 Medium + High / 232,804 mapped; 32,235 source NoData",
+    "singapore_full_view_point_filters": {
+      "all": 232804,
+      "unknown": 32235,
+      "medium_high": 1495
+    },
+    "atlanta_original_window": {
+      "points": 322,
+      "transferred_mb_display": 3.6,
+      "source_read_seconds_display": 0.7
+    },
+    "kathmandu_original_window": {
+      "points": 1157,
+      "transferred_mb_display": 3.9,
+      "source_read_seconds_display": 2.0
+    },
+    "nodata_original_record_export": "396eb35f-2fd0-4a23-bd73-c721c53ca662; source 255; native cell 366940125",
+    "restored_view": "Singapore / Unknown / building-count metric / point filter 4 / zoom 17.0",
+    "native_hazard_layer_off_and_on": true,
+    "presentation_enter_and_exit": true,
+    "country_selection_clears_old_record_and_returns_sidebar_to_top": true,
+    "heading_and_status_do_not_overlap": true,
+    "png_export_download_verified": true,
+    "browser_warnings_or_errors_at_checked_views": []
+  },
+  "preview": {
+    "path": "results/atlas/singapore-map-preview.png",
+    "sha256": "737377497fb2a94bf07295de1e7f3a0077b49b9cdb1d2de3db1b4426d9cc962d",
+    "bytes": 676074,
+    "kind": "In-app PNG export of actual rendered map canvas with source/statistical annotations"
+  },
+  "limitations": [
+    "Remote original fragments and footprint previews require internet and source retention.",
+    "Local service and pinned native rank asset are required; not a standalone file-only HTML.",
+    "No independent hazard-model accuracy validation or BIT publication approval."
+  ],
+  "cloud_resources_created_or_changed": false,
+  "shared_bit_merge": false
+}

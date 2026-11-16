@@ -2,6 +2,8 @@
 
 The global research run **completed on 15 November 2026 at 08:27 Toronto time** (13:27 UTC), after approximately 14 hours 15 minutes from launch. It used the private implementation at commit `1501261e5f411972cc94981d791028a64b759eda`. All 512 source files and all 512 global identity buckets completed. Aggregate and receipt verification passed; independent scientific accuracy remains unvalidated.
 
+The private [Building Landslide Atlas](atlas/README.md) presents these fixed results with country/city navigation, original hazard cells, retained Singapore points and bounded original GeoParquet neighbourhood reads worldwide. Run it locally at `http://127.0.0.1:8788/`; no additional AWS instance is required.
+
 ## Completed results
 
 The inventory contains **2,533,842,612** distinct mapped building identities. Of these, **248,714,246** representative points fall in Medium or High landslide hazard classes: **9.8157%** of the mapped inventory, or **9.8831%** of points with an available hazard class. High alone contains **104,458,486** points. Classification coverage is **99.3182%**. The **17,276,663** unavailable observations comprise 17,225,201 publisher NoData=255 cells and 51,462 points outside the raster extent. Missing hazard remains unknown.

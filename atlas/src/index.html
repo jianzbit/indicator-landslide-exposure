@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta name="theme-color" content="#f7f8f5"><title>Building Landslide Atlas · Global Building Exposure</title>
+  <style>__CSS__</style>
+</head>
+<body>
+<main id="atlas">
+  <header class="topbar">
+    <div class="brand"><span class="brand-mark" aria-hidden="true">◈</span><div><strong>Building Landslide Atlas</strong><span>Global buildings · Modelled landslide hazard</span></div></div>
+    <div class="edition">2026-10-21.0 <span>Research edition</span></div>
+    <nav class="header-actions" aria-label="Map actions"><button id="world-button">World</button><button id="sgp-button">Singapore</button><button id="panel-button" aria-expanded="true">Layers</button><button id="present-button" aria-pressed="false">Present</button><button id="fullscreen-button">Full screen</button><button id="save-map-button">Save map</button><button id="share-button">Copy view</button></nav>
+  </header>
+  <div id="map" aria-label="Zoomable global building landslide-hazard atlas"></div>
+  <aside id="sidebar" aria-label="Country results, map layers and selected records">
+    <div class="intro"><div class="eyebrow">GLOBAL → COUNTRY → BUILDING</div><h1>Explore landslide exposure.</h1><p>Compare countries. Zoom in to inspect the original hazard cells and building points.</p></div>
+    <label class="field">Country<select id="country-select"><option value="WORLD">Global overview</option></select></label>
+    <div class="field-pair"><label class="field">Hazard class<select id="hazard-select"><option value="medium_high">Medium + high</option><option value="high">High</option><option value="medium">Medium</option><option value="low">Low</option><option value="very_low">Very low</option><option value="unknown">Unknown</option></select></label><label class="field">Country map metric<select id="metric-select"><option value="share">% of mapped buildings</option><option value="count">Building count</option></select></label></div>
+    <section class="country-summary" aria-labelledby="summary-title"><div class="section-head"><h2 id="summary-title">Global</h2><span id="summary-status">Checked</span></div><div class="hero-number" id="summary-value">—</div><div id="summary-context" class="secondary"></div><div id="coverage-context" class="coverage-note"></div><div class="class-stack" id="class-stack" aria-hidden="true"></div><div id="class-table"></div></section>
+    <label class="field city-field">City shortcut · zoom to a neighbourhood<select id="city-select"><option value="">Choose a city</option></select></label>
+    <details class="layers" open><summary>Map layers</summary><div class="layer-list">
+      <label><input type="checkbox" id="layer-country" checked><span>Country results<span class="hint">Overview shares / counts</span></span></label>
+      <label><input type="checkbox" id="layer-hazard" checked><span>Native landslide-hazard grid<span class="hint">Zoom in · original ~1 km cells · grey hatch = NoData</span></span></label>
+      <label><input type="checkbox" id="layer-buildings" checked><span>Global building footprints<span class="hint">Same-release inspection tiles · loaded on demand</span></span></label>
+      <label><input type="checkbox" id="layer-points" checked><span>Original building points<span class="hint">Neighbourhood windows · all Singapore points retained</span></span></label>
+      <label><input type="checkbox" id="layer-basemap" checked><span>Street basemap<span class="hint">OpenStreetMap · requires internet</span></span></label>
+    </div></details>
+    <section id="inspector" aria-label="Selected record"><div class="section-head"><h2 id="inspector-title">Select a feature</h2><button id="clear-selection" class="quiet" hidden>Clear</button></div><div id="inspector-body" class="secondary">Select a country for totals, or a building or hazard cell for source data.</div><button id="export-record" hidden>Export selected record</button></section>
+    <div class="sidebar-foot"><button class="text-button" id="methods-button">Methods &amp; sources ↗</button><a href="assets/country_results.csv" download>Download country results ↓</a><a href="https://github.com/jianzbit/indicator-landslide-exposure/tree/codex/global-aws/results/global_aws_completion" target="_blank" rel="noopener">Private GitHub results ↗</a><span>Historical model · scientific review pending</span></div>
+  </aside>
+  <div class="map-heading"><span class="map-kicker" id="map-kicker">WORLD / GLOBAL OVERVIEW</span><h2 id="map-title">Building landslide-hazard exposure</h2><span class="model-badge">Rainfall + earthquake · original classes 1–4</span></div>
+  <div class="map-legend" id="legend" aria-label="Map legend"></div>
+  <div class="load-status" id="load-status" role="status">Opening the atlas…</div>
+  <footer class="map-footer"><span id="viewport-status">Global inventory: 2,533,842,612 mapped building records</span><span id="coordinates">—</span></footer>
+  <div id="toast" role="status" hidden></div>
+  <dialog id="methods-dialog"><div class="dialog-head"><h2>Methods &amp; sources</h2><button id="close-methods">Close</button></div><div class="method-content">
+    <p><strong>Country results</strong> come from the completed full global run: all 512 Overture 2026-10-21.0 building fragments, 2,533,842,612 unique mapped building records and 195 frozen BIT-roster country boundaries. Point-on-surface representatives are calculated on complete, unclipped polygons, then assigned to their containing original hazard cell. The global reduction found no duplicate or conflicting identities. Simplified display boundaries do not change the calculation.</p>
+    <p><strong>Hazard classes</strong> are the original World Bank / Arup combined rainfall- and earthquake-induced landslide map: 1 Very low, 2 Low, 3 Medium and 4 High. Medium + High is the screening headline. This map has no selectable return period. The historical model and latest pinned building release have different observation periods; this is mapped exposure, not a building-damage probability or a complete physical building census.</p>
+    <p><strong>Unknown is retained.</strong> The original publisher TIFF declares 255 as NoData. Its current COG has identical values but omits that declaration. The atlas uses the verified original TIFF meaning: grey hatched cells are unavailable hazard, including cells over water. Building-level unknown also includes points outside the raster extent. All unknown records remain in the mapped-building denominator; classification coverage is displayed separately. Exact spatial causes of individual missing cells remain unestablished.</p>
+    <p><strong>Country ownership exceptions</strong> remain separate: 18,553,143 points have no owner in the fixed roster; 4,820,165 points are covered by more than one calculation boundary. Both groups enter the global inventory but are excluded from individual national rows. National rows plus these groups reconcile exactly to the global total. The atlas does not assign a disputed or overlapping point arbitrarily.</p>
+    <p><strong>Original points and preview footprints serve different purposes.</strong> Grey footprints are official same-release Overture inspection tiles and can be simplified or filtered by zoom. Neighbourhood windows read original GeoParquet geometry and calculate point-on-surface representatives without sampling. Window points are not national totals and do not recompute country ownership. All 232,804 retained Singapore points reproduce the fixed pilot, including its 32,235 NoData points. Window reads have explicit area, candidate and transfer limits; errors remain visible and another release is never substituted.</p>
+    <p><strong>Native cells</strong> have 0.0083333333° spacing, approximately 1 km near the equator. The local service reads the verified original rank array. Raster tiles use nearest-neighbour rendering; zooming adds no hazard resolution. At close zoom, cells are outlined at their original boundaries. Remote neighbourhood points use the same source-cell lookup. Original GeoParquet and preview tiles require internet; frozen country results, native hazard data and Singapore points remain local.</p>
+    <p>The original and COG were compared across all 681,668,579 pixels with zero value mismatches. This verifies source encoding, not independent hazard accuracy. Licence metadata differ between the catalogue and ENERGYDATA; this atlas remains a private local research artifact pending source and method review.</p>
+    <ul><li><a href="https://datacatalog.worldbank.org/search/dataset/0037584/global-landslide-hazard-map" target="_blank" rel="noopener">World Bank Global Landslide Hazard Map</a></li><li><a href="https://datacatalogfiles.worldbank.org/ddh-published/0037584/DR0045411/global-landslide-hazard-map-report.pdf" target="_blank" rel="noopener">Arup technical report · 26 June 2020</a></li><li><a href="https://docs.overturemaps.org/examples/overture-tiles/" target="_blank" rel="noopener">Overture original data and inspection tiles</a></li><li>Calculation boundaries: geoBoundaries gbOpen v6.0.0. Display boundaries and city navigation: Natural Earth / @d3-maps/atlas 1.0.0. Map engine: MapLibre GL JS, PMTiles, Hyparquet and JSTS, under their respective licences.</li></ul>
+  </div></dialog>
+</main>
+<script type="application/json" id="atlas-data">__ATLAS_DATA__</script>
+<script>window.ATLAS_POINT_WORKER=__POINT_WORKER__;window.ATLAS_MAP_WORKER=__MAP_WORKER__;</script>
+<script>__APP__</script>
+</body></html>

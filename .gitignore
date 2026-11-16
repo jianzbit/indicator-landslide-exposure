@@ -5,3 +5,4 @@ __pycache__/
 .mplconfig/
 *.zip
 local_receipts/
+atlas/node_modules/

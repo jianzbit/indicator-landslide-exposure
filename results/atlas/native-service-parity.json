@@ -1,0 +1,18 @@
+{
+  "status": "passed",
+  "singapore_points_checked": 232804,
+  "singapore_mismatches": 0,
+  "publisher_tiff_global_coordinate_checks": 2048,
+  "sampled_source_class_counts": {
+    "255": 1091,
+    "1": 374,
+    "2": 66,
+    "4": 20,
+    "3": 31
+  },
+  "native_tile_pixels_checked": 30,
+  "native_cell_features_checked": 30,
+  "large_cell_window_guard_verified": true,
+  "malformed_requests_rejected": 2,
+  "scope": "Local renderer and API parity against original TIFF and retained pilot; not independent hazard accuracy."
+}

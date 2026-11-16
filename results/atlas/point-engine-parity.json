@@ -1,0 +1,7 @@
+{
+  "status": "passed",
+  "cases": 5033,
+  "point_and_native_cell_mismatches": [],
+  "reference": "GEOS point_on_surface on original WKB; original landslide TIFF containing cell; invalid / unsupported geometry rejected",
+  "scope": "Browser JSTS parity on 5,033 retained reference and synthetic fixtures; no independent hazard accuracy validation"
+}
