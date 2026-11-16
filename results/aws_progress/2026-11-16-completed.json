@@ -1,0 +1,98 @@
+{
+  "checked_at_utc": "2026-11-16T05:01:55.724174+00:00",
+  "checked_at_toronto": "2026-11-16T00:01:55.724174-05:00",
+  "runtime_code_commit": "1501261e5f411972cc94981d791028a64b759eda",
+  "worker": {
+    "status": "all_source_partitions_and_identities_processed",
+    "run_signature": "13b6abbd34dd5fd13389f878cc436b140a64fb742d92e57c84ba5c03c5680a6b",
+    "mapped_buildings": 2533842612,
+    "completed_files": 512,
+    "completed_at": "2026-11-15T13:27:24.792358+00:00",
+    "environment": {
+      "numpy": "2.5.4",
+      "pyarrow": "26.0.1",
+      "rasterio": "1.5.2",
+      "shapely": "2.2.0",
+      "duckdb": "2.0.0",
+      "boto3": "1.44.3"
+    },
+    "elapsed_seconds": 51231.0
+  },
+  "completed_at_toronto": "2026-11-15T08:27:24.792358-05:00",
+  "wall_hours_to_worker_completion": 14.251886766111111,
+  "instance": {
+    "id": "i-03ea1fe3641110ccd",
+    "describe_instances_reservations": 0,
+    "state_evidence": "No longer listed by EC2; terminated instances eventually disappear.",
+    "exact_termination_timestamp_available": false
+  },
+  "volume": {
+    "id": "vol-0c7cb7487f25c3d4b",
+    "api_error": "InvalidVolume.NotFound"
+  },
+  "resource_usage": {
+    "s3_objects": 1034,
+    "s3_bytes": 174804041356,
+    "cache_expiration_rule_days": 7,
+    "cache_expiration_midnights_utc": [
+      "2026-11-22T00:00:00+00:00",
+      "2026-11-23T00:00:00+00:00"
+    ]
+  },
+  "cost_estimate": {
+    "currency": "USD",
+    "ec2_compute": 1.3727406767227999,
+    "ebs_storage_and_extra_throughput": 0.5073075112970061,
+    "public_ipv4": 0.07167610049722221,
+    "s3_storage_accrued": 0.12238711257045484,
+    "cumulative_requests_and_billing_queries_allowance": 0.2,
+    "approximate_accrued_total": 2.274111401087483,
+    "estimated_future_cache_storage_until_lifecycle_expiration": 0.8378790250082521,
+    "approximate_total_including_scheduled_cache_retention": 3.111990426095735,
+    "billing_runtime_hours_assumed": 14.335220099444443,
+    "termination_time_proxy_utc": "2026-11-15T13:32:24.792358+00:00",
+    "termination_time_proxy_basis": "Worker completion plus five minutes; exact termination time unavailable after EC2 stopped listing the instance.",
+    "not_a_final_invoice": true,
+    "credits_or_free_plan_benefits_not_assumed": true,
+    "request_allowance_not_metered": true,
+    "ongoing_retained_input_and_aggregate_storage_excluded_after_snapshot": true,
+    "source_rates_snapshot": "2026-11-15-0022-toronto.json"
+  },
+  "billing_status": {
+    "query_window_utc": [
+      "2026-11-14",
+      "2026-11-17"
+    ],
+    "account_unblended_cost_display_usd": -5.9e-09,
+    "account_results_estimated": [
+      true,
+      true,
+      true
+    ],
+    "project_cost_tag_active": false,
+    "task_attributed_final_charge_available": false
+  },
+  "global_mapped_inventory": {
+    "mapped_buildings": 2533842612,
+    "classified_buildings": 2516565949,
+    "very_low_buildings": 1814265965,
+    "low_buildings": 453585738,
+    "medium_buildings": 144255760,
+    "high_buildings": 104458486,
+    "medium_high_buildings": 248714246,
+    "unknown_buildings": 17276663,
+    "source_nodata_255": 17225201,
+    "outside_raster": 51462,
+    "invalid_geometry": 0,
+    "unclassified_code": 0,
+    "identity_conflict": 0,
+    "classification_coverage_percent": 99.31816353082944,
+    "medium_high_percent_mapped": 9.815694345896492,
+    "medium_high_percent_classified": 9.883080795034632,
+    "mapped_share_upper_percent": 10.497530815067057
+  },
+  "country_rows": 195,
+  "budget_usd": 10,
+  "cloud_resources_changed": false,
+  "scientific_accuracy_validated": false
+}

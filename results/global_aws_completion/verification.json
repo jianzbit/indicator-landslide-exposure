@@ -1,0 +1,35 @@
+{
+  "verification_passed": true,
+  "source_files_reconciled": 512,
+  "identity_buckets_completed_in_bootstrap_log": 512,
+  "source_rows_reconciled": 2533842612,
+  "countries_reconciled": 195,
+  "global_class_and_country_totals_reconciled": true,
+  "country_csv_matches_json": true,
+  "singapore_exact_pilot_regression": true,
+  "display_grid_located_classes_match_country_totals": true,
+  "source_code_and_configuration_match": true,
+  "scope": "Aggregate/receipt verification; no full cache rehash, source rescan, or independent hazard accuracy validation.",
+  "files": {
+    "country_results.csv": {
+      "sha256": "d2349bd8ebeae0773b64a25cc157edfb37e9037af53222051dde8723377153de",
+      "bytes": 29380
+    },
+    "global_display_grid.parquet": {
+      "sha256": "0b95519d304ce19cd508ae709c132e1aace9d8d0cb84047e550d84a96c004988",
+      "bytes": 8542636
+    },
+    "global_results.json": {
+      "sha256": "a1ab978874f7fe248b3cf9236f1a3bc81aed6e86a5787de2b387add1f4ab25a7",
+      "bytes": 283277
+    },
+    "partition_receipts.json": {
+      "sha256": "622df9476fcd0e535368b3166c7fe557d1ba4024be544891800a3c0037239299",
+      "bytes": 446811
+    },
+    "run_provenance.json": {
+      "sha256": "63a387fbac6e7f843bec4547f8338109818fcf3cf689af06116aad932cb2f062",
+      "bytes": 316902
+    }
+  }
+}
